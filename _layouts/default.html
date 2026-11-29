@@ -28,6 +28,7 @@
     {% if social_image %}{% assign seo_tags = seo_tags | replace: 'name="twitter:card" content="summary"', 'name="twitter:card" content="summary_large_image"' %}{% endif %}
   {% endunless %}
   {{ seo_tags }}
+  {% if page.seo_noindex %}<meta name="robots" content="noindex, follow">{% endif %}
   {% if social_image %}
   <meta property="og:image" content="{{ social_image | absolute_url }}">
   <meta name="twitter:image" content="{{ social_image | absolute_url }}">

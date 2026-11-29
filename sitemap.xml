@@ -3,125 +3,32 @@ layout: null
 permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
+{% comment %}
+Every indexable page and post of this site, once, at its canonical URL. The
+other suite sites (kilavuzlar, syscall, pin-atlas, execmap, wire) publish their
+own sitemaps, listed in robots.txt. lastmod and seo_noindex come from
+_plugins/seo_signals.rb; the language links match _includes/console-alternates.html.
+{% endcomment %}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <!-- Core Suite Navigation Hubs -->
+{% assign documents = site.posts | concat: site.pages %}
+{% for doc in documents %}
+{% unless doc.layout == nil or doc.layout == 'none' or doc.title == 'empty' or doc.seo_noindex or doc.sitemap == false or doc.url contains '/posts/page' %}
   <url>
-    <loc>{{ '/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>{{ '/en/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/' | absolute_url }}" />
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>{{ '/posts/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/posts/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/posts/' | absolute_url }}" />
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>{{ '/en/posts/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/posts/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/posts/' | absolute_url }}" />
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>{{ '/projeler/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/projeler/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/projects/' | absolute_url }}" />
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>{{ '/en/projects/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/projects/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/projeler/' | absolute_url }}" />
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>{{ '/kilavuzlar/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/kilavuzlar/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/kilavuzlar/en/' | absolute_url }}" />
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>{{ '/kilavuzlar/en/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/kilavuzlar/en/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/kilavuzlar/' | absolute_url }}" />
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>{{ '/syscall/' | absolute_url }}</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>{{ '/pin-atlas/' | absolute_url }}</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>{{ '/execmap/' | absolute_url }}</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Technical Articles & Posts -->
-{% for post in site.posts %}
-  <url>
-    <loc>{{ post.url | absolute_url }}</loc>
-    <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-{% if post.translation_key %}
-{% assign post_alternates = site.posts | where: "translation_key", post.translation_key %}
-{% for alt in post_alternates %}
-    <xhtml:link rel="alternate" hreflang="{{ alt.lang | default: 'tr' }}" href="{{ alt.url | absolute_url }}" />
-{% endfor %}
+    <loc>{{ doc.url | absolute_url }}</loc>
+{% assign lastmod = doc.last_modified_at | default: doc.date %}
+{% if lastmod %}    <lastmod>{{ lastmod | date_to_xmlschema }}</lastmod>
 {% endif %}
-  </url>
-{% endfor %}
-
-  <!-- Fixed Pages -->
-{% assign skip_urls = '/, /en/, /posts/, /en/posts/, /projeler/, /en/projects/, /sitemap.xml, /robots.txt, /feed.xml, /404.html, /search.json' | split: ', ' %}
-{% for page in site.pages %}
-{% if page.url and page.layout and page.title and page.title != 'empty' %}
-{% assign page_listed = true %}
-{% if page.layout == 'blog' %}
-{% comment %} Category pages with no post in their language stay out of the sitemap. {% endcomment %}
-{% assign blog_category = page.permalink | split: '/' | last %}
-{% assign blog_category = page.category | default: blog_category %}
-{% assign blog_posts = site.categories[blog_category] %}
-{% if page.lang == 'en' %}{% assign blog_posts = blog_posts | where: 'lang', 'en' %}{% else %}{% assign blog_posts = blog_posts | where_exp: 'post', 'post.lang != "en"' %}{% endif %}
-{% unless blog_posts.size > 0 %}{% assign page_listed = false %}{% endunless %}
-{% endif %}
-{% unless skip_urls contains page.url or page.url contains '/posts/page' or page_listed == false %}
-  <url>
-    <loc>{{ page.url | absolute_url }}</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-{% if page.translation_key %}
-{% assign page_alternates = site.pages | where: "translation_key", page.translation_key %}
-{% for alt in page_alternates %}
-{% if alt.url and alt.title %}
-    <xhtml:link rel="alternate" hreflang="{{ alt.lang | default: 'tr' }}" href="{{ alt.url | absolute_url }}" />
-{% endif %}
-{% endfor %}
+{% if doc.translation_key %}
+{% assign default_alternate = doc.url %}
+{% for alt in documents %}{% if alt.translation_key == doc.translation_key %}{% unless alt.url contains '/posts/page' %}
+{% assign alt_language = alt.lang | default: 'tr' | split: '-' | first %}
+{% if alt_language == 'tr' %}{% assign default_alternate = alt.url %}{% endif %}
+    <xhtml:link rel="alternate" hreflang="{{ alt_language }}" href="{{ alt.url | absolute_url }}" />
+{% endunless %}{% endif %}{% endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ default_alternate | absolute_url }}" />
 {% endif %}
   </url>
 {% endunless %}
-{% endif %}
 {% endfor %}
 </urlset>
