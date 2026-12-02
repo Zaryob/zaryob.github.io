@@ -1,6 +1,9 @@
 - id: tools
   title: Uygulamalar ve geliştirici araçları
   intro: Ağ analizi, performans inceleme ve günlük kullanıma yönelik uygulamalarım.
+- id: mobile
+  title: Mobil uygulamalar
+  intro: Telefon ve tablet için geliştirdiğim, çevrimdışı çalışan mobil uygulamalar.
 - id: systems
   title: Sistem yazılımı ve teknik belgeler
   intro: XML/XMPP, çalışma ortamları ve Türkçe teknik kaynaklar üzerine çalışmalarım.

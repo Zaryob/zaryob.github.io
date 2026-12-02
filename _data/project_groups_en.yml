@@ -2,6 +2,9 @@
   title: Applications and developer tools
   intro: My applications for network analysis, performance investigation and everyday
     use.
+- id: mobile
+  title: Mobile applications
+  intro: Offline-first mobile applications I build for phones and tablets.
 - id: systems
   title: System software and technical documentation
   intro: My work on XML/XMPP, working environments and Turkish technical resources.

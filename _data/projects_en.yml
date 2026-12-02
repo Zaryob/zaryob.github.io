@@ -1,3 +1,18 @@
+- name: Oku
+  type: Turkish reading trainer · Flutter / Android
+  summary: An offline 28-day Turkish reading trainer and attention games focused on reading fluency with comprehension.
+  problem: Improve reading fluency through structured daily practice while measuring comprehension alongside speed.
+  contribution: I built the Flutter application, Turkish phonotactic syllable and focal-point engine, 28-day training plan and attention games.
+  approach: Baseline and weekly assessments using E-WPM (Effective Words Per Minute), a CC0 Turkish reading library, page and RSVP reading engines, the Fener Hattı route game and an adaptive 8-exercise reading track in a fully offline architecture with no internet permission.
+  result: Android release package (io.github.zaryob.oku), built-in Turkish reading library, personal text import and local JSON data export.
+  docs: /en/projects/oku/
+  link_text: App page
+  group: mobile
+  featured: false
+  links:
+    - label: Privacy and content policies
+      url: /en/projects/oku/privacy/
+  facts: ["v1.0.0", "Android · Offline", "io.github.zaryob.oku"]
 - name: imshark
   type: Network analysis · C++
   summary: A packet analyzer for inspecting capture files and protocol fields with Dear ImGui.

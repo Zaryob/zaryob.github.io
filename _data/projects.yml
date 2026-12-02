@@ -1,3 +1,21 @@
+- name: "Oku"
+  type: "Türkçe okuma antrenmanı · Flutter / Android"
+  type_en: "Turkish reading trainer · Flutter / Android"
+  summary: "Anlamadan ödün vermeden akıcı okuma alışkanlığı kazandıran 28 günlük çevrimdışı Türkçe okuma antrenmanı ve dikkat oyunları."
+  summary_en: "An offline 28-day Turkish reading trainer and attention games focused on reading fluency with comprehension."
+  problem: "Okuma hızını tek başına zorlamadan, anlama oranıyla birlikte yapılandırılmış günlük pratikle geliştirmek."
+  contribution: "Flutter uygulamasını, Türkçe dilbilimsel heceleme ve odak noktası motorunu, 28 günlük antrenman planını ve dikkat oyunlarını geliştirdim."
+  approach: "Başlangıç ve haftalık ölçümlerden hesaplanan E-WPM (Etkili Kelime/Dakika) hedefi, CC0 Türkçe metin kütüphanesi, normal ve RSVP okuma görünümleri, Fener Hattı rota oyunu ve 8 egzersizli uyarlanabilir okuma parkuru; internet izni istemeyen tamamen çevrimdışı mimari."
+  result: "Android yayın paketi (io.github.zaryob.oku), yerleşik Türkçe okuma kütüphanesi, kişisel metin ekleme ve cihaz içi veri dışa aktarma."
+  docs: "/projeler/oku/"
+  link_text: "Uygulama sayfası"
+  group: "mobile"
+  featured: false
+  links:
+    - label: "Gizlilik ve içerik politikaları"
+      url: "/projeler/oku/gizlilik/"
+  facts: ["v1.0.0", "Android · Çevrimdışı", "io.github.zaryob.oku"]
+
 - name: "imshark"
   type: "Ağ analizi · C++"
   type_en: "Network analysis · C++"

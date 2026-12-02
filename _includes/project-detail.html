@@ -5,7 +5,8 @@
       {% if project.lifecycle %}<span class="project-detail__badge project-detail__badge--lifecycle">{{ project.lifecycle }}</span>{% endif %}
     </div>
     <h3 id="project-{{ project.name | slugify }}">
-      <a href="{% if project.docs %}{{ project.docs }}{% else %}{{ project.repo }}{% endif %}">{{ project.display_name | default: project.name }} <span class="project-detail__arrow" aria-hidden="true">↗</span></a>
+      {% assign primary_url = project.docs | default: project.repo %}
+      <a href="{{ primary_url }}">{{ project.display_name | default: project.name }} <span class="project-detail__arrow" aria-hidden="true">{% if primary_url contains '://' %}↗{% else %}→{% endif %}</span></a>
     </h3>
     <p class="project-detail__summary">{{ project.summary }}</p>
   </div>
@@ -32,12 +33,12 @@
   </dl>
 
   <div class="project-detail__actions">
-    <a class="site-button site-button--accent" href="{% if project.docs %}{{ project.docs }}{% else %}{{ project.repo }}{% endif %}">{{ project.link_text | default: 'İncele' }} <span aria-hidden="true">↗</span></a>
-    {% if project.docs %}
+    <a class="site-button site-button--accent" href="{{ primary_url }}">{{ project.link_text | default: 'İncele' }} <span aria-hidden="true">{% if primary_url contains '://' %}↗{% else %}→{% endif %}</span></a>
+    {% if project.docs and project.repo %}
       <a class="site-button" href="{{ project.repo }}">{% if page.lang == 'en' %}GitHub repository{% else %}GitHub deposu{% endif %} <span aria-hidden="true">↗</span></a>
     {% endif %}
     {% for link in project.links %}
-      <a class="site-button" href="{{ link.url }}">{{ link.label }} <span aria-hidden="true">↗</span></a>
+      <a class="site-button" href="{{ link.url }}">{{ link.label }} <span aria-hidden="true">{% if link.url contains '://' %}↗{% else %}→{% endif %}</span></a>
     {% endfor %}
   </div>
 </article>
