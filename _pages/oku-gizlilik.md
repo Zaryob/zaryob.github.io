@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "oku · Gizlilik ve İçerik Politikaları"
-description: "Oku (io.github.zaryob.oku) Android uygulaması için gizlilik politikası ve içerik/telif politikası."
+description: "Oku (io.github.zaryob.oku) Android ve iOS uygulamaları için gizlilik politikası ve içerik/telif politikası."
 lang: tr
 translation_key: page-oku-gizlilik
 permalink: /projeler/oku/gizlilik/
@@ -19,19 +19,19 @@ permalink: /projeler/oku/gizlilik/
 
 ### Güncelleme
 
-2 Aralık 2026 · Android paket kimliği `io.github.zaryob.oku`
+3 Aralık 2026 · Android ve iOS paket kimliği `io.github.zaryob.oku`
 
 ### Uygulama verileri
 
-Oku; okuma sürelerini, hız ve anlama sonuçlarını, antrenman ve oyun ilerlemesini, tercihleri, favorileri ve eklediğiniz metinleri cihazda saklar. Android bu kayıtları uygulamaya özel depolama alanında tutar. Oku bunları ilerlemeyi göstermek, kaldığınız yeri hatırlamak ve uygulamayı tercihlerinize göre çalıştırmak için kullanır. Oku kullanmak için hesap açmanız gerekmez. Android sürümü bu verileri sunucuya göndermez. Uygulamada reklam, kullanım analitiği ve üçüncü taraf izleyiciler bulunmaz. Yazı tipleri uygulamayla birlikte gelir.
+Oku; okuma sürelerini, hız ve anlama sonuçlarını, antrenman ve oyun ilerlemesini, tercihleri, favorileri ve eklediğiniz metinleri cihazda saklar. Bu kayıtlar uygulamaya özel depolama alanında tutulur. Oku bunları ilerlemeyi göstermek, kaldığınız yeri hatırlamak ve uygulamayı tercihlerinize göre çalıştırmak için kullanır. Oku kullanmak için hesap açmanız gerekmez. Oku bu verileri geliştiriciye veya üçüncü taraflara göndermez. Uygulamada reklam, kullanım analitiği ve üçüncü taraf izleyiciler bulunmaz. Yazı tipleri uygulamayla birlikte gelir.
 
 ### Pano ve yedekleme
 
-Oku, ekleme ekranında Panodan Yapıştır’a dokunduğunuzda panodaki metni okur. Dışa aktarmayı seçerseniz uygulama verilerinizin JSON kopyası cihaz panosuna yazılır. Kopyaladığınız verileri nerede saklayacağınıza veya paylaşacağınıza siz karar verirsiniz. Panonun başka cihazlarla eşitlenmesi klavye ve işletim sistemi ayarlarına bağlı olabilir. Android sürümünde otomatik uygulama verisi yedeklemesi ve cihazlar arası veri aktarımı kapalıdır.
+Oku, ekleme ekranında Panodan Yapıştır’a dokunduğunuzda panodaki metni okur. Dışa aktarmayı seçerseniz uygulama verilerinizin JSON kopyası cihaz panosuna yazılır. Kopyaladığınız verileri nerede saklayacağınıza veya paylaşacağınıza siz karar verirsiniz. Panonun başka cihazlarla eşitlenmesi klavye ve işletim sistemi ayarlarına bağlı olabilir. Android sürümünde otomatik uygulama verisi yedeklemesi ve cihazlar arası veri aktarımı kapalıdır. iOS’ta uygulama verileri cihazınızın yedekleme ve aktarım ayarlarına tabi olabilir.
 
 ### Saklama ve silme
 
-Veriler, siz silene kadar cihazda kalır. Ayarlar → Tüm Verileri Sıfırla, Oku’nun cihazda tuttuğu kayıtları siler. Android ayarlarından uygulama verilerini temizlemek veya uygulamayı kaldırmak da kayıtları kaldırır. Daha önce dışa aktardığınız kopyaları, kaydettiğiniz yerden kendiniz silebilirsiniz.
+Veriler, siz silene kadar cihazda kalır. Ayarlar → Tüm Verileri Sıfırla, Oku’nun cihazda tuttuğu kayıtları siler. Android ayarlarından uygulama verilerini temizlemek veya uygulamayı cihazınızdan silmek de yerel kayıtları kaldırır. Daha önce dışa aktardığınız kopyaları, kaydettiğiniz yerden kendiniz silebilirsiniz.
 
 ### Geliştirici ve iletişim
 

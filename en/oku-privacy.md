@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "oku · Privacy and Content Policies"
-description: "Privacy policy and content/copyright policy for the Oku (io.github.zaryob.oku) Android application."
+description: "Privacy policy and content/copyright policy for the Oku (io.github.zaryob.oku) Android and iOS applications."
 lang: en
 translation_key: page-oku-gizlilik
 translation_of: /projeler/oku/gizlilik/
@@ -20,19 +20,19 @@ permalink: /en/projects/oku/privacy/
 
 ### Last updated
 
-2 December 2026 · Android package identifier `io.github.zaryob.oku`
+3 December 2026 · Android and iOS bundle identifier `io.github.zaryob.oku`
 
 ### Application data
 
-Oku stores reading durations, speed and comprehension results, workout and game progress, preferences, favourites and user-added texts locally on your device. Android keeps these records in app-private storage. Oku uses them to display your progress, remember where you left off and run the application according to your preferences. You do not need an account to use Oku. The Android version does not transmit this data to any server. The application contains no advertisements, usage analytics or third-party trackers. Fonts are bundled with the application.
+Oku stores reading durations, speed and comprehension results, workout and game progress, preferences, favourites and user-added texts locally on your device. These records are kept in app-private storage. Oku uses them to display your progress, remember where you left off and run the application according to your preferences. You do not need an account to use Oku. Oku does not send this data to the developer or third parties. The application contains no advertisements, usage analytics or third-party trackers. Fonts are bundled with the application.
 
 ### Clipboard and backup
 
-Oku reads text from the clipboard only when you tap Paste from Clipboard on the add-text screen. If you choose to export your data, a JSON copy of your application records is written to the device clipboard. You decide where to save or share any copied data. Clipboard synchronisation across devices may depend on your keyboard and operating-system settings. Automatic app-data backup and device-to-device data transfer are disabled in the Android release.
+Oku reads text from the clipboard only when you tap Paste from Clipboard on the add-text screen. If you choose to export your data, a JSON copy of your application records is written to the device clipboard. You decide where to save or share any copied data. Clipboard synchronisation across devices may depend on your keyboard and operating-system settings. Automatic app-data backup and device-to-device data transfer are disabled in the Android release. On iOS, app data may be subject to your device backup and transfer settings.
 
 ### Retention and deletion
 
-Data stays on your device until you delete it. Settings → Reset All Data deletes the records Oku keeps on your device. Clearing application storage in Android system settings or uninstalling the application also removes those records. You can delete any previously exported copies from wherever you saved them.
+Data stays on your device until you delete it. Settings → Reset All Data deletes the records Oku keeps on your device. Clearing application storage in Android system settings or deleting the application from your device also removes those local records. You can delete any previously exported copies from wherever you saved them.
 
 ### Developer and contact
 
