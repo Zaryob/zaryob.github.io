@@ -3,6 +3,7 @@ translation_key: page-arsiv
 lang: tr
 layout: page
 title: Arşiv
+description: "Süleyman Poyraz’ın yazılarının yıllara göre sıralı tam arşivi."
 subtitle: Geçmişe doğru neler yazdığım...
 permalink: /arsiv/
 image: "/assets/img/pages/archive-bg.jpg"

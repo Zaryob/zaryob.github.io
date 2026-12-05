@@ -3,6 +3,7 @@ translation_key: category-elektronik
 lang: tr
 layout: blog
 title: Elektronik
+description: "Elektronik, devreler ve gömülü donanım üzerine yazılar."
 title_i18n: Electronics
 permalink: /elektronik/
 image: "/assets/img/pages/electronik-bg.jpg"
