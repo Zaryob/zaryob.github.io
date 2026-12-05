@@ -37,6 +37,15 @@ jobs:
         run: bundle exec jekyll build --trace
       - name: Check generated pages and local assets
         run: python3 scripts/check_site.py _site
+      - name: Test the Turkish learning route in a mobile viewport
+        run: |
+          npm install --no-save --package-lock=false playwright@1.65.0
+          npx playwright install --with-deps chromium
+          python3 -m http.server 4180 --bind 127.0.0.1 --directory _site &
+          route_server_pid=$!
+          trap 'kill "$route_server_pid"' EXIT
+          curl --fail --silent --output /dev/null --retry 5 --retry-connrefused http://127.0.0.1:4180/ogrenme-rotalari/
+          node --test scripts/test_learning_routes.cjs
       - name: Index the generated HTML
         run: |
           npx --yes pagefind@1.6.0 --site _site

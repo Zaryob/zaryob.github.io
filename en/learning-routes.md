@@ -40,7 +40,7 @@ Choose a topic. Each route starts with a reading and gives you an observation yo
 
 **Prerequisites:** A browser suffices for frame and sample capture inspection. The `vcan` step uses a compatible Linux host, and the hardware step uses a separate bench setup.
 
-1. **Wire** · Read identifiers and data lengths in the [CAN and CAN FD reference]({{ suite }}/wire/buses/can/). Open an example in the [capture analyzer]({{ suite }}/wire/buses/can/analyzer/) and compare observed intervals for one identifier.
+1. **Wire** · [Open the sample capture]({{ suite }}/wire/buses/can/analyzer/?sample=periodic) and compare the observed intervals for ID `123`. See the [CAN and CAN FD reference]({{ suite }}/wire/buses/can/) for identifiers and data lengths.
 2. **Wire** · [Run the virtual CAN experiment]({{ suite }}/wire/buses/can/labs/#virtual-can) to collect a log on Linux. This step observes SocketCAN and a virtual interface.
 3. **Pin Atlas and Wire** · For the hardware step, cross-check the [Raspberry Pi 4 pin map]({{ suite }}/pin-atlas/boards/raspberry-pi-4/) against the module, voltage, and wiring requirements of the [MCP2515 lab]({{ suite }}/wire/buses/can/labs/#raspberry-pi-mcp2515).
 

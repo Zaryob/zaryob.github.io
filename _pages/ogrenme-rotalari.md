@@ -37,9 +37,9 @@ Bir konu seçin. Her rota, önce neyi okuyacağınızı, ardından hangi gözlem
 
 ## CAN çerçevesinden kayda ve donanıma {#can}
 
-**Ön bilgi:** Çerçeve ve örnek kayıt incelemesi için tarayıcı yeterli. `vcan` aşaması uyumlu Linux, fiziksel aşama ayrı bir masaüstü düzeneği gerektirir. Wire’ın bağlı teknik sayfaları İngilizcedir.
+**Ön bilgi:** Çerçeve ve örnek kayıt incelemesi için tarayıcı yeterli. `vcan` aşaması uyumlu Linux, fiziksel aşama ayrı bir masaüstü düzeneği gerektirir. Wire’ın CAN başvurusu ve laboratuvar metinleri İngilizcedir.
 
-1. **Wire** · [CAN ve CAN FD başvurusunda]({{ suite }}/wire/tr/buses/can/) kimlikleri ve veri uzunluğunu inceleyin. [Kayıt analiz aracında]({{ suite }}/wire/tr/buses/can/analyzer/) örnek kaydı açıp bir kimliğin gözlenen aralıklarını karşılaştırın.
+1. **Wire** · [Örnek kaydı aç]({{ suite }}/wire/tr/buses/can/analyzer/?sample=periodic) bağlantısıyla `123` kimliğinin gözlenen aralıklarını karşılaştırın. Kimlik ve veri uzunluğu için [CAN ve CAN FD başvurusuna]({{ suite }}/wire/tr/buses/can/) bakın.
 2. **Wire** · [Sanal CAN deneyinde]({{ suite }}/wire/tr/buses/can/labs/#virtual-can) Linux üzerinde kayıt alın. Bu aşamada gözlemler SocketCAN ve sanal arayüzle sınırlıdır.
 3. **Pin Atlas ve Wire** · Fiziksel aşamaya geçerseniz [Raspberry Pi 4 pin eşlemesini]({{ suite }}/pin-atlas/tr/boards/raspberry-pi-4/) ve [MCP2515 deneyinin]({{ suite }}/wire/tr/buses/can/labs/#raspberry-pi-mcp2515) modül, gerilim ve bağlantı koşullarını birlikte kontrol edin.
 
