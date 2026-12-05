@@ -714,20 +714,41 @@
     let settled = false; // The list shows the finished results for the current query.
     let openFirst = false; // Enter was pressed before those results arrived.
     const normalize = text => text.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i');
+    const termsFor = query => normalize(query).split(/\s+/).filter(Boolean);
+    const resultBases = new Map([['wire/', wireRoot], ['execmap/', execmapRoot], ['syscall/', syscallRoot], ['pin-atlas/', pinAtlasRoot]]);
+    const resultBase = type => resultBases.get(type)
+      || (typeof type === 'string' && type.startsWith('kılavuzlar') ? guidesRoot : suite);
+    const summarize = (record, query) => {
+      const terms = termsFor(query);
+      for (const value of [record.excerpt, record.description, record.text, record.title]) {
+        if (typeof value !== 'string') continue;
+        const source = value.normalize('NFC').replace(/\s+/g, ' ').trim();
+        for (const word of source.matchAll(/\S+/g)) {
+          const normalized = normalize(word[0]);
+          const term = terms.find(term => normalized.includes(term));
+          if (!term) continue;
+          const offset = word.index + normalized.indexOf(term);
+          const start = Math.max(0, offset - 55);
+          const end = Math.min(source.length, offset + Math.max(term.length, 105));
+          return { before: (start ? '…' : '') + source.slice(start, offset), match: source.slice(offset, offset + term.length), after: source.slice(offset + term.length, end) + (end < source.length ? '…' : '') };
+        }
+      }
+      return [record.excerpt, record.description].find(value => typeof value === 'string');
+    };
     const addResult = (title, url, type, language, excerpt, searchQuery = '') => {
       // Index records come from other repositories; skip malformed ones instead of failing the search.
       if (typeof title !== 'string' || typeof url !== 'string') return;
       if (typeof type !== 'string') type = 'sayfalar/';
       const item = document.createElement('li');
       const link = document.createElement('a');
-      const base = type === 'wire/' ? wireRoot : type === 'execmap/' ? execmapRoot : type === 'syscall/' ? syscallRoot : type === 'pin-atlas/' ? pinAtlasRoot : (type.startsWith('kılavuzlar') ? guidesRoot : suite);
+      const base = resultBase(type);
       let address;
       try { address = new URL(url, base); } catch { return; }
       if (!['http:', 'https:'].includes(address.protocol) || address.origin !== base.origin) return;
       // Carry only an explicit preference; a browser-language guess must not become one downstream.
       const preference = window.ZaryobLanguage;
       const preferred = preference?.explicit ? preference.language : root.lang;
-      if (!language && preferred === 'tr' && ['syscall/', 'pin-atlas/'].includes(type) && address.pathname === base.pathname) {
+      if ((language || preferred) === 'tr' && ['syscall/', 'pin-atlas/'].includes(type) && address.pathname === base.pathname) {
         address.pathname = new URL('tr/', base).pathname;
       }
       if (searchQuery && !address.searchParams.has('highlight') && !['syscall/', 'pin-atlas/'].includes(type)) {
@@ -740,31 +761,67 @@
       link.append(label, document.createTextNode(' ' + title));
       if (excerpt) {
         const snippet = document.createElement('small');
-        snippet.textContent = excerpt;
+        if (typeof excerpt === 'string') snippet.textContent = excerpt;
+        else {
+          const mark = document.createElement('mark');
+          mark.className = 'console-highlight';
+          mark.textContent = excerpt.match;
+          snippet.append(excerpt.before, mark, excerpt.after);
+        }
         link.append(snippet);
       }
       item.append(link);
       results.append(item);
       return true;
     };
-    const loadFallback = () => fallbackIndex ||= Promise.allSettled(['search.json', 'kilavuzlar/search.json', 'syscall/search.json', 'pin-atlas/search.json'].map(async path => {
-      const response = await fetch(new URL(path, suite));
+    const loadRecords = async base => {
+      const response = await fetch(new URL('search.json', base));
       if (!response.ok) throw new Error('Search index unavailable');
-      return response.json();
-    }));
+      const records = await response.json();
+      if (!Array.isArray(records)) throw new Error('Invalid search index');
+      return records;
+    };
     const loadAdapter = (type, base) => {
-      if (!adapterIndexes.has(type)) adapterIndexes.set(type, fetch(new URL('search.json', base)).then(async response => {
-        if (!response.ok) throw new Error('Search adapter unavailable');
-        const records = await response.json();
-        if (!Array.isArray(records)) throw new Error('Invalid search adapter');
-        return records.filter(record => record && typeof record.title === 'string' && typeof record.url === 'string')
-          .map(record => ({ ...record, type }));
-      }).catch(error => { adapterIndexes.delete(type); throw error; }));
+      if (!adapterIndexes.has(type)) adapterIndexes.set(type, loadRecords(base)
+        .then(records => records.filter(record => typeof record?.title === 'string' && typeof record.url === 'string')
+          .map(record => ({ ...record, type })))
+        .catch(error => { adapterIndexes.delete(type); throw error; }));
       return adapterIndexes.get(type);
     };
+    const loadFallback = () => fallbackIndex ||= Promise.allSettled([
+      loadRecords(suite), loadRecords(guidesRoot), loadAdapter('syscall/', syscallRoot), loadRecords(pinAtlasRoot),
+    ]);
     const matchRecords = (records, query) => {
-      const terms = normalize(query).split(/\s+/).filter(Boolean);
+      const terms = termsFor(query);
       return records.filter(record => record && typeof record === 'object' && terms.every(term => normalize(`${record.title} ${record.description || ''} ${record.text || ''}`).includes(term)));
+    };
+    const preferTranslations = (records, language) => {
+      const unique = new Map();
+      for (const record of records) {
+        if (typeof record.url !== 'string' || typeof record.title !== 'string') continue;
+        const base = resultBase(record.type);
+        let address;
+        try { address = new URL(record.url, base); } catch { continue; }
+        if (address.origin !== base.origin) continue;
+        const path = address.pathname;
+        const relative = path.startsWith(base.pathname) ? path.slice(base.pathname.length) : path;
+        const translationKey = typeof record.translation_key === 'string' ? record.translation_key : '';
+        const key = base.href + (translationKey || relative.replace(/^(?:en|tr)\//, '') + address.search + address.hash);
+        if (!unique.has(key) || record.lang === language) unique.set(key, record);
+      }
+      return [...unique.values()];
+    };
+    const exactSyscall = async (query, language) => {
+      const name = normalize(query).replace(/\(\)$/, '');
+      if (!/^[a-z_][a-z_0-9]*$/.test(name)) return;
+      const records = await loadAdapter('syscall/', syscallRoot);
+      const titles = name.startsWith('sys_') ? [`sys_${name}`, name] : [`sys_${name}`];
+      for (const title of titles) {
+        const record = records.find(record => record.lang === language && record.title === title && record.url.startsWith('?arch='));
+        if (!record) continue;
+        const call = title.slice(4);
+        return { ...record, title: call, url: `${language === 'tr' ? 'tr/' : ''}call/${call}/` };
+      }
     };
     const loadIndex = async createInstance => {
       const language = uiLanguage();
@@ -821,9 +878,11 @@
       if (!query) return;
       let matches;
       let message = '{count} content results';
+      const language = uiLanguage() === 'tr' ? 'tr' : 'en';
+      const exactResult = exactSyscall(query, language).catch(() => undefined);
       // Node-built sites have independent indexes, even when Pagefind is healthy.
       const adapterResults = Promise.all([['execmap/', execmapRoot], ['wire/', wireRoot]].map(([type, base]) =>
-        loadAdapter(type, base).then(records => ({ records: matchRecords(records, query), failed: false }))
+        loadAdapter(type, base).then(records => ({ records: preferTranslations(matchRecords(records, query), language), failed: false }))
           .catch(() => ({ records: [], failed: true }))));
       try {
         const { createInstance } = await import(new URL('pagefind/pagefind.js', suite).href);
@@ -840,28 +899,35 @@
           title: result.meta.title || result.url,
           type: result.meta.type || 'sayfalar/',
           url: result.url,
-          excerpt: result.plain_excerpt,
+          excerpt: result.plain_excerpt?.replaceAll('&lt;', '<').replaceAll('&gt;', '>'),
+          text: result.content,
           lang: uiLanguage(),
         }));
       } catch {
         const items = await loadFallback();
-        matches = matchRecords(items.flatMap(item => item.status === 'fulfilled' && Array.isArray(item.value) ? item.value : []), query).slice(0, 12);
+        const available = items.flatMap(item => item.status === 'fulfilled' ? item.value : []);
+        matches = preferTranslations(matchRecords(available, query), language).slice(0, 12);
         message = items.some(item => item.status === 'rejected')
           ? 'Some indexes could not be loaded. Available results are shown.'
           : 'Full-text search unavailable. Showing title and topic matches.';
       }
-      const adapters = await adapterResults;
+      const [adapters, exact] = await Promise.all([adapterResults, exactResult]);
       // Interleave adapters so either site can contribute without displacing all Pagefind matches.
       const extra = [];
       for (let i = 0; i < 6; i++) for (const adapter of adapters) {
         if (adapter.records[i]) extra.push(adapter.records[i]);
       }
-      matches = [...extra.slice(0, 6), ...matches].slice(0, 12);
+      matches = [...extra.slice(0, 6), ...matches];
       if (adapters.some(adapter => adapter.failed)) message = 'Some indexes could not be loaded. Available results are shown.';
       if (current !== request) return;
       results.replaceChildren();
       let count = 0;
-      for (const record of matches) if (addResult(record.title, record.url, record.type, record.lang, record.excerpt, query)) count++;
+      if (exact && addResult(exact.title, exact.url, exact.type, exact.lang, summarize(exact, query))) count++;
+      for (const record of matches) {
+        if (count === 12) break;
+        if (exact && record.type === 'syscall/' && record.title === `sys_${exact.title}`) continue;
+        if (addResult(record.title, record.url, record.type, record.lang, summarize(record, query), query)) count++;
+      }
       addSyscallResult(query);
       addPinAtlasResult(query);
       status.textContent = t(message, { count });
