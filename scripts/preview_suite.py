@@ -47,6 +47,13 @@ class SuiteHandler(SimpleHTTPRequestHandler):
         self.directory = str(ROOT / '_site')
         return super().translate_path(path)
 
+    def end_headers(self):
+        # A preview serves files that change between reloads; a cached stylesheet or
+        # script beside fresh HTML shows a page that never existed.
+        if 'Cache-Control' not in {line.split(b':', 1)[0].decode().strip() for line in getattr(self, '_headers_buffer', [])}:
+            self.send_header('Cache-Control', 'no-store')
+        super().end_headers()
+
     def send_head(self):
         path = Path(self.translate_path(self.path))
         if path.is_dir() and urlsplit(self.path).path.endswith('/'):
