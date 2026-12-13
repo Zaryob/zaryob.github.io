@@ -289,6 +289,82 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
 .suite-footer__top { gap: .5em; margin-inline-start: 16px; }
 @media (max-width: 560px) { .suite-footer__inner { padding: 24px 16px 12px; } }
 @media print { .suite-footer { display: none; } }
+/* Section bar under the site header, shared by wire, syscall and Pin Atlas: one primary entry,
+   the location, then the section's own links. Every site narrows the same way: the location
+   line goes below 900px, and on a phone the bar is the primary entry with its link beside it,
+   or two or three links on one row beneath. */
+.console-topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 54px; padding: 8px var(--gutter); border-bottom: 1px solid var(--line); background: var(--paper); font-family: var(--font-mono); }
+.console-topbar :is(.console-topbar__primary, .console-topbar__link) { display: inline-flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box; width: auto; max-width: none; margin: 0; border: 1px solid var(--control-border); border-radius: 3px; font: 400 var(--text-xs)/1.5 var(--font-mono); letter-spacing: 0; text-transform: none; text-decoration: none; white-space: nowrap; cursor: pointer; }
+/* With very large text the primary entry may wrap its label rather than widen the page. */
+.console-topbar .console-topbar__primary { flex: 0 1 auto; flex-wrap: wrap; min-width: 0; max-width: 100%; white-space: normal; min-height: 38px; padding: 7px 14px; border-color: var(--accent); background: var(--accent); color: var(--paper); font-size: var(--text-sm); font-weight: 500; }
+.console-topbar .console-topbar__primary:hover { background: color-mix(in srgb, var(--accent) 85%, var(--ink)); color: var(--paper); }
+.console-topbar .console-topbar__primary:disabled { cursor: progress; opacity: .7; }
+.console-topbar__count { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 19px; padding: 0 6px; border: 1px solid color-mix(in srgb, currentColor 40%, transparent); border-radius: 999px; background: color-mix(in srgb, currentColor 18%, transparent); font-size: var(--text-xs); font-weight: 600; line-height: 1; }
+/* The links are quiet text, not boxes: the primary entry is the only button in the bar. */
+.console-topbar .console-topbar__link { flex: 0 0 auto; min-height: 36px; padding: 6px 10px; border-color: transparent; border-radius: 2px; background: transparent; color: var(--muted); }
+.console-topbar .console-topbar__link:hover { background: var(--surface); color: var(--ink); }
+.console-topbar .console-topbar__link[aria-current] { border-radius: 0; box-shadow: inset 0 -2px var(--accent); color: var(--accent); }
+.console-topbar :is(.console-topbar__primary, .console-topbar__link, .console-topbar__home):focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
+.console-topbar .console-topbar__primary:focus-visible { outline-color: var(--paper); }
+.console-topbar :is(.console-topbar__primary, .console-topbar__link, .console-topbar__home) svg { width: 15px; height: 15px; flex-shrink: 0; }
+.console-topbar__crumbs { flex: 1 1 0; display: flex; align-items: center; gap: 8px; min-width: 0; margin: 0; overflow: hidden; color: var(--muted); font-size: var(--text-xs); white-space: nowrap; }
+/* Only the page's own name gives way when the line is short. */
+.console-topbar__crumbs > * { flex-shrink: 0; }
+.console-topbar__crumbs > strong { flex-shrink: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.console-topbar__crumbs > strong { color: var(--ink); font-weight: 500; }
+.console-topbar .console-topbar__home { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; min-height: 36px; color: var(--muted); text-decoration: none; }
+.console-topbar .console-topbar__home:hover { color: var(--accent); }
+.console-topbar__sep { flex-shrink: 0; color: var(--line); user-select: none; }
+.console-topbar__links { flex: 0 1 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 2px; min-width: 0; margin-left: auto; }
+/* A menu in the bar gathers a section's secondary pages behind one entry, in the manner of the
+   project switcher in the header, so the bar itself stays three items long. */
+.console-topbar__menu { position: relative; flex: 0 0 auto; margin: 0; }
+.console-topbar__menu > summary { list-style: none; }
+.console-topbar__menu > summary::-webkit-details-marker { display: none; }
+.console-topbar__menu > summary::after { content: "▾"; content: "▾" / ""; color: var(--accent); transition: transform .15s; }
+.console-topbar__menu[open] > summary::after { transform: rotate(180deg); }
+.console-topbar__menu[open] > summary, .console-topbar__menu:has([aria-current]) > summary { color: var(--accent); }
+.console-topbar__menu-panel { position: absolute; z-index: 30; top: calc(100% + 8px); right: 0; width: max-content; min-width: 17rem; max-width: calc(100vw - 2 * var(--gutter)); padding: 6px; border: 1px solid var(--control-border); border-radius: 3px; background: var(--paper); box-shadow: 0 12px 28px rgba(0, 0, 0, .28); }
+.console-topbar__menu-panel a { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1px; min-height: 44px; padding: 8px 12px; border-radius: 2px; color: var(--ink); font: var(--text-sm)/1.45 var(--font-mono); text-decoration: none; }
+.console-topbar__menu-panel a small { color: var(--muted); font-size: var(--text-xs); }
+.console-topbar__menu-panel a:hover, .console-topbar__menu-panel a[aria-current] { background: var(--surface); color: var(--accent); }
+.console-topbar__menu-panel a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+/* On a phone the panel hangs from the bar itself and spans it, whatever the entry's position. */
+@media (max-width: 640px) {
+  .console-topbar:has(.console-topbar__menu) { position: relative; }
+  .console-topbar__menu { position: static; }
+  .console-topbar__menu-panel { top: 100%; right: var(--gutter); left: var(--gutter); width: auto; min-width: 0; max-width: none; }
+}
+@media (max-width: 1023px) {
+  /* Four or more links no longer fit beside the primary entry: they take the next row as one line
+     that scrolls sideways, faded at its right edge. A site with that many should use a menu. */
+  .console-topbar__links:has(> :nth-child(4)) { flex: 1 1 100%; justify-content: flex-start; margin-left: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter) calc(var(--gutter) + 24px); -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
+  .console-topbar__links::-webkit-scrollbar { display: none; }
+  .console-topbar__links:has(> :nth-child(4)) > * { flex-shrink: 0; }
+}
+/* Below 900px the bar is one row: the page heading right below already says where the
+   reader is, so the location line goes. */
+@media (max-width: 900px) {
+  .console-topbar__crumbs { display: none; }
+}
+@media (max-width: 640px) {
+  /* Two or three links take a second row; a single entry stays beside the primary one. */
+  .console-topbar:has(.console-topbar__links > :only-child) { flex-wrap: nowrap; }
+  .console-topbar:has(.console-topbar__links > :only-child) .console-topbar__links { flex: 0 0 auto; }
+  .console-topbar__links:has(> :nth-child(2)) { flex: 1 1 100%; flex-wrap: nowrap; justify-content: flex-start; margin-left: 0; overflow-x: auto; scrollbar-width: none; }
+  .console-topbar__links:has(> :nth-child(2)) > * { flex-shrink: 0; }
+  /* Labels alone fit three links on that row; their icons are decoration. */
+  .console-topbar__links:has(> :nth-child(2)) .console-topbar__link { padding-inline: 8px; }
+  .console-topbar__links:has(> :nth-child(2)) .console-topbar__link svg { display: none; }
+  .console-topbar__links:has(> :nth-child(4)) { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter) calc(var(--gutter) + 24px); -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
+  /* An entry with an icon may drop its label here; its accessible name stays. */
+  .console-topbar .console-topbar__link--icon-on-phone { min-width: 44px; padding-inline: 10px; }
+  .console-topbar__link--icon-on-phone > span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+@media (pointer: coarse) {
+  .console-topbar :is(.console-topbar__primary, .console-topbar__link, .console-topbar__home) { min-height: 44px; }
+}
+@media print { .console-topbar { display: none; } }
 .console-hints { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .console-hints kbd:not(:first-child) { margin-left: 12px; }
 /* A touch-only device has no keyboard to press these keys on, so its key hints are dropped.

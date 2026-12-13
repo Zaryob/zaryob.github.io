@@ -678,7 +678,8 @@
     document.querySelectorAll('[data-console-search]').forEach(button => {
       button.setAttribute('aria-keyshortcuts', slashIsLocal ? 'Control+K Meta+K' : '/ Control+K Meta+K');
       const hint = button.querySelector('kbd');
-      if (hint && slashIsLocal) hint.textContent = modifierKey;
+      // One hint on every site: Ctrl/⌘ K opens this search everywhere, "/" only where the page has no search of its own.
+      if (hint) hint.textContent = modifierKey;
     });
 
     const searchTriggers = document.querySelectorAll('[data-console-search], [data-console-search-compact]');
@@ -1013,3 +1014,18 @@
     });
   });
 })();
+
+// Section bar menu (<details data-console-topbar-menu>): closes on a click outside it,
+// on a choice inside it, and on Escape, which returns focus to its summary.
+document.addEventListener('click', event => {
+  for (const menu of document.querySelectorAll('details[data-console-topbar-menu][open]')) {
+    if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+  }
+});
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  const menu = document.querySelector('details[data-console-topbar-menu][open]');
+  if (!menu) return;
+  menu.open = false;
+  menu.querySelector('summary').focus();
+});
