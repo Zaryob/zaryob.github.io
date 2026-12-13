@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://zaryob.github.io/sitemap-index.xml
 Sitemap: https://zaryob.github.io/sitemap.xml
 Sitemap: https://zaryob.github.io/kilavuzlar/sitemap.xml
 Sitemap: https://zaryob.github.io/syscall/sitemap.xml

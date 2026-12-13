@@ -1,0 +1,14 @@
+---
+layout: null
+permalink: /sitemap-index.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{% comment %}
+One entry point for the six sites published under this origin: this site's
+sitemap.xml and the sitemap each project site builds for itself.
+{% endcomment %}
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>{{ '/sitemap.xml' | absolute_url }}</loc></sitemap>
+{% for name in site.suite_sitemaps %}  <sitemap><loc>{{ site.suite_url }}/{{ name }}/sitemap.xml</loc></sitemap>
+{% endfor %}</sitemapindex>

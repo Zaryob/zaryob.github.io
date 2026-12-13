@@ -58,4 +58,6 @@ plugins:
 
 # Common Zaryob navigation; override suite_url for a combined local preview.
 suite_url: "https://zaryob.github.io"
+# Project sites listed in sitemap-index.xml, each with its own sitemap.xml.
+suite_sitemaps: [kilavuzlar, syscall, pin-atlas, execmap, wire]
 suite_section: home
