@@ -8,11 +8,11 @@
 @font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-SemiBoldItalic.woff2") format("woff2"); font-style: italic; font-weight: 600; font-display: swap; }
 :root {
   color-scheme: light;
-  --paper: #f5f3ed; --surface: #eeece5; --wash: #e8e6df;
-  --ink: #252a30; --muted: #59616c; --line: #c7c9c8;
-  --accent: #815310; --accent-dark: #815310; --link: #815310;
-  --red: #815310; --dark: #eeece5; --success: #37643b;
-  --warning: #815310; --danger: #a02d35; --info: #2f5f8f; --selection: #ded5bd; --control-border: #9d814f;
+  --paper: #f6f7f8; --surface: #eceef0; --wash: #e3e6e9;
+  --ink: #111417; --muted: #5b636c; --line: #cfd4d9;
+  --accent: #0a733f; --accent-dark: #0a733f; --link: #0a733f;
+  --red: #c4271c; --dark: #eceef0; --success: #186d34;
+  --warning: #785c00; --danger: #b3261e; --info: #1b5fb8; --selection: #d9dde1; --control-border: #7a828b;
   --success-surface: color-mix(in srgb, var(--success) 12%, var(--paper));
   --warning-surface: color-mix(in srgb, var(--warning) 12%, var(--paper));
   --danger-surface: color-mix(in srgb, var(--danger) 12%, var(--paper));
@@ -38,20 +38,20 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #171a1f; --surface: #20242b; --wash: #272c34;
-  --ink: #dce0e6; --muted: #a5adb8; --line: #363e49;
-  --accent: #e2b56f; --accent-dark: #e2b56f; --link: #e2b56f;
-  --red: #e2b56f; --dark: #20242b; --success: #a7ca9b;
-  --warning: #e2b56f; --danger: #f2a0a3; --info: #9cc0e4; --selection: #48402d; --control-border: #8e7959;
+  --paper: #0c0e10; --surface: #15181b; --wash: #1c2024;
+  --ink: #d9dee3; --muted: #8f99a3; --line: #2a3036;
+  --accent: #4fd389; --accent-dark: #4fd389; --link: #4fd389;
+  --red: #ff7a6b; --dark: #15181b; --success: #5ee08f;
+  --warning: #e8c547; --danger: #ff8a80; --info: #6aa8ff; --selection: #2a3036; --control-border: #626b76;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     color-scheme: dark;
-    --paper: #171a1f; --surface: #20242b; --wash: #272c34;
-    --ink: #dce0e6; --muted: #a5adb8; --line: #363e49;
-    --accent: #e2b56f; --accent-dark: #e2b56f; --link: #e2b56f;
-    --red: #e2b56f; --dark: #20242b; --success: #a7ca9b;
-    --warning: #e2b56f; --danger: #f2a0a3; --info: #9cc0e4; --selection: #48402d; --control-border: #8e7959;
+    --paper: #0c0e10; --surface: #15181b; --wash: #1c2024;
+    --ink: #d9dee3; --muted: #8f99a3; --line: #2a3036;
+    --accent: #4fd389; --accent-dark: #4fd389; --link: #4fd389;
+    --red: #ff7a6b; --dark: #15181b; --success: #5ee08f;
+    --warning: #e8c547; --danger: #ff8a80; --info: #6aa8ff; --selection: #2a3036; --control-border: #626b76;
   }
 }
 * { box-sizing: border-box; }
@@ -91,7 +91,7 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
 .console-site input::placeholder { color: var(--muted); opacity: 1; }
 .console-site input:is([type="checkbox"],[type="radio"]) { min-height: auto; padding: 0; accent-color: var(--accent); }
 .console-site :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-.console-site ::selection { background: var(--selection); color: var(--ink); }
+.console-site ::selection { background: var(--ink); color: var(--paper); }
 .console-site pre { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 2px; padding: 20px; overflow-x: auto; font-size: var(--text-sm); line-height: 1.8; }
 .console-site code { color: inherit; font-size: 1em; }
 .console-site :not(pre) > code { background: var(--surface); padding: .1em .25em; overflow-wrap: anywhere; }
@@ -162,7 +162,7 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
   border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--muted);
   font: var(--text-xs)/1.45 var(--font-mono); text-align: center;
 }
-.console-header :is(.console-search-open,.console-theme,.console-language):hover { border-color: var(--accent); background: var(--surface); color: var(--ink); }
+.console-header :is(.console-search-open,.console-theme,.console-language):hover { border-color: var(--ink); background: transparent; color: var(--ink); }
 .console-header .console-search-open:hover kbd { border-color: var(--control-border); color: var(--accent); }
 .console-header .console-search-open:active { background: var(--selection); }
 :is(.console-theme,.console-language) select {
@@ -198,7 +198,7 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
   font: var(--text-base)/1.5 var(--font-mono); white-space: nowrap; cursor: pointer; position: relative; text-align: left;
 }
 .console-header .console-dropdown-button:hover, .console-dropdown.is-open .console-dropdown-button {
-  border-color: var(--accent); background: var(--surface); color: var(--ink);
+  border-color: var(--ink); background: transparent; color: var(--ink);
 }
 .console-dropdown-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .console-dropdown-prompt { display: inline; color: var(--muted); text-transform: lowercase; }
@@ -239,10 +239,10 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
 .console-site .skip-link { position: fixed; top: -100px; left: 16px; z-index: 50; background: var(--surface); color: var(--ink); padding: 8px 14px; transform: none; }
 .console-site .skip-link:focus { top: 10px; }
 /* Landing hero shared by the suite: prompt line, title and lead on the left, a small terminal panel on the right. */
-.console-hero { --hero-green: #37643b; --hero-red: #a02d35; --hero-blue: #2f5f8f; border-bottom: 1px solid var(--line); }
-:root[data-theme="dark"] .console-hero { --hero-green: #a7ca9b; --hero-red: #f2a0a3; --hero-blue: #9cc0e4; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme]) .console-hero { --hero-green: #a7ca9b; --hero-red: #f2a0a3; --hero-blue: #9cc0e4; } }
-.console-hero { background: repeating-linear-gradient(to bottom, transparent 0 41px, color-mix(in srgb, var(--line) 35%, transparent) 41px 42px), var(--paper); }
+.console-hero { --hero-green: #186d34; --hero-red: #c4271c; --hero-blue: #1b5fb8; border-bottom: 1px solid var(--line); }
+:root[data-theme="dark"] .console-hero { --hero-green: #5ee08f; --hero-red: #ff7a6b; --hero-blue: #6aa8ff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .console-hero { --hero-green: #5ee08f; --hero-red: #ff7a6b; --hero-blue: #6aa8ff; } }
+.console-hero { background: var(--paper); }
 .console-hero__inner { max-width: var(--shell-width); margin: 0 auto; padding: clamp(28px, 5vw, 64px) var(--gutter); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 31rem); gap: 28px 56px; align-items: center; }
 .console-hero__prompt { grid-column: 1 / -1; margin: 0; font: 500 var(--text-h4)/1.4 var(--font-mono); color: var(--ink); overflow-wrap: anywhere; }
 .console-hero__prompt b { color: var(--accent); font-weight: 500; }
@@ -254,7 +254,7 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
 .console-site .console-hero__title, .pin-atlas-site .console-hero__title, .console-hero__title { margin: 0; font: 500 var(--text-hero)/1.1 var(--font-mono); letter-spacing: -.02em; color: var(--ink); text-wrap: balance; overflow-wrap: anywhere; }
 .console-hero__lead { margin: 18px 0 0; max-width: 36rem; font: 400 var(--text-prose)/1.6 var(--font-prose); color: var(--muted); }
 .console-hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.console-hero__panel { margin: 0; min-width: 0; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); overflow: hidden; }
+.console-hero__panel { margin: 0; min-width: 0; border: 1px solid var(--line); border-radius: 0; background: transparent; overflow: hidden; }
 .console-hero__panel-head { display: flex; justify-content: space-between; gap: 12px; padding: 9px 16px; border-bottom: 1px solid var(--line); color: var(--muted); font: 400 var(--text-xs)/1.5 var(--font-mono); }
 .console-hero__screen { margin: 0; padding: 16px 18px 18px; overflow-x: auto; white-space: pre; color: var(--ink); font: 400 var(--text-sm)/1.75 var(--font-mono); }
 .console-hero__screen a { color: var(--accent); text-decoration: none; }
@@ -296,8 +296,8 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
 .console-topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 54px; padding: 8px var(--gutter); border-bottom: 1px solid var(--line); background: var(--paper); font-family: var(--font-mono); }
 .console-topbar :is(.console-topbar__primary, .console-topbar__link) { display: inline-flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box; width: auto; max-width: none; margin: 0; border: 1px solid var(--control-border); border-radius: 3px; font: 400 var(--text-xs)/1.5 var(--font-mono); letter-spacing: 0; text-transform: none; text-decoration: none; white-space: nowrap; cursor: pointer; }
 /* With very large text the primary entry may wrap its label rather than widen the page. */
-.console-topbar .console-topbar__primary { flex: 0 1 auto; flex-wrap: wrap; min-width: 0; max-width: 100%; white-space: normal; min-height: 38px; padding: 7px 14px; border-color: var(--accent); background: var(--accent); color: var(--paper); font-size: var(--text-sm); font-weight: 500; }
-.console-topbar .console-topbar__primary:hover { background: color-mix(in srgb, var(--accent) 85%, var(--ink)); color: var(--paper); }
+.console-topbar .console-topbar__primary { flex: 0 1 auto; flex-wrap: wrap; min-width: 0; max-width: 100%; white-space: normal; min-height: 38px; padding: 7px 14px; border-color: var(--ink); border-radius: 0; background: var(--ink); color: var(--paper); font-size: var(--text-sm); font-weight: 500; }
+.console-topbar .console-topbar__primary:hover { border-color: var(--accent); background: var(--accent); color: var(--paper); }
 .console-topbar .console-topbar__primary:disabled { cursor: progress; opacity: .7; }
 .console-topbar__count { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 19px; padding: 0 6px; border: 1px solid color-mix(in srgb, currentColor 40%, transparent); border-radius: 999px; background: color-mix(in srgb, currentColor 18%, transparent); font-size: var(--text-xs); font-weight: 600; line-height: 1; }
 /* The links are quiet text, not boxes: the primary entry is the only button in the bar. */
@@ -550,3 +550,17 @@ html.console-scroll-locked .console-header { z-index: 45; }
 .console-declaration > button { position: static; min-height: 44px !important; max-width: 9rem; padding: 6px 10px !important; font-size: var(--text-xs) !important; overflow-wrap: anywhere; }
 
 @media (min-width: 1181px) { .console-tools { min-width: 0; max-width: 100%; flex-wrap: wrap; } }
+
+/* One colour per site on the neutral shell: each site keeps the same terminal shape
+   and marks itself with a single accent, light and dark. */
+body.console-site { --site-light: #0a733f; --site-dark: #4fd389; }
+body.console-guides { --site-light: #1a5fc8; --site-dark: #6aa8ff; }
+body.console-syscall { --site-light: #b1287a; --site-dark: #f07ac0; }
+body.pin-atlas-site { --site-light: #0a716a; --site-dark: #45d3c6; }
+body.execmap-site { --site-light: #c4271c; --site-dark: #ff7a6b; }
+body.wire-site { --site-light: #6a3fc1; --site-dark: #b29bff; }
+body.console-site, body.pin-atlas-site { --accent: var(--site-light); --accent-dark: var(--site-light); --link: var(--site-light); }
+:root[data-theme="dark"] body.console-site, :root[data-theme="dark"] body.pin-atlas-site { --accent: var(--site-dark); --accent-dark: var(--site-dark); --link: var(--site-dark); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) body.console-site, :root:not([data-theme]) body.pin-atlas-site { --accent: var(--site-dark); --accent-dark: var(--site-dark); --link: var(--site-dark); }
+}

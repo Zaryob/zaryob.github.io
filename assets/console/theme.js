@@ -11,7 +11,7 @@
   if (!['system', 'light', 'dark'].includes(preference)) preference = 'system';
   const apply = () => {
     root.dataset.theme = preference === 'system' ? (system.matches ? 'dark' : 'light') : preference;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', root.dataset.theme === 'dark' ? '#171a1f' : '#f5f3ed');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', root.dataset.theme === 'dark' ? '#0c0e10' : '#f6f7f8');
   };
   apply();
   system.addEventListener('change', apply);
