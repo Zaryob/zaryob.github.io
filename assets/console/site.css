@@ -78,7 +78,7 @@
 .console-home .page-intro { color: var(--muted); font-size: var(--text-base); }
 .console-home .section-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; padding-bottom: 14px; margin-bottom: 24px; border-bottom: 1px solid var(--line); }
 .console-home .section-heading h2 { font-size: var(--text-h3); font-weight: 600; letter-spacing: 0; color: var(--ink); margin: 0; }
-.console-home #projects-heading { font-size: var(--text-h4); font-weight: 500; }
+
 .console-home .section-heading a { font-size: var(--text-sm); font-weight: 500; color: var(--accent); text-decoration: none; transition: color 0.15s ease; }
 .console-home .section-heading a:hover { color: var(--ink); text-decoration: underline; }
 .console-home .content-section + .content-section { margin-top: 56px; }

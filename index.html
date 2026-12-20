@@ -22,7 +22,9 @@ description: "Süleyman Poyraz'ın açık kaynak projeleri ve Linux, sistem yaz�
 </section>
 
 <section class="content-section home-start" aria-labelledby="start-heading">
-  <h2 id="start-heading"><span data-i18n="Start here">Buradan başla</span></h2>
+  <div class="section-heading">
+    <h2 id="start-heading"><span data-i18n="Start here">Buradan başla</span></h2>
+  </div>
   {% assign start_post = site.posts | where: "translation_key", "why-is-c-still-not-dying" | where: "lang", "tr" | first %}
   <ul class="home-start__list">
     <li><span class="home-start__kind" data-i18n="Post">Yazı</span> <a href="{{ start_post.url | relative_url }}">{{ start_post.title }}</a></li>
