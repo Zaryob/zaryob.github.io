@@ -2,9 +2,18 @@
 layout: default
 ---
 
+{% assign post_lang = page.lang | default: 'tr' %}
 {% include console-content-language.html %}
 <div class="read-progress" aria-hidden="true" hidden></div>
 <article class="post-layout" lang="{{ page.lang | default: 'tr' }}">
+  {% assign post_year = page.date | date: '%Y' | plus: 0 %}
+  {% if post_year <= 2021 %}
+  <p class="post-old-note">{% if page.lang == 'en' %}Written in {{ post_year }}; some details may be out of date.{% else %}Bu yazı {{ post_year }} yılında yazıldı; bazı bilgiler eskimiş olabilir.{% endif %}</p>
+  {% endif %}
+  <div class="post-toc" data-pagefind-ignore hidden>
+    <p class="post-toc__title">{% if page.lang == 'en' %}Contents{% else %}İçindekiler{% endif %}</p>
+    <ol class="post-toc__list"></ol>
+  </div>
   <div class="post-content">
     {% comment %}
       The page title is the only h1. Posts that use "#" for their sections are
@@ -16,13 +25,66 @@ layout: default
     {{ content }}
     {% endif %}
   </div>
+  {% capture related_items %}
+    {% assign related_count = 0 %}
+    {% for candidate in site.posts %}
+      {% if related_count >= 3 %}{% break %}{% endif %}
+      {% if candidate.url == page.url %}{% continue %}{% endif %}
+      {% assign candidate_lang = candidate.lang | default: 'tr' %}
+      {% if candidate_lang != post_lang %}{% continue %}{% endif %}
+      {% assign shared_category = false %}
+      {% for candidate_category in candidate.categories %}
+        {% if candidate_category != 'genel' and page.categories contains candidate_category %}
+          {% assign shared_category = true %}{% break %}
+        {% endif %}
+      {% endfor %}
+      {% if shared_category %}
+      <li><a href="{{ candidate.url | relative_url }}">{{ candidate.title }}</a></li>
+      {% assign related_count = related_count | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  {% endcapture %}
   <nav class="post-end-nav" aria-label="{% if page.lang == 'en' %}Post navigation{% else %}Yazı gezinmesi{% endif %}" data-i18n-aria-label="Post navigation" data-pagefind-ignore>
-    {% if page.medium_url %}<a href="{{ page.medium_url }}" rel="alternate"><span data-i18n="Original post on Medium">{% if page.lang == 'en' %}Original post on Medium{% else %}Medium'daki özgün yazı{% endif %}</span></a><span aria-hidden="true"> · </span>{% endif %}
-    {% if page.lang == 'en' %}
-      <a href="{{ '/en/posts/' | relative_url }}"><span data-i18n="← All posts">← All posts</span></a>
-    {% else %}
-      <a href="{{ '/posts/' | relative_url }}"><span data-i18n="← All posts">← Tüm yazılar</span></a>
+    {% comment %}
+      page.previous / page.next span both languages, so a translated post's
+      neighbour is usually its own translation. Walk site.posts (newest first)
+      in this post's language instead: the one before it is newer, the one after it older.
+    {% endcomment %}
+    {% assign previous_post = nil %}
+    {% assign next_post = nil %}
+    {% assign newer_candidate = nil %}
+    {% assign found_page = false %}
+    {% for candidate in site.posts %}
+      {% assign candidate_lang = candidate.lang | default: 'tr' %}
+      {% if candidate_lang != post_lang %}{% continue %}{% endif %}
+      {% if found_page %}{% assign previous_post = candidate %}{% break %}{% endif %}
+      {% if candidate.url == page.url %}
+        {% assign found_page = true %}
+        {% assign next_post = newer_candidate %}
+      {% else %}
+        {% assign newer_candidate = candidate %}
+      {% endif %}
+    {% endfor %}
+    {% if previous_post or next_post %}
+    <div class="post-end-nav__adjacent">
+      {% if previous_post %}<a href="{{ previous_post.url | relative_url }}" rel="prev"><span data-i18n="← Previous post">{% if page.lang == 'en' %}← Previous post{% else %}← Önceki yazı{% endif %}</span>: {{ previous_post.title }}</a>{% endif %}
+      {% if next_post %}<a href="{{ next_post.url | relative_url }}" rel="next"><span data-i18n="Next post →">{% if page.lang == 'en' %}Next post →{% else %}Sonraki yazı →{% endif %}</span>: {{ next_post.title }}</a>{% endif %}
+    </div>
     {% endif %}
+    {% if related_count > 0 %}
+    <div class="post-end-nav__related">
+      <p class="post-end-nav__label">{% if page.lang == 'en' %}Related posts{% else %}İlgili yazılar{% endif %}</p>
+      <ul>{{ related_items }}</ul>
+    </div>
+    {% endif %}
+    <div class="post-end-nav__links">
+      {% if page.medium_url %}<a href="{{ page.medium_url }}" rel="alternate"><span data-i18n="Original post on Medium">{% if page.lang == 'en' %}Original post on Medium{% else %}Medium'daki özgün yazı{% endif %}</span></a>{% endif %}
+      {% if page.lang == 'en' %}
+        <a href="{{ '/en/posts/' | relative_url }}"><span data-i18n="← All posts">← All posts</span></a>
+      {% else %}
+        <a href="{{ '/posts/' | relative_url }}"><span data-i18n="← All posts">← Tüm yazılar</span></a>
+      {% endif %}
+    </div>
   </nav>
 </article>
 <script>
@@ -43,5 +105,33 @@ layout: default
   addEventListener('resize', request);
   addEventListener('load', request);
   update();
+})();
+(() => {
+  // Contents: a short list of the post's h2/h3 headings, shown only when there are enough of them.
+  const content = document.querySelector('.post-content');
+  const box = document.querySelector('.post-toc');
+  if (!content || !box) return;
+  const headings = Array.from(content.querySelectorAll('h2, h3'));
+  if (headings.length < 4) return;
+  const list = box.querySelector('.post-toc__list');
+  const slug = text => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/[^a-z0-9\u0131]+/g, '-').replace(/^-+|-+$/g, '') || 'bolum';
+  headings.forEach(heading => {
+    if (!heading.id) {
+      const base = slug(heading.textContent.trim());
+      let id = base;
+      let suffix = 2;
+      while (document.getElementById(id)) id = base + '-' + suffix++;
+      heading.id = id;
+    }
+    const item = document.createElement('li');
+    item.className = 'post-toc__item post-toc__item--' + heading.tagName.toLowerCase();
+    const link = document.createElement('a');
+    link.href = '#' + encodeURIComponent(heading.id);
+    link.textContent = heading.textContent.trim();
+    item.append(link);
+    list.append(item);
+  });
+  box.hidden = false;
 })();
 </script>
