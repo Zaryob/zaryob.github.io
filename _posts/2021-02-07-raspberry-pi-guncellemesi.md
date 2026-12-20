@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "Raspbian'ın son güncellemesiyle sisteme eklenen Microsoft deposunu ve dağıtımların şeffaflığını tartışıyor."
 title: "Linux Dağıtımları Bizlere Ne Kadar Şeffaf: Raspbian’ın Son Güncellemesinde, Sisteminize Gizlice Microsoft Deposu Yüklenmiş Olabilir"
 date: 2021-02-07 16:08:18 +0300
-categories: [genel, pi, linux]
+categories: [pi, linux]
 image: "/assets/img/pages/2021-02-07-raspberry-pi-guncellemesi.jpg"
 image_hash: "7e197b5e67942d892d1c3e41da5e1735"
 ---

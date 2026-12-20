@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "STL'in kapsayıcılarını, algoritmalarını ve günlük C++ kullanımındaki yerini anlatıyor."
 title: "STL Madenleri: Modern C++'ın Derinliklerine Doğru Bir Kazı"
 date: 2025-02-27 16:46:12 +0300
 categories: [programlama]

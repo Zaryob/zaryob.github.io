@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "CrowdStrike güncellemesinin 19 Temmuz 2024'te yol açtığı küresel kesinti ve bu felaketin nedenleri."
 title: "CrowdStrike Kazası: Son Yılların En büyük Güncelleme Kazasının Anatomisi"
 date: 2024-07-20 21:41:51 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/GS4HDkSW8AE4PBo.jpeg"
 image_hash: "6964e050cfefd1be63848aef1fd92005"
 home_pick:
@@ -35,7 +37,7 @@ Sonuç, bu modülün güncellemesini alan tüm bilgisayara erişim kaybedildi ve
 
 Bu kazanın ufak sıyrıklarla atlatılmadığı aşikar, lakin birkaç ufak kırık çıkıkla atlatıldığını söylemek bence hiç bu olayı azımsama sayılmayacaktır. Bunu şunun için söylüyorum, tarihin en büyük BT kesintisine neden olan güncelleme yayınlandığında Avrupa'da güneş yeni yükseliyor iken Amerika'da henüz kimse uyanmamıştı bile. Bunu şunun için söylüyorum, BT sektöründe "Prime Time" dediğimiz gün içindeki yoğun saatlerde hizmet sağlayamamak daha büyük kayıplara yol açmakta. Özellikle Hindistan, Yeni Zelanda, Avustralya'da kesinti çok kötü etkilemiş, Avrupa'da ise sabah saatlerinde kesintiler yaşanmış olsa da Amerika'da yaşanması muhtemel daha büyük bir facia yaşanmadı. İşin traji komik tarafı Rusya ve Çin'de kesinti dünyayı etkilediği kadar kötü etkilemedi, hatta nerdeyse hiç etkilemedi. Bunun sebebinin ise Amerika'nın Rusya ve Çin'e uyguladığı ambargo. Bunu da ayrıca konuşmak istiyorum :)
 
-![](/assets/img/posts/0*w1280Nsdkwd12L1w.jpeg)
+![CrowdStrike kesintisinden en çok etkilenen havacılık sistemleri](/assets/img/posts/0*w1280Nsdkwd12L1w.jpeg)
 
 Kazanın röntgen sonucunu vereyim şimdi. En kötü etkilenen sektör CrowdStrike ile en sıkı çalışan sektörlerden birisi olan havacılık sektörü oldu. Avrupa'nın en büyük havalimanı olan Frankfurt havalimanında yüzlerce uçuş ertelendi, Avrupa genelinde ertelenen uçuş sayısı 1500'ü geçti. Kuzey Amerika ve Kanada'da büyük operasyonlar yürüten DeltaAir ise bu durumdan en kötü etkilenen havayolu şirketi oldu ki sadece bu şirket 1200'den fazla uçuşunu iptal etti. Dikkatinizi çekerim sadece bir şirkete ait iptal edilen uçuş sayısı bu. Avrupa, Amerika, Hindistan ve Hong Kong'da pek çok şirket elle bilet kesmek zorunda kaldı, hatta bu kesintiye dair twitter'da paylaşılan bilet fotoğrafı da Hindistan'da IndiGo tarafından kesilmişti. 
 
@@ -45,7 +47,7 @@ Ancak benim en çok dikkatimi çeken sektör, sağlık sektörü oldu. Amerika'd
  
 Direk devlet olarak da yine Amerika ve Kanada en ağır darbeyi aldı denilebilir. 15'ten fazla eyalette kesintiler yaşandı, 5 eyalette direk 911 acil hizmetlerinde saatlerce kesinti yaşandı. Avrupa'da Finlandiya'da ve İspanya'da acil durum ilan edildi. Ancak en çok merak ettiğim gerçekten Macaristan Grand Prix'inden önce Mercedes de bu kesintiden etkilendiği için mi Lewis Hamilton 5. oldu 😊
 
-Analiz 
+Analiz
 ---
 
 Olayın röntgenini çektik. Şimdi sırada olası sonuçlarını konuşmaya geldi sıra. Bu durum muhtemelen CrowdStrike için yıkıcı bir etkiye sahip olacak çünkü şimdiden milyarlarca dolarlık zarara yol açan bir hatayla karşılaştılar. Bu kadar büyük bir şirketin sürüm dağıtım prosedüründe nasıl bir durum yaşandı ki başına bu olay geldi. Muhtemelen önümüzdeki günlerde şirket içerisinde sürüm dağıtım prosedürü başta olmak üzere tüm süreçlere dair detaylı bir analiz yapılacak. Hatta şu anda DevOps ekibinin 2 gündür toplantılardan toplantılara koştuğunu hayal etmesi hiç de zor değil. 
@@ -54,7 +56,7 @@ Bu zamana kadar adı duyulmamış sessiz sakin büyük işler başaran bu şirke
 
 CrowdStrike yazınca LinkedIn'de Twitter'da, hatta internet haber sitelerinde bile, bir sürü "profesyonelin" yorumuyla karşılaştım. Tabi ki kenarda köşede kalmış çok değerli yorumlar haricinde çoğu ChatGPT ile hazırlatılmış yazılardan başka bir şeyle karşılabildiğimi söylemek zor. İçerisinden olaylar zincirini damıtabildiğim, sorunun boyutlarını anlayabildiğim kaynak sayısı da bir hayli azdı bu yüzden. Bu bir kenara şunu irdelemek istiyorum. 
 
-![](/assets/img/posts/VcizFmDejuiU8feDx.jpg)
+![Kırmızı ve siyah geometrik çizgilerle işlenmiş soyut yırtıcı kuş illüstrasyonu](/assets/img/posts/VcizFmDejuiU8feDx.jpg)
 
 Peki ne olsa bu durum yaşanmazdı. 
 

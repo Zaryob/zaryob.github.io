@@ -11,7 +11,7 @@ medium_url: "https://medium.com/@zaryob/m%C3%BCkemmelin-en-b%C3%BCy%C3%BCk-d%C3%
 ---
 <p>Kusursuz olma ilüzyonuna sığınarak hiçbir şey yapamamaya odaklanacağım bu yazımda.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="" src="/assets/img/posts/medium-a7a062f6d1af92.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="Fırtınalı karanlık denizde tek başına yüzen sarı lastik ördek" src="/assets/img/posts/medium-a7a062f6d1af92.webp" /></figure>
 
 <p>Her şey bir süre önce acaba ne yazsam diye düşündüğüm uzun saatlerde ben farkına bile varmazken gelişti. Bu yazımda C++’a dair bir özellik mi yazsam, yoksa CUDA programlamaya dair bir incelikten mi bahsetsem, draft listemde yapay zeka konusunda yazılacak tonla blog yazısının varken, bir yandan da en güzel yazıyı çıkartmanın peşinde koşturmamın sonucunda kaybettirdiği zamanı farketmem bugünü buldu. Ve saatin kaç olduğuna bakmaksızın, bu yazıyı yazma kararı aldım. Hayatımın her alanına nüfuz eden bir ses: “Yeterince iyi değilsin.” diyordu bir süredir. Bir sunum hazırlarken, kod yazarken, e-postayı göndermeden önce birkaç kez daha gözden geçirirken ya da en basit haliyle evde bir bardak çay yaparken bile sesleniyordu bana.</p>
 
@@ -31,11 +31,11 @@ medium_url: "https://medium.com/@zaryob/m%C3%BCkemmelin-en-b%C3%BCy%C3%BCk-d%C3%
 
 <p>Peki ne yapılmalı diye düşünürken, ve halihazırda fotoğraftan örnek vermişken, Picasso’nun sanat hayatında gördüğüme değinmeden geçmeyeceğim. Cahil insanların gözünde eciş bücüş yüzler çizen deli bir ressam iken derinlerine indiğimiz zaman Picasso’nun sürrealizmine doğru akışında, gerçek benzerlik (bugün instagramda ve tiktokta gördüğümüz fotorealistik tablolar yapan insanlardan gördüğümüz gibi), mükemmel tablolar çizme amacının Avrupa sanatındaki en büyük amaç olması vardı desek yanlış olmaz. Daha konuşmayı yeni sökmüş bir çocukken başladığı çizimleri, eskizleri beklenirdi ki “kusursuz” portrelere dönüşsün.</p>
 
-<figure><img loading="lazy" decoding="async" width="800" height="631" alt="" src="/assets/img/posts/medium-7619d469bbe01d.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="800" height="631" alt="Picasso'nun Bilim ve Hayırseverlik tablosu: hasta yatağındaki kadının başında doktor ve çocuklu rahibe" src="/assets/img/posts/medium-7619d469bbe01d.webp" /></figure>
 
 <p>Şüphesiz aynı mükemmele ulaştığına inanarak çizdiği, “Bilim ve Hayırseverlik” tablosu, el detayları yetersiz olduğu için çok ağır eleştirildi. Yakın arkadaşı Carlos Casagemas’ın ölümü ile başlayan ve Picasso’nun depresyone girmesi ile sonuçlanan Mavi Dönem ve Gül Dönemleri ardından ise özüne dönerek “Nesneleri gördüğüm gibi değil, düşündüğüm gibi çiziyorum” diyerek mükemmeliyetçiliğini geriye bırakması bugün onun sanatına baktığımızda mükemmelin gereksizliğinin vesikası olarak görebiliriz.</p>
 
-<figure><img loading="lazy" decoding="async" width="285" height="238" alt="" src="/assets/img/posts/medium-fb494c81376266.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="285" height="238" alt="Picasso'nun kübist üslupta, kollarına yaslanmış uyuyan kadını gösteren renkli tablosu" src="/assets/img/posts/medium-fb494c81376266.webp" /></figure>
 
 <p>Lakin Picasso döneminin mükemmeliyetçiliği yalnızca bireysel bir mükemmeliyetçilik olarak göremeyiz, burada toplumsal mükemmeliyetçiliği de görmekteyiz…</p>
 
@@ -49,7 +49,7 @@ medium_url: "https://medium.com/@zaryob/m%C3%BCkemmelin-en-b%C3%BCy%C3%BCk-d%C3%
 
 <p>Mükemmeliyetçilik, insanın kendi etrafına kurduğu bir kale gibidir, onun içerisinde hem kendisini beğenerek, hem de kendisine yeni köşkler dikerek yaşar; ta ki bir rüzgar o kağıttan kuleleri yıkana kadar. Her zaman başlangıçta, titizliği ve kaliteli işi çağrıştıran mükemmeliyetçilik cazip görünür; zira başarı kültüründe “hatasız olmak”neredeyse bir erdem olarak yüceltilir. Her zaman en iyisini yapmalıyım düşünceleri insanı hatadan alıkoyarak en büyük kazığı atar bence. Çünkü gelişim dediğimiz yeni ayağa kalkan bir bebek gibi defalarca kere düşmeyi gerektirir, öğrenmenin kaynağı denemek ve gerekirse yanılmaktır.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="768" alt="" src="/assets/img/posts/medium-4ffb17bfb91233.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="768" alt="Elle çizilmiş taş desenli kağıttan maket kale: iki kule ve kırmızı ahşap kapı" src="/assets/img/posts/medium-4ffb17bfb91233.webp" /></figure>
 
 <p>Peki bir insanın zihni mükemmele ulaşmak için ne yapar, mükemmeli garanti almaya çalışır tabi ki. Eğer her detayı kontrol edersem, sorun çıkmaz düşüncesi anksiyeteyi artırırken dış etkenlerden etkilenme miktarını çok arttırır. Belirttiğim gibi kağıttan kuleleri yıkmaya aniden üfleyen bir bebek bile yol açabilir. Hatta her zaman en iyisini yapmalıyım düşüncesi, ufak başarılarla beslenerek, ben her zaman en iyisini yaparım özgüvenine dönüşür. Hele bir de hayatının temeline bu mükemmeliyeti esas koyarsa insan, değerini ölçmek için tek kıstas olarak eserini koyarak insan olmanın ötesinde eseri ile var olan bir asalağa dönüşebilir.</p>
 

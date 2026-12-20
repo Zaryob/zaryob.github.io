@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "WhatsApp gizlilik güncellemesi üzerinden uçtan uca şifrelemenin ne koruduğunu ve ne korumadığını tartışıyor."
 title: "Uçtan Uca Okunuyoruz"
 date: 2021-09-09 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-09-09-uctan.jpg"
 image_hash: "ed26d40fec190cecb3219f77522dfb69"
 ---
@@ -42,7 +44,7 @@ Birinci çelişki burada, bunu garanti ederek sunduğun bir uygulama var. Bunun 
 
 Şimdi WhatsApp’ı kabul etmek için okuduğumuz ve **onayladığımız** WhatsApp Hizmet Şartlarına bir bakış atalım isterseniz. Öncelikle bizden topladıkları verilere dair
 
-![](/assets/img/posts/1*GbCveLny21zktZDCRwqUWA.png)
+![WhatsApp gizlilik politikasındaki 'Topladığımız Bilgiler' bölümünün ekran görüntüsü](/assets/img/posts/1*GbCveLny21zktZDCRwqUWA.png)
 
 Yani bu şu demek, bazı bilgilerimiz toplanıyor. Peki nedir bu bilgiler:
 
@@ -56,7 +58,7 @@ Yani bu şu demek, bazı bilgilerimiz toplanıyor. Peki nedir bu bilgiler:
 
 Peki nasıl kullanılıyor. Bunun iki boyutu var (2 sayısına çok kafayı taktım bugün). Verilerimizin ilk kullanım alanı kendi hizmetlerini güncel tutmak ve kullanıcılara dair tanımlama bilgileri (cihaz, konum vs.) kaydederek servisi bu verilerle beslemek ve hizmetlerini iyileştirmek. Bu amaçla evet verilerimizi Facebook servisine **entegre ediyor,** çünkü bunu biz **kabul ettik.** İkincisi ise WhatsApp’ın kendini savunduğu alan. Hizmet şartlarında şunlar yazmakta.
 
-![](/assets/img/posts/1*-fr_MGT57XnTYqAIehWs1Q.png)
+![WhatsApp gizlilik politikasındaki 'Yasa, Haklarımız ve Koruma' bölümünün ekran görüntüsü](/assets/img/posts/1*-fr_MGT57XnTYqAIehWs1Q.png)
 
 Yani biz topladığımız bilgilerin tamamını (mesajlarınızdan, konumunuza, cihazınıza hatta rehber listenize kadar) WhatsApp **yasal olarak:**
 
@@ -97,7 +99,7 @@ Peki etik midir? Bu soru çok yönlü bir soru. Hiçbir insan özel mesajların�
 
 Buradaki katakulli şu: bize sözleşmeyi okutup imzalatırken gri alanlar bırakılmış. Yani direk Hizmet Sözleşmesi’nden bir örnek
 
-![](/assets/img/posts/1*s7_1LL_VPE-OXWRuIYZQMw.png)
+![Hizmet sözleşmesindeki gri alanlar](/assets/img/posts/1*s7_1LL_VPE-OXWRuIYZQMw.png)
 
 İşte bunlara gri alan diyoruz. Hani biz yapmayız ama yapabiliriz de demek gri alandır.
 
@@ -136,4 +138,4 @@ En En Son Söz:
 
 Başlığa ilham kaynağım olan tweet.
 
-![](/assets/img/posts/1*t4VIBsMp__8YmBIjyndx-w.png)
+![Hamza Şamlıoğlu'nun 'Uçtan uca okuyoruz' alıntı tweet'inin ekran görüntüsü](/assets/img/posts/1*t4VIBsMp__8YmBIjyndx-w.png)

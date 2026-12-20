@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Modern C++'ın hata yakalama, istisna yönetimi ve ayıklama araçlarını anlatıyor."
 title: "E O Kadar Yazdık: Modern C++'ın Hata Yakalama ve Ayıklama Yetenekleri"
 date: 2025-02-24 20:46:12 +0300
 categories: [programlama]

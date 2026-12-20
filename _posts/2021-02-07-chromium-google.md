@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Google'ın Chromium'dan Sync desteğini kaldırma kararını ve bunun Chromium tabanlı tarayıcılar için sonuçlarını anlatıyor."
 title: "Google, Chromium’dan Sync özelliğini çıkarttı"
 date: 2021-02-07 09:08:18 +0300
 categories: [genel]

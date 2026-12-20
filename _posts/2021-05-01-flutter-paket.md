@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "Flutter masaüstü uygulamasını Linux için AppImage, Flatpak ve Snap biçiminde paketleme yollarını anlatıyor."
 title: "Flutter: Linux için Uygulama Paketi Oluşturmak"
 date: 2021-05-01 13:23:33 +0300
-categories: [genel, linux, programlama]
+categories: [linux, programlama]
 image: "/assets/img/pages/2021-05-01-flutter-paket.jpeg"
 image_hash: "00b9dcc6362a4b02b5674158dd557a8f"
 ---

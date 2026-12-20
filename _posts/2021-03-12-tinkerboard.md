@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "Asus Tinkerboard 2'nin ilk izlenimlerini ve Raspberry Pi'ye göre donanım farklarını aktarıyor."
 title: "Asus Tinkerboard Sağlam geldi"
 date: 2021-03-12 21:55:02 +0300
-categories: [genel, programlama, pi, elektronik]
+categories: [programlama, pi, elektronik]
 image: "/assets/img/pages/2021-03-12-tinkerboard.jpg"
 image_hash: "051034573b9158da750e33b22bcea80f"
 ---

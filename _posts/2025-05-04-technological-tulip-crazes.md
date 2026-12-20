@@ -16,13 +16,13 @@ home_pick:
 ---
 <p>You heard about the Tulip Madness that took place in the Netherlands in the century 17th. For millennia century, there were many speculative crazies similar to these madnesses.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="1024" alt="" src="/assets/img/posts/medium-b547ec57a79729.webp" /><figcaption>This image is drawn on ChatGPT.</figcaption></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="1024" alt="Steampunk men in top hats trading glass spheres containing dollar, Apple and Wi-Fi symbols" src="/assets/img/posts/medium-b547ec57a79729.webp" /><figcaption>This image is drawn on ChatGPT.</figcaption></figure>
 
 <p>Those that have come true and fail, financial bubbles, promises, public perceptions and completely imaginary technologies… The history of technology is full of many disgraces as well as many successes. So why don’t we take a look at these.</p>
 
 <h2>Technology Bubbles</h2>
 
-<figure><img loading="lazy" decoding="async" width="937" height="626" alt="" src="/assets/img/posts/medium-8904a035f9eb61.webp" /><figcaption>In Turkish we use balloon instead of bubble. But that balloon is not this balloon :)</figcaption></figure>
+<figure><img loading="lazy" decoding="async" width="937" height="626" alt="Black-and-white photo of a large airship flying low over a crowd of onlookers" src="/assets/img/posts/medium-8904a035f9eb61.webp" /><figcaption>In Turkish we use balloon instead of bubble. But that balloon is not this balloon :)</figcaption></figure>
 
 <p>Bubbles in the history of technology are periods of hype (excitement) that occur as a result of the exaggeration of a product or technology with much greater expectations than its true potential. Many examples have been seen in the last century, and we have even witnessed some of them directly.</p>
 
@@ -40,7 +40,7 @@ home_pick:
 
 <p>I wanted to put the biggest one and this project, which I have followed since childhood, to the top, Google Glass and the school of wearable technology it promises.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="578" alt="" src="/assets/img/posts/medium-d93274eaf66e7b.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="578" alt="Bearded man wearing Google Glass augmented reality smart glasses" src="/assets/img/posts/medium-d93274eaf66e7b.webp" /></figure>
 
 <p>Google Glass was first announced in 2012 as Google’s augmented reality smart glasses project, and in 2013, the “Explorer Edition” version was distributed to a limited number of developers and enthusiasts for $1,500. The glasses aimed to provide the experience we are used to from smartphones hands-free by projecting real-time information, notifications and media content into the user’s field of view with a fundamentally integrated screen and camera. By the way, the period when it was announced was the first golden age of smartphones.</p>
 
@@ -68,7 +68,7 @@ home_pick:
 
 <h2>Segway — Personal Transport Revolution</h2>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="768" alt="" src="/assets/img/posts/medium-bdf9037f5f56b5.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="768" alt="Line of people riding Segway personal transporters along a brick path" src="/assets/img/posts/medium-bdf9037f5f56b5.webp" /></figure>
 
 <p>The Segway, the two-wheeled personal transport vehicle “Segway PT”, was first introduced to the public in December 2001 after a campaign of great curiosity. Its inventor, Dean Kamen, showed this self-balancing electric scooter to the whole world on the Good Morning America program. Segway, which went on sale in 2002 at a price of about $ 5,000, managed to stay in the market throughout the 2000s, albeit limited. However, the expected revolution never materialized, and Segway production was completely discontinued in July 2020.</p>
 
@@ -88,7 +88,7 @@ home_pick:
 
 <p>This seems a strange fiasco to me. It is a good example of what can happen to you when you make ideas that sometimes look good by making an obsession while making an investment because what we have is about Juicero.</p>
 
-<figure><img loading="lazy" decoding="async" width="587" height="482" alt="" src="/assets/img/posts/medium-0759ea3523adb4.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="587" height="482" alt="Red Juicero press shown open, with a juice pack and a glass of green juice" src="/assets/img/posts/medium-0759ea3523adb4.webp" /></figure>
 
 <p>It was a product introduced to the market in 2016 and gained a reputation as one of the most sensational kitchen appliances in the history of Silicon Valley. Founded by an entrepreneur Doug Evans, the company has developed a device that is connected to the internet and produces cold-pressed juice with one button. Yes, you heard right, cold squeeze juice device… I try to think I’m an investor, but I can’t get into that role. I think this invention, which is so ridiculous and unnecessary, went on sale in 2016 at a price of $699, and it received a large investment of $120 million in total until the beginning of 2017. But it lasted as long as a fruit squeeze; the company lowered the shutter in September 2017, just 16 months after the launch.</p>
 
@@ -98,7 +98,7 @@ home_pick:
 
 <p>However, this bubble was popped by Bloomberg News. In an experiment conducted by Bloomberg, journalists managed to obtain almost the same speed and amount of juice by manually squeezing Juicero packets without putting them in the device. This news and published videos went viral on the internet. Juicero became the subject of ridicule in the media, users made fun of the company by saying “This machine worth $400 is actually weaker than both hands”. While investors were shocked, Juicero’s founder Doug Evans compared himself to Steve Jobs and praising that the device had 4 tons of printing power, the criticism increased.</p>
 
-<figure><img loading="lazy" decoding="async" width="933" height="1400" alt="" src="/assets/img/posts/medium-52e2d802a82024.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="933" height="1400" alt="Smiling man with curly hair and glasses holding a glass of green juice" src="/assets/img/posts/medium-52e2d802a82024.webp" /></figure>
 
 <p>Juicero exploded because the promise of the product was meaninglessly exaggerated. There was actually a serious technology (the device really had a powerful press mechanism compared to the volume of units), but the problem it solved was too small to be non-e — because the same juice could also be obtained by hand after the package was squeezed. Despite the price tag of $699, the device did not offer the user more than they could do by hand. After Bloomberg’s disclosure video, the company’s image was damaged in a way that could not improve. Juicero first tried to reduce the price of the device to $400, then stopped production in August 2017 and announced that it had completely terminated its operations in September 2017. In this process, he tried to return his money to thousands of his customers, but the reputation was already destroyed. As a result, Juicero went down in history as one of Silicon Valley’s most ridiculed failures.</p>
 
@@ -112,7 +112,7 @@ home_pick:
 
 <p>One of the biggest scientific technology scams, Theranos is a health technology initiative founded in 2003 by 19-year-old Stanford dissignant Elizabeth Holmes. Especially in 2013–2014, it became one of the brightest startups in Silicon Valley, reaching a market value of about 9 billion dollars.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="835" alt="" src="/assets/img/posts/medium-311606c7d9ab01.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="835" alt="Blonde woman in black holding a tiny blood sample vial between her fingers" src="/assets/img/posts/medium-311606c7d9ab01.webp" /></figure>
 
 <p>The company claimed to have developed a compact device that could quickly and cheaply perform hundreds of blood tests with just a drop of blood taken from the fingertip. If this technology were real, it would revolutionize blood tests and provide great convenience in the health sector. Think about it, when you give a full detailed blood test at the entrance to the job, sometimes you give 4 and sometimes 6 tubes of blood, even that is only used to do important tests. Full blood screening, on the other hand, requires 10 tubes of blood, which I remember, since I had it last month.</p>
 
@@ -134,7 +134,7 @@ home_pick:
 
 <p>The idea of a flying car is almost as old as the invention of the modern car. Since the early 20th century, inventors have designed vehicles to combine road and airline.</p>
 
-<figure><img loading="lazy" decoding="async" width="295" height="171" alt="" src="/assets/img/posts/medium-2878e3cd401689.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="295" height="171" alt="Black-and-white photo of a flying car with wings and wheels in flight above a landscape" src="/assets/img/posts/medium-2878e3cd401689.webp" /></figure>
 
 <p>Especially in the 1950s, the first prototypes and concepts were talked about a lot. Interestingly, while we don’t even see flying cars today, Molt Taylor’s Aerocar even received official approval in the US in 1949, and magazines wrote that “by 2000, everyone will fly out of their garage.” Throughout the 1960s and 70s, attempts to fly cars periodically came to the fore. However, to this day) this idea has not been fully realized; only small-scale prototypes, rough-winged designs, drone-like things have been made, and only a very limited number of tests could be done on this subject.</p>
 
@@ -146,7 +146,7 @@ home_pick:
 
 <p>The flying car can actually be called a very smart idea that has sunk before it can be fully realized due to technical, regulatory and practical obstacles. However, it is obvious that a vehicle is both a land and an air vehicle that it will bring many difficulties. There are many issues such as extra pieces (wing, propeller, etc.) making the vehicle heavy and complicated; ordinary drivers’ lack of piloting skills, increasing safety risk in the air; requiring air traffic to be regulated, which cause flying cars still not to develop today. For example, first generation flying car attempts required runways for take-off/landing, which made the dream of “taking off from the garage” meaningless. Well, this is already a plane. Models that could take off vertically such as helicopters were very noisy, high fuel consumption and expensive. Well, this is a helicopter. In short, this technology will not allow us to achieve anything additional. Today, a hope has re-emerged with developments such as drone technology, artificial intelligence flight systems (Airbus’ Vahana project, 18-propel aerial taxis such as Volocopter are being tested. In Turkey, Baykar’s Cezeri flying car is still under development and testing.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="573" alt="" src="/assets/img/posts/medium-86b327beb9336a.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="573" alt="Black multicopter air taxi with a passenger cabin hovering against a pale sky" src="/assets/img/posts/medium-86b327beb9336a.webp" /></figure>
 
 <p>However, a flying car utopia is still far from happening to every house. This technology has been inflated for years, but although it is not a bankrupting company due to this issue yet, it always remains an uncertain promise on the horizon.</p>
 
@@ -156,7 +156,7 @@ home_pick:
 
 <p>The idea of a ridge rocket or jetpack is a very pleasant idea, especially in the late 1950s and 1960s, which gained great popularity.</p>
 
-<figure><img loading="lazy" decoding="async" width="796" height="670" alt="" src="/assets/img/posts/medium-188d529011c2b6.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="796" height="670" alt="Man in a dark suit strapped into a silver rocket belt jetpack on a rooftop" src="/assets/img/posts/medium-188d529011c2b6.webp" /></figure>
 
 <p>Jetpacks would give people the opportunity to fly freely like a bird with rockets attached to the back. In the dream scenario, a person could take off vertically with a small rocket engine to attach to his back and fly over short distances. In this way, military units would overcome the obstacles in the field, firefighters would reach the top of high-rise buildings by rockets, and a businessman experiencing a urban transportation jam would be able to take off from the roof and put into his office. In short, the individual flight freedom we saw in the Jetgiller and science-fiction movies would be real. In the 1960s, Popular Mechanics magazine wrote that jetpack was the “personal means of transportation of the future”. Anyway, if these magazines say what is like that, your future, it’s a shit. Even our technology design teacher in primary school often explained that he dreamed that when he grew up as a child, he would go to school with jetpack, but he was spent on the roads with Renault clio.</p>
 
@@ -168,7 +168,7 @@ home_pick:
 
 <p>So why not or why not? Jetpack is a typical example of technical realities laging behind dreams because our main problem is physics…</p>
 
-<figure><img loading="lazy" decoding="async" width="735" height="520" alt="" src="/assets/img/posts/medium-16487d31c48357.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="735" height="520" alt="Blueprint diagram of a Hughes Aircraft rocket pack with labeled side and front views" src="/assets/img/posts/medium-16487d31c48357.webp" /></figure>
 
 <p>Flying the human body with the rocket with the Jetpack required a tremendous amount of energy, which either carrying very heavy fuel or just being able to fly for a few tens of seconds. As I said, the Bell Rocket Belt in the 1960s could only stay in the air for about 20 seconds. This was not enough for any practical use. Also, it was unrealistic for everyone to use a device that was difficult to control and could be lethal to fall. Although small jet turbine models were developed over time, these remained incredibly noisy and expensive. For example, one of the most advanced jetpacks available today, the device of Gravity Industries can fly for a few minutes with 5 mini jet engines, but it consumes fuel just as fast and requires pilot training. Therefore, the jetpack concept could not go beyond being an expensive show attraction. Military interest in the 1960s also did not yield results; the army found the project “very inefficient and risky” and shelved it. As a result, the jetpack has remained a very difficult dream in the history of technology to realize.</p>
 
@@ -176,11 +176,11 @@ home_pick:
 
 <p>One of those famous scenes that remain in our minds from GORA must be the hologram scene.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="524" alt="" src="/assets/img/posts/medium-b0397f9ee3679e.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="524" alt="Film still of a tall metallic alien figure beside seated people and tiny hologram figures" src="/assets/img/posts/medium-b0397f9ee3679e.webp" /></figure>
 
 <p>Have you ever been to a 3D cinema, I remember, it should be the first avatar, it was released in 3D cinema. With the emergence of someone who participated in this movie and said that it was in our house, the concept of “holographic home theater” entered our lives. In our imagine hall, there would be systems where three-dimensional images appeared freely, such as in Star Wars, which have been shown in science fiction movies for many years. However, concretely, 3D image technologies entered homes in the early 2010s. In 2010, almost all major TV manufacturers launched their 3D-enabled televisions. At the CES fair in 2010, 3D TVs were presented as the most exciting innovation. The promise in the 3D TV craze was to experience the 3D experience in the cinemas at home. 3D screens, which could be watched with special glasses, would make movies and sports competitions look deeper and more realistic. One step further, it was said that glasses-free 3D (holographic display) technologies would also come in the future. This opened the door to the dream of a live projection that “appeared in the middle of the room”. Assertive expressions such as “hologram concert pleasure at home” were used in the press releases. In short, a revolutionary home entertainment system expectation has been created to replace the traditional flat screen. TV manufacturers believed that they could make this technology a standard feature of high-end products and sell it to millions of consumers.</p>
 
-<figure><img loading="lazy" decoding="async" width="500" height="311" alt="" src="/assets/img/posts/medium-c0c314b62ea864.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="500" height="311" alt="Woman in 3D glasses pointing at a large 3D television showing an underwater scene" src="/assets/img/posts/medium-c0c314b62ea864.webp" /></figure>
 
 <p>Everyone may have thought that we have entered an era where we would watch 3D movies at home. However, two main problems were faced. Ergonomics and content. People did not like to wear special glasses all the time while watching TV at home, some of them experienced headaches and eye strain while watching 3D images. Not only these, but it may be interesting in theory, but in practice, most people are fond of comfort while watching TV and do not want to deal with extra glasses. In addition, TV at home is an activity usually done with family or friends; as many people could watch 3D glasses, and even this logistics was a hassle. Technically, the first generation 3D TVs had disadvantages such as narrow viewing angle and low brightness.</p>
 
@@ -198,17 +198,17 @@ home_pick:
 
 <p>It is useful to keep this speculation, or rather the period of madness, separate from the others, in fact, Dot-Com, which is a speculation that we see the effect on regulations in the long term and the very positive side of the start-up economy, is a speculation among the innovatives of the Y generation. Roughly, it is the period of hyper-speculative investment in internet companies based in the USA between 1995 and 2000.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="505" alt="" src="/assets/img/posts/medium-659fbe0db098e2.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="505" alt="Close-up of a soap bubble reflecting the United States flag against black" src="/assets/img/posts/medium-659fbe0db098e2.webp" /></figure>
 
 <p>With the spread of web browsers in the mid-1990s, the internet began to be seen as a revolutionary innovation in the business world. And from 1995 to March 2000, technology stocks (especially internet-focused “Dot-Com” companies) experienced astronomical value increases, such as NVIDIA shares flying through 2020. In this period, the NASDAQ stock exchange peaked on March 10, 2000, an increase of up to 800%, which we can call soap foam growth. However, the soap bubble exploded, after March 2000, the wheel reversed, and by the end of 2002, the NASDAQ index fell 78% from its peak, giving back all its gains. With the effect of the interest rate decisions due to the global recession, I can say that the biggest madness in the history of NASDAQ has resulted in a disaster.</p>
 
 <p>The Dot-Com boom was based on a concept called the “New Economy”. It was thought that thanks to the internet, the old ways of doing business would change, and online companies would grow much faster and profit than traditional companies. With the “digital age”, it was predicted that companies that adapt to the internet early in every field (from retail to media, banking) will take over the market. Therefore, even having a company’s name “.com” or just setting up a website was enough to excite investors. The promise was that the internet was an area of unlimited economic growth. The old rules will be invalid, every startup that enlarges its user base will print money in the future. Numerous startups have been valued only through web traffic and “potential” when there is no sustainable business model or revenue yet. Investors rained money on the startup that owns every dot-com site for “fear of missing”. Thus, hundreds of internet startups (Pets.co, Webvan, Etoys, etc.) went public and gathered millions.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="" src="/assets/img/posts/medium-46f9d3b6fc2741.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="Man holding a Windows XP box in Times Square surrounded by Windows billboards" src="/assets/img/posts/medium-46f9d3b6fc2741.webp" /></figure>
 
 <p>The media could not fit internet initiatives to the ground at the end of the 1990s. Mainstream magazines were profiling new young millionaires, televisions were making “.com rich” news. It was a complete madness for investors.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="652" alt="" src="/assets/img/posts/medium-0223a69f3986b4.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="652" alt="Two young men pointing at a bulky monitor displaying the PayPal logo" src="/assets/img/posts/medium-0223a69f3986b4.webp" /></figure>
 
 <p>Everyone attacked technology stocks, the stock market has become a casino. Even those who made evaluations with “traditional” criteria were excluded; at that time, discourses such as “there is no need to make a profit, the important thing is the market share” were popular. For example, companies that went public in 1999 had mostly never announced a profit, but their shares were multiplied from the first day. Venture Capital companies were pouring millions of dollars into every internet idea with the fuss of “let’s not miss the new Amazon, the new eBay”. In this period, the number of individual investors entered into the stock market also exploded; Everyone from 7 to 70 was buying dot-com shares with the dream of becoming rich the easy way. In summary, an irrational enthusiasm prevailed. For some reason, it reminds me of something… ANYWAY…</p>
 
@@ -224,7 +224,7 @@ home_pick:
 
 <p>The ICO (Initial Coin Offering) fury peaked especially in 2017. ICO was a method by which blockchain projects raise funds by pre-selling their own cryptocurrencies/tokens to the public. Following the popularization of cryptocurrencies such as Bitcoin and Ethereum, hundreds of projects began to raise money through ICOs from the beginning of 2017.</p>
 
-<figure><img loading="lazy" decoding="async" width="730" height="360" alt="" src="/assets/img/posts/medium-6be20ec70d3543.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="730" height="360" alt="Magnifying glass over an Initial Coin Offering whitepaper beside bitcoin coins" src="/assets/img/posts/medium-6be20ec70d3543.webp" /></figure>
 
 <p>The promise behind the ICOs was “a new generation of venture capital for everyone”. In other words, anyone could invest in a blockchain project that could be the Google or Facebook of the future with a few clicks while still in the idea stage. Project owners, on the other hand, were able to earn huge funds by selling their own crypto tokens without the need for traditional venture capital. Many ICOs published a technical “whitepaper” and drew a brilliant vision, for example, claims such as “decentralized Uber” or “new internet on Blockchain.” Investors were told that these tokens would be valued when the project was successful.</p>
 
@@ -246,7 +246,7 @@ home_pick:
 
 <p>The NFT (Non-Fungible Token) craze is also immediately after the ICO cree, but most notably in 2021, the NFT craze towards the end of the pandemic is one of the projects rising with the metaverse craze.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="" src="/assets/img/posts/medium-461191bc3ada4e.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="Cartoon ape with an orange beanie and earring against an olive green background" src="/assets/img/posts/medium-461191bc3ada4e.webp" /></figure>
 
 <p>NFTs were used in various areas, from digital artwork to in-game items, as tokens representing unique digital assets on blockchain. Although the concept of NFT came to the fore in 2017 with Cryptopunks and CryptoKitties, the real explosion took place in the first months of 2021. In March 2021, an NFT work by digital artist Beeple sold for $69 million at the Christie’s auction, it made headlines all over the world. In the following months, there was a volume explosion in NFT markets. The monthly transaction volume on platforms such as OpenSea has reached billions of dollars.</p>
 

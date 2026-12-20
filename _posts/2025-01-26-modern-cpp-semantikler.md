@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "C++11 ile gelen tür çıkarımı, birörnekli başlatma, akıllı işaretçiler ve taşıma semantiğini anlatıyor."
 title: "Modern C++’ın Gücünü Keşfetmek"
 date: 2025-01-26 15:42:02 +0300
 categories: [programlama]

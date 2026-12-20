@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Paralel programlamanın temel kavramlarını, iş parçacıklarını ve yapay zeka ile ilişkisini anlatıyor."
 title: "Paralel Programlama 101"
 date: 2025-02-10 19:42:52 +0300
 categories: [programlama]

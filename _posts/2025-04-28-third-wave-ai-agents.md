@@ -11,7 +11,7 @@ description: "With the announcement of Google’s Agent Development Kit, the con
 cover_image: "/assets/img/posts/medium-9210900be51356.webp"
 medium_url: "https://medium.com/@zaryob/third-wave-in-artificial-intelligence-ai-agents-81562d9d6e7a"
 ---
-<figure><img loading="lazy" decoding="async" width="1024" height="676" alt="" src="/assets/img/posts/medium-9210900be51356.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="676" alt="A robotic hand reaching toward a human hand on a cyan background" src="/assets/img/posts/medium-9210900be51356.webp" /></figure>
 
 <p>With the announcement of Google’s Agent Development Kit, the concept of “agents” in artificial intelligence has come to the fore again. Software and hardware systems that researchers have dreamed of, perceived, thought and activated since the earliest days — on the verge of a new era. In this article, we will briefly review the first and second wave and discuss what the third wave makes it different, application examples and basic perspectives on the future.</p>
 
@@ -19,7 +19,7 @@ medium_url: "https://medium.com/@zaryob/third-wave-in-artificial-intelligence-ai
 
 <p><strong>From Monoliths To Microcommunities</strong><br>In the 1980s and ’90s, pioneers such as Marvin Minsky and Rodney Brooks challenged the “big brain” artificial intelligence. The two approaches to the designs of Minsky and Brooks’ artificial intelligence agents are the “how do we think?” It offers very different answers to the question. Minsky’s <em>Society of Mind </em>described intelligence as the joint work of many simple, interacting sub-agents, while Brooks advocated embodied agents who learn through real-world interactions.</p>
 
-<figure><img loading="lazy" decoding="async" width="311" height="162" alt="" src="/assets/img/posts/medium-b1ca3ffeea223c.webp" /><figcaption>Marvin Minsky</figcaption></figure>
+<figure><img loading="lazy" decoding="async" width="311" height="162" alt="Marvin Minsky crouching in a lab beside a robot arm stacking blocks" src="/assets/img/posts/medium-b1ca3ffeea223c.webp" /><figcaption>Marvin Minsky</figcaption></figure>
 
 <p>According to Minsky, the mind is a community of people who work <strong>with many </strong>subagents, each of which performs a simple task or rule, rather than a single great “visible intelligence”. These subthinkers are specialized modules for functions such as direct sensing, classification, memory access, planning. Intelligence is born from the interaction network of these modules.</p>
 
@@ -31,7 +31,7 @@ medium_url: "https://medium.com/@zaryob/third-wave-in-artificial-intelligence-ai
 
 <p>Artificial intelligence has experienced ups and downs over the years, the basic theory was many artificial intelligence methods and methodologies launched in the 1970s, these projects, many of which needed high resources to come to life, appeared mathematically or as small demos for a long time; but when the computational power, the abundance of data, the breakthroughs in deep learning and the interest of the market came together in the last decade, suddenly a huge explosion (AI Hype) occurred. In other words, the studies have not come in the last 5 years and have not even stopped at all for 50 years; only today’s successes have come true as if the nation is to wake up from a relatively “sleep” thanks to the maturation of both technological and economic conditions. And that’s exactly where the second wave started.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="" src="/assets/img/posts/medium-3377386a8bed45.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="Two Gundam model robots posed against a plain white background" src="/assets/img/posts/medium-3377386a8bed45.webp" /></figure>
 
 <p>As of 2017, with the application of Transformer-based models in the field of language, the models we know closely today (such as BERT, GPT) have made a breakthrough in the field of natural language processing. Thanks to the mechanism called self-attention mechanism, <strong>transformer</strong>-based models allow long-range connections to directly model distant relationships by “paying attention” to each word whole sentence. Since each word was assigned different points of importance according to context, much more flexible and contextual representations emerged and the foundation of models such as GPT was laid.</p>
 
@@ -47,7 +47,7 @@ medium_url: "https://medium.com/@zaryob/third-wave-in-artificial-intelligence-ai
 
 <p>An artificial intelligence agent is a software or hardware system that detects its surroundings (sensor / input) and takes action according to these perceptions (actuator / output) and is designed to achieve a specific goal.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="682" alt="" src="/assets/img/posts/medium-4d7421a0ea5145.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="682" alt="A three of diamonds playing card on a softly lit surface" src="/assets/img/posts/medium-4d7421a0ea5145.webp" /></figure>
 
 <p>The third wave is shaped by the intersection of the concept of “agent” with modern LLMs, microservice architectures and cloud infrastructures. There are 4 basic features that an “agent” should have. These are:</p>
 

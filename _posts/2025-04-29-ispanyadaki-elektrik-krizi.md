@@ -6,14 +6,14 @@ date: 2025-04-29 18:01:18 +0300
 categories: [genel]
 tags: ["electricity-crisis", "türkçe", "ispanya"]
 lang: tr
-description: "28 Nisan 2025, Pazartesi. Iber Yarımadası’nı karanlık bir sessizlik sardı. Saniyeler içerisinde İber Yarımadası’ndan İspanya’nın tamamına ve Portekiz’e kad"
+description: "İspanya’daki elektrik kesintisi, Avrupa’nın son 50 yılda karşılaştığı en büyük elektrik krizi: neler yaşandı ve krizin kökeni ne?"
 cover_image: "/assets/img/posts/medium-831e5c38ca7dbe.webp"
 medium_url: "https://medium.com/@zaryob/i%CC%87spanyadaki-elektrik-krizi-bize-neleri-ayd%C4%B1nlat%C4%B1yor-5bdc488be6a3"
 home_pick:
   title: "İspanya’nın elektrik kesintisi"
   summary: "Bir şebeke krizinin açtığı altyapı tartışması."
 ---
-<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="" src="/assets/img/posts/medium-831e5c38ca7dbe.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="Yeşilden turuncuya uzanan akşam göğü önünde yüksek gerilim iletim kuleleri ve elektrik hatları" src="/assets/img/posts/medium-831e5c38ca7dbe.webp" /></figure>
 
 <p>28 Nisan 2025, Pazartesi. Iber Yarımadası’nı karanlık bir sessizlik sardı. Saniyeler içerisinde İber Yarımadası’ndan İspanya’nın tamamına ve Portekiz’e kadar geniş bir alanda elektrik kesintisi yaşandı. İlerleyen saatlerde elektrik kesintisinin diğer Avrupa bölgelerinde yer yer göründüğü bildirilse de bu krizden en çok İspanya etkilendi.</p>
 
@@ -77,7 +77,7 @@ home_pick:
 
 <p>Elektrik şebekeleri yani iletim ve dağıtım altyapısı, elektriğin üretildiği santrallerden milyonlarca kullanıcıya güvenli ve verimli bir şekilde ulaşmasını sağlayan çok katmanlı bir sistemdir.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="" src="/assets/img/posts/medium-6358794bfd31df.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="Mavi gökyüzü altında yüksek gerilim trafo merkezindeki izolatörler, kablolar ve şalt ekipmanları" src="/assets/img/posts/medium-6358794bfd31df.webp" /></figure>
 
 <p>Avrupa genelinde Rusya Ukrayna savaşında, gazı keseriz tehtitini duyduğumuzda aşina olduğumuz şekilde çok farklı kaynaklardan oluşan bir üretim var. Batıda, özellikle Portekiz ve İspanyadaki üretim yenilenebilir enerji kaynaklarından sağlanıyor, İspanya’nın elektriğinin %43’ü rüzgar ve güneş enerji santrallerinden sağlanılıyor. Fransa ise %60 oranında nükleer santrallerde enerji üretiyor. Doğu bloğunda Rusya’dan alınan gaz ile elektrik üreten termik santraller daha yaygınken Almanya ve İtalya da hem gaz hem petrol kaynaklı termik santrallere sahip. Norveç İsviçre ve Avusturya ise hidroelektrik santralleri ile ihtiyaçlarını karşılıyor.</p>
 
@@ -109,7 +109,7 @@ home_pick:
 
 <h2>Aydınlık Uyarı</h2>
 
-<figure><img loading="lazy" decoding="async" width="933" height="1400" alt="" src="/assets/img/posts/medium-57403b4ae553aa.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="933" height="1400" alt="ABB devre kesiciler, KMA röleler ve renkli kablolarla dolu elektrik kontrol panosu" src="/assets/img/posts/medium-57403b4ae553aa.webp" /></figure>
 
 <p>Esasında bitirirken şunları söylemekte yarar var. Avrupa’nın enerji altyapısındaki mevcut sorunlar ve belki bu sorunlara bağlı gelişen belki de sadece mevcudun ilanı olan bu elektrik krizi yalnızca teknik değil, aynı zamanda ekonomik ve politik boyutları da içeren çok katmanlı bir krizi işaret ediyor. Hatta sadece Avrupa için değil bütün dünya için potansiyel krizlere ayna tutuyor.</p>
 

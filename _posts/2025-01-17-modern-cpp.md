@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Modern C++'ın kapsamını, kullanım alanlarını ve dilin bugünkü konumunu değerlendiriyor."
 title: "Tüm Gurular Toplandık: Modern C++"
 date: 2025-01-17 22:39:23 +0300
 categories: [programlama]

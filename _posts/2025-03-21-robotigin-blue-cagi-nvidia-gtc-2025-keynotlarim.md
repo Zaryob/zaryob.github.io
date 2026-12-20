@@ -1,6 +1,7 @@
 ---
 layout: post
 lang: tr
+description: "NVIDIA GTC 2025 açılış konuşmasını, robotik ve yapay zeka duyurularını kendi notlarıyla özetliyor."
 translation_key: robotics-blue-2025
 title: "Robotiğin “Blue” Çağı: Nvidia GTC 2025 Keynotlarım"
 date: 2025-03-21 07:02:34 +0300
@@ -58,7 +59,7 @@ O zamanlar söylendiği iddia edilen, kimin söylediğini bulamadığım şu sö
 
 
 
-![](/assets/img/posts/0*yWCa9xHHNZRJvKSU.jpg)
+![Makine Türk (Mechanical Turk) satranç otomatının fotoğrafı ve tarihî gravürü](/assets/img/posts/0*yWCa9xHHNZRJvKSU.jpg)
 
 
 Çünkü bugün bu meşhur robotların, özellikle yukarıda örneğini gördüğümüz otomatik satranç makinesinin içinde onu dışarıdan yönlendiren satranç bilgisine sahip bir cüce vardı. Aksini iddia etmek ise şunu demek; gerçekten de o zamanlar, 1990'da DeepBlue’nun ulaştığı noktaya biz 1700'lerde çoktan gelmiştik, bir takım çarklı ve dişlileri çevirerek…
@@ -66,7 +67,7 @@ O zamanlar söylendiği iddia edilen, kimin söylediğini bulamadığım şu sö
 1900'lere gelene kadar robotlar hayal ürünü bir icat olarak sinemada teneke kutular olarak tasvir edilirken, Asimov tarafından ise insansı tenekeler olarak gösterilirken, 1900'lerin ortasında modern robotik devrim, üretim hatlarında tekrarlayan ve tehlikeli işleri yapmaya odaklanmış basit makineler olarak karşımıza çıktı. Fabrikalardaki tehlikeli işleri, kaynak ve montaj gibi süreğen işleri otomatikleştirme amacıyla çıkılan robotik alanında, ilk kan, 1954 yılında Amerikalı mucit George Devol, adım adım programlanabilen mekanik bir kolun patentinin alınması ile döküldü. _Unimate_ adı verilen ve 1961’de General Motors’un New Jersey’deki fabrikasında devreye giren ilk endüstriyel robot, insan sağlığı için riskli bir işi devralarak kızgın döküm parçalarını preslere besliyordu.
 
 
-![](/assets/img/posts/0*CB9XquhcCcS_J0TF.jpg)
+![Kawasaki Unimate endüstriyel robot kolu fuar standında sergilenirken](/assets/img/posts/0*CB9XquhcCcS_J0TF.jpg)
 
 
 Esasında bu gelişme ile Isaac Asimov’un robotik etik ilkelerinden ilham alınarak, robotları öncelikle “insanlara zarar verebilecek işlerde” kullanılmış oldu. Tabi atomik faciadan 20 sene geçmeden endüstrisini toparlayan Japonlar, artan iş gücüne yanıt verecek insan kaynağının azlığı yüzünden robotik işine girdi, 70'lere geldiğimizde Japonya’da ilk humanoid robotlar geliştirilirken, Amerika’daki şirketlerle ortaklıklar kurularak gerek kullanıcı olarak gerek geliştirici olarak çoktan robotik alanına girmişlerdi. Pasifik ayağı böyle iken Avrupa ayağında ise, robotik kollar ile devam eden endüstriyel robotik sıklıkla tenis oynarken veya cam bardaklarla müzik yaparkenki videolarını gördüğümüz KUKA’nın 6 eksenli robotik kollarının geliştirildi.
@@ -79,13 +80,13 @@ Kuka’nın 6 eksenli robotik kolunun timelapse merged bir fotoğrafı (“Made 
 Endüstriyel robotiğin yaygınlaşması Japonya’da 1980 yılında, robot kullanımının patlama yapması ile sonuçlanarak “robotik yıl sıfır” (Year One of Robotics) olarak adlandırılan bir devir başladı​.Bu dönemde (İntel’in 8086'ları da sağ olsun) mikroişlemci kontrollü robotlar geliştirildi. Helişen sensör teknolojisi sayesinde montaj hattındaki robotların hassasiyeti arttı, yani robotik kolların programlarının karmaşıklığı arttı; kaynak yapma, boyama, taşıma gibi işlerde robotlar insan işgücünün yerini alarak üretimi hızlandırdı, 90'larda ise uzay istasyonunun kurulması sırasında robotik kollardan yararlanılması bile gündem oldu ancak 20 yıllık ufak bir gecikmenin ardından robotik kolların uzayda kullanılması ancak 2022'de nasip oldu. Tabi o sırada çoktan Mars’ta ilk robot diyebileceğimiz Sojourner roveri tekerlek çeviriyordu.
 
 
-![](/assets/img/posts/0*rURIRv1OCJFF8Aw5.jpg)
+![Uzay istasyonunun robotik kolu, Dünya'nın üzerinde bir uzay aracını tutuyor](/assets/img/posts/0*rURIRv1OCJFF8Aw5.jpg)
 
 
 Bir yandan robotik kollar geliştirilirken bir yandan Asimovdan aldığımız mirası getiren “enthusiast”lar da yok değildi. İnsansı robotlarda çalışmaya 70'lerde başlanmış olsa bile gerek baskı devre teknolojisi, gerek çip teknolojisi gerek servoların hala uygun boyutlara inmemesi derken, yıllar süren Ar-Ge’nin meyvesi olan ASIMO robotu 2000 yılında halka tanıtıldı. Tanıtıldığında, milenyumun işaret fişeği olarak görülen bu robot, kendi başına yürüyebilen, merdiven çıkabilen ilk ileri seviye insansı robotlardan biriydi. İlk robotik koldan bu yana 50 sene içinde ilk kendi kendine yürüyebilen robot yapıldı, sonraki 20 senede ise robot süpürgeleri geliştirdik…
 
 
-![](/assets/img/posts/0*fi9eiWLAZdnZUOeC.jpg)
+![Honda ASIMO insansı robotu merdivenlerde yürürken](/assets/img/posts/0*fi9eiWLAZdnZUOeC.jpg)
 
 
 …diyemeyeceğim çünkü daha 5 sene geçmeden Boston Robotics ilk prototiplerini ortalarda yürütmeye başladı. General Dynamics ve Boston Robotics ayrı kollardan 2010'larda kendi başına yürüyebilen, çita gibi koşan, keçi gibi dağda bayırda dolaşan farklı insansı ve hayvansı modern robotlar geliştirdi. En son kutuları taşıyıp sağa sola zıplarken gördüğümüz Atlas da bu programın bir ürünü. Ve şu robot köpek. Parantez açmak istiyorum, acaba onu geliştirenler, “abi bir sanatçı alsın şuna bir silikon kafa taksın da modern sanat yaptım diye etrafta dolaştırsın” diye düşünmüş müdür, düşünmedilerse böyle kullanıldığını görünce yüzleri sirke satmış mıdır?

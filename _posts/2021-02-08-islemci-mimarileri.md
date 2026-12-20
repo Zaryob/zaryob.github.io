@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "Bilgisayar mimarilerini, işlemci yapısını ve RISC ile CISC yaklaşımlarının farklarını anlatıyor."
 title: "Bilgisayar Mimarileri: RISC ve CISC Makineleri"
 date: 2021-02-08 09:08:18 +0300
-categories: [genel, elektronik]
+categories: [elektronik]
 image: "/assets/img/pages/2021-02-08-islemci-mimarileri.jpg"
 image_hash: "f0de082e28da5a9e3ff7afb2ee4decc2"
 ---

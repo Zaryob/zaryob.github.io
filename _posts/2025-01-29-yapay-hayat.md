@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Altı ay boyunca yapay zeka araçlarını günlük yazılım işlerinde kullanan bir geliştiricinin deneyimlerini aktarıyor."
 title: "Yapay Hayat: 6 Ayı Yapay Zeka Araçları Kullanarak Geçen Bir Yazılımcının Güncesi"
 date: 2025-01-29 22:54:42 +0300
 categories: [genel]
@@ -41,6 +43,8 @@ Dynamic’in şu videolarda Jackie Chan vari hareketler yapmasını için uğra�
 Dynamics'in robotunun insan gibi parkurda düşmeden koşabilmeyi başardığı kadar zamandan daha hızlı ulaştık diyebilirim. 
 Pandemi döneminde yaygınlaşmaya başlayan ve ödevlerimiz konusunda bizlere oldukça yardımcı olan ChatGPT tam bu dönemde 
 radarıma girdi. 
+
+## Haziran Dönemi
 
 Geri dönecek olursam neden haziran dönemine neden referans vererek başladım onu irdelemem lazım. Çünkü ödevleri yapmak 
 amacından başka bir sebeple kullanmadım ve etrafta herkesin büyük bir hype ile “abi çok fena, abi çok fena ya” yere göğe 
@@ -88,6 +92,8 @@ fark ettim. Derken internet üzerinden araştırabilme özelliği sayesinde Goog
 aktardım. Zaten görsel oluşturma ve müzik oluşturma özelliklerinden hiç bahsetmiyorum canım sıkıldıkça sıklıkla 
 kullandığımdan emin olabilirsiniz. 
 
+## Hayat Kurtarıcı Araçlar
+
 Derken Eylül ayına kadar nerede değilse günümün büyük kısmında sorunlarımı ChatGPT'ye sorular sorarak çözdüğümü fark ettim. 
 Bir noktada şunun farkındayım yapay zeka araçları oldukça hayat kurtarıcı araçlar. Ve resmen üç ay boyunca bütün hayat 
 kurtarıcı yanlarına hatta güzel yanlarını deneyimledim diyebilirim. Çoğu yapacağım internet araştırmasını, saatlerce 
@@ -103,6 +109,8 @@ belki sadece elektrik ve su iken; bizler için bu listeye internet de dahil oldu
 nesiller için bu liste içerisine bir anda chatgpt veya bir yapay zeka aracının dahil olması o kadar içten ki.  
 
 ---
+
+## Nereye Gidiyoruz
 
 Peki nereye gidiyoruz, bütün bu devrimsel gibi görünen yapay zeka işleri gerçekten devrimsel mi? 
 

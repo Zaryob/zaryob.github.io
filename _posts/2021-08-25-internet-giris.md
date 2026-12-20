@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "İnternetin ne olduğunu, evlere nasıl ulaştığını ve temel ağ kavramlarını bir serinin ilk yazısında anlatıyor."
 title: "İnternet 101: İnternete Giriş"
 date: 2021-08-25 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-08-25-internet.jpg"
 image_hash: "5d55d48c217a4c74ba72c08acfa886f7"
 ---
@@ -40,7 +42,7 @@ Artık internetin tarihi hakkında biraz bilgi sahibi olduğunuza göre, elimizd
 
 İnternet bir yönüyle birbiriyle ile bağlı olan telefon hatlarıyla benzer prensiplerle çalışır ki bu sebeple dünyanın pek çok yerinde internet hala mevcut olan telefon hatları üzerinden dağıtılmaya devam etmektedir. Ülkelerarasında örülü olan karasal hatlar ve deniz altı hatları ile gökyüzünden iletişim uyduları aracılığıyla ülkeler arası veri aktarımı sağlanabilmektedir.
 
-![](/assets/img/posts/0*i-mlvKFIhcMLLcEF.gif)
+![NSP omurgası, NAP ve yerel ağları gösteren internet topolojisi şeması](/assets/img/posts/0*i-mlvKFIhcMLLcEF.gif)
 
 Temelde internet işte bu ülkeler arası ağlar arasında kurulan omurga sistemler üzerinden paylaşılır, ve ağı bu omurga sistemler üzerinden yönetiriz. İnternet omurgası, birbirine bağlanan birçok büyük ağdan oluşur. Bu büyük ağlar, Ağ Servis Sağlayıcıları (Network Service Provider — NSP) olarak bilinir. Bizim ülkemiz için örneğin bu sağlayıcılardan birkaçı; TürkNET, Kablonet ve Türktelekom’dur. Bu ağlar, paket trafiğini değiştirmek için birbirleriyle eşleşir. NSP Backbone olarak ifade edilen bu omurgalardan en fazla üçü ortak bir Ağ Erişim Noktasına (Network Access Point — NSP) bağlanır. Bu noktaların temel görevi belirtilen ağ servis sağlayıcıları arasında paket aktarımı yapmaktır. NAP’lerde, paket trafiği bir NSP’nin omurgasından başka bir NSP’nin omurgasına atlayabilir.
 
@@ -54,7 +56,7 @@ NAP’ler orjinal İnternet ara bağlantı noktalarıydır. Hem NAP’ler hem de
 
 Çoğu NSP, ağ altyapılarının haritalarını web sitelerinde yayınlar ve arama servisleri (Google, Bing gibi) kolayca istenilen web sitelerini bulabilir. Boyutu, karmaşıklığı ve sürekli değişen yapısı nedeniyle İnternet’in gerçek bir haritasını çizmek neredeyse imkansız olurdu. Çoğu NSP bu haritalandırmayı, Dinamik Ana Bilgisayar Yapılandırma Protokolü (Dynamic Host Configuration Protocol — DHCP) kullanarak yapılandırdıkları IP’lerin alan adları ile eşleştirip bu eşleşlemeler ve kendi alt düğümlerini kitaplık olarak paylaşarak yapmaktadırlar.
 
-Burada basitçe anlattığım yapı aslında çok karmaşık bir yapının genel formülize edilmiş halidir. Yani işler aslında göründüğünden karmaşık. Ve bu karmaşık ağın değeri de çok fazla. Haziran 1996'da, kıyıdan kıyıya 45 Mbps fiber optik kiralamanın maliyeti ve ayrıca gerekli ek donanım ayda yaklaşık 150.000 dolardı. [[3]](http://www2.ic.uff.br/~michael/kr1999/1-introduction/1_08-topology.htm) Şu an bu maaliyetin daha yüksek fiyatlara ulaştığını tahmin etmek hiç de zor olmasa gerek.
+Burada basitçe anlattığım yapı aslında çok karmaşık bir yapının genel formülize edilmiş halidir. Yani işler aslında göründüğünden karmaşık. Ve bu karmaşık ağın değeri de çok fazla. Haziran 1996'da, kıyıdan kıyıya 45 Mbps fiber optik kiralamanın maliyeti ve ayrıca gerekli ek donanım ayda yaklaşık 150.000 dolardı. [[3]](https://www2.ic.uff.br/~michael/kr1999/1-introduction/1_08-topology.htm) Şu an bu maaliyetin daha yüksek fiyatlara ulaştığını tahmin etmek hiç de zor olmasa gerek.
 
 Uç sistemler yani ülkenin şehirleri, yerel bir ISP’ye bağlanarak İnternet’e erişim kazanır. Üniversiteler ve şirketler yerel ISP’ler olarak hareket edebilir, ancak omurga servis sağlayıcıları üzerinden yerel bir ISP ye bağlanarak da hizmet verebilir.
 
@@ -87,4 +89,4 @@ _İnternet, bilgisayar sistemlerini birbirine bağlayan elektronik iletişim ağ
 
 * [**Computer Networking: A Top-Down Approach Featuring the Internet Chapter 2 -- 1.8: Internet…**](https://www.cs.huji.ac.il/course/2002/com1/book/chapter1/1_8.htm)
 
-* [**Internet structure: Backbones, NAP's and ISP's** _Our discussion of layering in the previous section has perhaps given the impression that the Internet is a carefully…_www2.ic.uff.br](http://www2.ic.uff.br/~michael/kr1999/1-introduction/1_08-topology.htm)
+* [**Internet structure: Backbones, NAP's and ISP's** _Our discussion of layering in the previous section has perhaps given the impression that the Internet is a carefully…_www2.ic.uff.br](https://www2.ic.uff.br/~michael/kr1999/1-introduction/1_08-topology.htm)

@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "TCP/IP katmanlarını ve OSI modelini, internet iletişimindeki rollerini anlatıyor."
 title: "İnternet 101: Ağların Yapısı — TCP/IP Yapısı ve OSI Model"
 date: 2021-08-31 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-08-31-internet.jpg"
 image_hash: "0cd2da7bebff6e26129bc28814aee8c2"
 home_pick:
@@ -46,7 +48,7 @@ Bu kısımda bazı soyut bilgiler vereceğim. Çünkü buradaki bilgilerin tamam
 *   **İnternet katmanı:** Bu katman temel ağ bağlantılarının gerçek topolojisini (düzenini) gizleyen tek tip bir ağ arabirimi sağlar. Bu nedenle, ağlar arası iletişimi bu katman üzerinde kurarız. Aslında bu katman interneti tanımlar ve kurar. Bu katman, **TCP/IP** protokol takımı için kullanılan adresleme ve yönlendirme yapılarını tanımlamaktadır. Bu kapsamda birincil protokol, cihazların ağ üzerindeki adreslerini tanımlayan **İnternet Protokol (IP)** adresleridir . Yönlendirmedeki işlevi, son veri hedefine daha yakın bir ağa bağlantısı olan bir IP yönlendiricisi olarak işlev gören bir sonraki ana bilgisayara datagramları taşımaktır.
 *   **Bağlantı katmanı:** Barındıran yönlendiricilere müdahale etmeden iletişim hangi yerel ağ bağlantısı kapsamında ağ yöntemleri tanımlar. Bu katman, yerel ağ topolojisini tanımlamak için kullanılan protokolleri ve İnternet katmanı datagramlarının komşu ana bilgisayarlara iletimini etkilemek için gereken arayüzleri içerir.
 
-![](/assets/img/posts/0*FsyLCNdE1qRdtcw4.jpg)
+![TCP/IP modelinin beş katmanını gösteren diyagram](/assets/img/posts/0*FsyLCNdE1qRdtcw4.jpg)
 
 Bu katmanlar en dıştan en içe doğru sıralandığında
 

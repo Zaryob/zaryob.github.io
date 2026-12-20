@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "İnternetin omurgasını oluşturan yönlendirici, anahtar ve diğer ağ donanımı cihazlarını anlatıyor."
 title: "İnternet 101: Ağ Donanımı Cihazları ve Omurga Sistemler"
 date: 2021-08-27 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-08-27-internet.jpg"
 image_hash: "9bb80a06ec17f09dccda16adbc5625fb"
 ---
@@ -57,7 +59,7 @@ Daha az gelişmiş ağ hub’larından farklı olarak , bir ağ anahtarı, her b
 
 * * *
 
-![](/assets/img/posts/0*p3wBLd9AM8pFS4tm.jpg)
+![Perle marka, tek Ethernet portlu PoE tekrarlayıcı cihaz](/assets/img/posts/0*p3wBLd9AM8pFS4tm.jpg)
 
 **Repeaters — Tekrarlayıcı:** Bir sinyali alan ve sinyali daha uzun mesafeleri kapsayabilmesi için daha yüksek bir seviyede veya daha yüksek bir güçte veya bir engelin diğer tarafına yeniden ileten elektronik bir cihazdır. Hub tarzı tekrarlayıcılar ise birden fazla ağın tek bir ağ segmenti gibi davranmasını sağlamak için kullanılır. Uzak mesafeler arasında kurulan ağlarda temel olarak ağı güçlendirmek ve cihazları eşgüdümlü çalıştırabilmek için kullanılmaktadır. Ancak hub’lar artık yerini büyük ölçüde akıllı ağ anahtarlarına bıraktı ve çok eski kurulumlar veya özel uygulamalar haricinde tekrarlayıcılar kullanılmamaktadır.
 
@@ -80,7 +82,7 @@ Bu arayüzlerden bir veya birden fazlasını kullanarak bir ağ üzerinde tek bi
 
 * * *
 
-![](/assets/img/posts/0*2Qy4KeyuaR-Fl_gV.jpg)
+![RS232, RS485 ve Ethernet portlu iki Red Lion protokol çevirici cihazı](/assets/img/posts/0*2Qy4KeyuaR-Fl_gV.jpg)
 
 **Protocol Converter — Protokol Çevirici:** Protokol Dönüştürücü, bir cihazın standart veya tescilli protokolünü, birlikte çalışabilirliği sağlamak için diğer cihaz veya araçlara uygun protokole dönüştürmek için kullanılan bir cihazdır. Bu sayede aynı ağ üzerine farklı protokolleri kullanan cihazlar eş zamanlı olarak bağlanabilmektedir.
 
@@ -125,13 +127,13 @@ Tipik olarak sınır cihazlar farklı ağların (örneğin, bir dahili ağ ve bi
 
 Bu cihazlar genel olarak günlük yaşamımızda kullandığımız cihazlara ağ ve çevirmeli ağ (telefon hattı) sağlayan cihazlardır.
 
-![](/assets/img/posts/0*6raqkINELt8CYguP.jpg)
+![Ağ arabirim denetleyicisi (NIC)](/assets/img/posts/0*6raqkINELt8CYguP.jpg)
 
 **Ağ arabirim denetleyicisi (Network Interface Controller — NIC):** Bir bilgisayarı kablo tabanlı bir bilgisayar ağına bağlayan bir aygıttır. Bir aygıt dediğime bakmayın bile. Bu sizin laptoplarınızda bulunan bir ethernet soketi veya aşağıdaki gibi bir ethernet kartı da olabilir
 
 * * *
 
-![](/assets/img/posts/0*GbcCw-Wvvo7uVesV)
+![USB kablosuz adaptör ile PCI kablosuz ağ kartını gösteren kolaj](/assets/img/posts/0*GbcCw-Wvvo7uVesV)
 
 **Kablosuz ağ arabirim denetleyicisi:** Evimizde kullandığımız wifi sinyallerini işleyerek interneti bilgisayarımıza ileten aletlere verilen isimdir. Şu anda laptopların çoğundaki dahili WiFi adaptörleri bu işleri yapmaktadır.
 

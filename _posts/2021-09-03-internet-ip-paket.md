@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "IP adres sistemini, IPv4 ve IPv6 paket yapısını ve adreslemenin nasıl çalıştığını anlatıyor."
 title: "İnternet 101: Internet Protocol (IP) — IP Adres Sistemi — IP paketleri — IPv4 ve IPv6"
 date: 2021-09-03 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-09-03-internet.jpg"
 image_hash: "0eaa74f1c6c658a026a8385aacddeb38"
 home_pick:
@@ -45,7 +47,7 @@ IP paketi başlığını iki başlık altında inceleyebiliriz.
 
 **IPv4**
 
-![](/assets/img/posts/0*mboIluuSsE2UxaKY.png)
+![Wireshark'ta IPv4 paket başlığının alanlarını gösteren ekran görüntüsü](/assets/img/posts/0*mboIluuSsE2UxaKY.png)
 
 *   **Version:** IP sürümünün kaç olduğunu ifade eder. IPv4 için bu değer 4'dür.
 *   **Header Length:** kaç baytlık bir başlığa sahip olduğumuzu çözümler.
@@ -62,7 +64,7 @@ IP paketi başlığını iki başlık altında inceleyebiliriz.
 
 **IPv6**
 
-![](/assets/img/posts/0*8bQfykiaRZ7KOfCX.png)
+![Wireshark'ta IPv6 paket başlığı alanlarının ayrıntılı görünümü](/assets/img/posts/0*8bQfykiaRZ7KOfCX.png)
 
 *   **Version:** İnternet Protokolünün 4 bit sürüm numarası. IPv6 için bu değer 6'dır.
 *   **Traffic Class:** 8 bit trafik sınıfı alanı.
@@ -103,12 +105,12 @@ IPv4 adresleri, IANA tarafından RIR’lere her biri yaklaşık 16,8 milyon adre
 
 İnternet Protokolünde (IP), bilgisayarlar mesajları paketlere böler ve bu paketler hedeflerine giderken yönlendiriciden yönlendiriciye atlar:
 
-![](/assets/img/posts/0*uVkD3r-oViftL05Y.png)
+![Ev ağı ve kurumsal ağı yerel ISP ile omurga yönlendiricileri üzerinden bağlayan ağ diyagramı](/assets/img/posts/0*uVkD3r-oViftL05Y.png)
 
 Bir paketi bir kaynaktan bir hedefe yönlendirme sürecini adım adım inceleyelim.
 Bilgisayarlar ilk paketi en yakın yönlendiriciye gönderir. Yönlendirici, bilgisayar ağlarında paketleri hareket ettirmeye yardımcı olan bir tür bilgi işlem aygıtıdır. Şu anda evinizde veya ağınızda büyük olasılıkla bir yönlendiriciniz var ve bu yönlendirici, mevcut bilgisayarınızın paketleri için ilk durak olarak kullanılır.
 
-![](/assets/img/posts/0*eqL3-jOw7ZJH3e-X.jpg)
+![Host A'dan Host B'ye paket yönlendiren R1 yönlendiricisi ve yönlendirme tablosu](/assets/img/posts/0*eqL3-jOw7ZJH3e-X.jpg)
 
 Yönlendirici bir paket aldığında, IP başlığına bakar. En önemli alan, yönlendiriciye paketin nereye varmak istediğini söyleyen hedef IP adresidir.
 

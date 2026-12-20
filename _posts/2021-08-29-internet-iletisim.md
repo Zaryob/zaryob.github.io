@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "İnternette iki cihazın birbirini nasıl bulduğunu, IP ve DNS üzerinden iletişimin nasıl kurulduğunu anlatıyor."
 title: "İnternet 101:İnternet İçerisinde Nasıl İletişim Yaparız?"
 date: 2021-08-29 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-08-29-internet.jpg"
 image_hash: "74f8e1440b314fd0f262152b07e31a72"
 ---
@@ -18,7 +20,7 @@ image_hash: "74f8e1440b314fd0f262152b07e31a72"
 
 Hatırlarsanız biz iletişim yaparken IP adreslerini kullanmaktayız. Ve veriler paketler halinde ağa verilerek doğru kişiler arasında doğru iletişimin kurulması gerekmekte. Bir paket yönlendiriciye ulaştığında, yönlendirici, kaynak bilgisayardaki IP protokol katmanı tarafından oraya konulan IP adresini inceler. Yönlendirici, yönlendirme tablosunu kontrol eder. IP adresini içeren ağ/cihaz, yerel ağ içerisinde bulunursa, paket o ağa/cihaza gönderilir. IP adresini içeren ağ bulunamazsa, yönlendirici paketi varsayılan bir rotada, genellikle omurga hiyerarşisinde bir sonraki yönlendiriciye gönderir. Bu yönlendirici bir sonraki yönlendirici paketi nereye göndereceğini bilirse oraya yönlendirir, ancak bilmezse paket yine bir NSP omurgasına ulaşana kadar yukarı doğru yönlendirilir. NSP omurgalarına bağlı yönlendiriciler, en büyük yönlendirme tablolarını tutar ve burada paket, hedefini bulana kadar daha küçük ve daha küçük ağlar üzerinden ‘aşağıya doğru’ yolculuğuna başlayacağı doğru omurgaya yönlendirilir. Ne zaman ki bu paket karşısında hedefini bulur, o zaman iletişim tamamlanmış olur. Ancak hedef bulunamazsa gönderdiğimiz paket uzayda rastgele yollanmış “Heyyooo, Dünyadan selamlar, yaşam var mı orada?” mesajı gibi sonsuzluğa gider.
 
-Yani iletişimde adres en önemli ve belirleyici şeydir. Peki ya bağlanmak istediğiniz bilgisayarın IP adresini bilmiyorsanız? Ya da nasıl oluyor da IP’sini bilmeden [www.google.com](http://www.google.com) olarak adlandırılan bir web sayfasına nasıl erişebiliyoruz? Web tarayıcımız bir kahin mi yoksa, bu bilgisayarın İnternet’te nerede yaşadığını nasıl biliyor? Tüm bu soruların cevabı **Alan Adı Hizmeti (Domain Name Service)** veya **DNS**’dir. DNS, bilgisayar adlarını ve bunlara karşılık gelen IP adreslerini internette tutan dağıtılmış bir veritabanıdır. İnternete bağlı bazı bilgisayarlar, aslında DNS veri tabanının ana bilgisayar kısmı ve başkalarının ona erişmesine izin veren yazılımı içerir. Bu bilgisayarlar DNS sunucuları olarak bilinir. Hiçbir DNS sunucusu tüm veritabanını içermez; sadece bir alt kümesini içerirler. Bir DNS sunucusu, başka bir bilgisayar tarafından istenen etki alanı adını içermiyorsa, DNS sunucusu, istekte bulunan bilgisayarı başka bir DNS sunucusuna yeniden yönlendirir.
+Yani iletişimde adres en önemli ve belirleyici şeydir. Peki ya bağlanmak istediğiniz bilgisayarın IP adresini bilmiyorsanız? Ya da nasıl oluyor da IP’sini bilmeden [www.google.com](https://www.google.com) olarak adlandırılan bir web sayfasına nasıl erişebiliyoruz? Web tarayıcımız bir kahin mi yoksa, bu bilgisayarın İnternet’te nerede yaşadığını nasıl biliyor? Tüm bu soruların cevabı **Alan Adı Hizmeti (Domain Name Service)** veya **DNS**’dir. DNS, bilgisayar adlarını ve bunlara karşılık gelen IP adreslerini internette tutan dağıtılmış bir veritabanıdır. İnternete bağlı bazı bilgisayarlar, aslında DNS veri tabanının ana bilgisayar kısmı ve başkalarının ona erişmesine izin veren yazılımı içerir. Bu bilgisayarlar DNS sunucuları olarak bilinir. Hiçbir DNS sunucusu tüm veritabanını içermez; sadece bir alt kümesini içerirler. Bir DNS sunucusu, başka bir bilgisayar tarafından istenen etki alanı adını içermiyorsa, DNS sunucusu, istekte bulunan bilgisayarı başka bir DNS sunucusuna yeniden yönlendirir.
 
 DNS, IP yönlendirme hiyerarşisine benzer bir hiyerarşi olarak yapılandırılmıştır. Ad çözümlemesi talep eden bilgisayar, istekteki etki alanı adını çözebilecek bir DNS sunucusu bulunana kadar hiyerarşide yeniden “yukarı” yönlendirilecektir.
 

@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "Düzenli ifadelerin temel sözdizimini ve metin arama ile temizleme işlerinde nasıl kullanıldığını örneklerle anlatıyor."
 title: "Hileler 101: Tanrıların dili Regex"
 date: 2021-09-19 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-09-19-regex.jpg"
 image_hash: "cf1e76c74723af6eb45ee626ca4269a9"
 ---
@@ -81,7 +83,7 @@ Bir regex genellikle bu `**/abc/**` biçiminde gelir, burada arama modeli iki e�
 **m (çok satırlı)** etkinleştirildiğinde `^` ve `$` tüm dize yerine satırın başlangıcı ve sonuyla eşleşir.
 **i (duyarsız)** tüm ifadeyi büyük/küçük harfe duyarlı yapmaz (örneğin `/aBc/’`i, **abc**, **ABC** veya **AbC** ile eşleştirir)
 
-![](/assets/img/posts/0*LZfT4uqWBNY0sYE6.jpg)Bu ifadeler sıklıkla kullanılan regex ifadeleridir.
+!['NOW, THIS PART OF THE REGEX' yazılı çizgi romanda karmaşık ifadeyi işaret eden karakter](/assets/img/posts/0*LZfT4uqWBNY0sYE6.jpg)Bu ifadeler sıklıkla kullanılan regex ifadeleridir.
 
 **Orta Düzey İfadeler**
 =======================
@@ -124,7 +126,7 @@ Daha esnek bir çözümün kullanımından kaçınması regexte önem arz eder. 
 
 `**<[^<>+]>**` **:** < ve > -> içinde bir veya daha fazla kez bulunan < veya > dışında herhangi bir karakterle eşleşir.
 
-![](/assets/img/posts/0*TpFV74av7jhTCoSU.jpg)
+!['USE REGEX, THEY SAID' yazılı, sel basmış odadaki Viking miğferli adam memesi](/assets/img/posts/0*TpFV74av7jhTCoSU.jpg)
 
 Gelişmiş Birkaç Kullanım
 ========================
@@ -161,7 +163,7 @@ Olumsuzlama operatörünü de şu şekilde kullanabilirsiniz!
 `**d(?!r)**` **:** d ile yalnızca ardından r gelmiyorsa eşleşir, ancak r genel regex eşleşmesinin bir parçası olmaz.
 `**(?<=!r)d**` **:** d ile yalnızca başında bir r yoksa eşleşir, ancak r genel regex eşleşmesinin bir parçası olmayacaktır.
 
-![](/assets/img/posts/0*2nuLRDorKE0hZyJh.jpg)
+!['What debugging regex feels like' yazılı, büyüteçle hiyeroglifleri inceleyen adam](/assets/img/posts/0*2nuLRDorKE0hZyJh.jpg)
 
 Sonuç
 =====

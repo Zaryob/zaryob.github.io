@@ -14,7 +14,7 @@ home_pick:
   title: "Spain’s power outage"
   summary: "The infrastructure questions raised by a grid crisis."
 ---
-<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="" src="/assets/img/posts/medium-831e5c38ca7dbe.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="High-voltage transmission towers and power lines against a green-to-orange evening sky" src="/assets/img/posts/medium-831e5c38ca7dbe.webp" /></figure>
 
 <p>April 28, 2025, Monday. A dark silence engulfed the Iberian Peninsula. Within seconds, there was a power outage in a wide area from the Iberian Peninsula to the whole of Spain and Portugal. Although it was reported that the power outage appeared in other European regions in the following hours, Spain was most affected by this crisis.</p>
 
@@ -78,7 +78,7 @@ home_pick:
 
 <p>Electrical networks, that is, the transmission and distribution infrastructure, are a multi-layered system that allows it to reach millions of users safely and efficiently from the power plants where electricity is produced.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="" src="/assets/img/posts/medium-50e5cea4bd8b07.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="High-voltage substation insulators, cables and switchgear under a blue sky" src="/assets/img/posts/medium-50e5cea4bd8b07.webp" /></figure>
 
 <p>Across Europe, in the Russian-Ukraine war, there is a production of very different sources, as we are familiar with it when we hear the threat of cutting off the gas. In the West, especially in Portugal and Spain, production is provided by renewable energy sources, 43% of Spain’s electricity is provided by wind and solar power plants. France, on the other hand, produces 60% of energy in nuclear power plants. While thermal power plants that produce electricity with gas purchased from Russia are more common in the eastern bloc, Germany and Italy have both gas and oil-based thermal power plants. Norway, Switzerland and Austria meet their needs with hydroelectric power plants.</p>
 
@@ -110,7 +110,7 @@ home_pick:
 
 <h2>Bright Warning</h2>
 
-<figure><img loading="lazy" decoding="async" width="933" height="1400" alt="" src="/assets/img/posts/medium-0766e5762c7bdb.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="933" height="1400" alt="Electrical control panel with ABB circuit breakers, KMA relays and color-coded wiring" src="/assets/img/posts/medium-0766e5762c7bdb.webp" /></figure>
 
 <p>In fact, it is useful to say the following when finishing. This electricity crisis, which is the current problems in Europe’s energy infrastructure, and perhaps the only proclamation of the existing, perhaps due to these problems, points to a multi-layered crisis that includes not only technical but also economic and political dimensions. In fact, it mirrors potential crises not only for Europe but for the whole world.</p>
 

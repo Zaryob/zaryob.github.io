@@ -6,7 +6,7 @@ date: 2025-05-04 14:33:43 +0300
 categories: [genel]
 tags: []
 lang: tr
-description: "17. Yüzyılda Hollanda’da gerçekleşen Lale Çılgınlığı’nı bilirsiniz. 20. Yüzyıl içinse bu çılgınlıklara benzer pek çok spekülatif çılgınlık yaşandı."
+description: '17\. Yüzyılda Hollanda’da gerçekleşen Lale Çılgınlığı’nı bilirsiniz. 20. Yüzyıl içinse bu çılgınlıklara benzer pek çok spekülatif çılgınlık yaşandı.'
 cover_image: "/assets/img/posts/medium-b547ec57a79729.webp"
 medium_url: "https://medium.com/@zaryob/teknolojik-lale-%C3%A7%C4%B1lg%C4%B1nl%C4%B1klar%C4%B1-son-y%C3%BCzy%C4%B1l%C4%B1n-en-b%C3%BCy%C3%BCk-teknoloji-balonlar%C4%B1-d1646ae9a875"
 home_pick:
@@ -15,13 +15,13 @@ home_pick:
 ---
 <p>17. Yüzyılda Hollanda’da gerçekleşen Lale Çılgınlığı’nı bilirsiniz. 20. Yüzyıl içinse bu çılgınlıklara benzer pek çok spekülatif çılgınlık yaşandı.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="1024" alt="" src="/assets/img/posts/medium-b547ec57a79729.webp" /><figcaption>Bu resim ChatGPT’ye çizdirilmiştir.</figcaption></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="1024" alt="Steampunk kıyafetli adamların ellerindeki sabun köpüklerinde Apple, dolar ve Wi-Fi simgeleri" src="/assets/img/posts/medium-b547ec57a79729.webp" /><figcaption>Bu resim ChatGPT’ye çizdirilmiştir.</figcaption></figure>
 
 <p>Gerçekleşip başarısız olanlar, finansal balonlar, vaatler, kamuoyu algıları ve tamamen hayali teknolojiler… Teknoloji tarihi pek çok başarı örneğine sahip olduğu gibi pek çok rezillikle de dolu. Peki neden bunlara bir göz atmıyoruz</p>
 
 <h2>Teknoloji Balonları</h2>
 
-<figure><img loading="lazy" decoding="async" width="937" height="626" alt="" src="/assets/img/posts/medium-8904a035f9eb61.webp" /><figcaption>O balon bu balon değil</figcaption></figure>
+<figure><img loading="lazy" decoding="async" width="937" height="626" alt="Gökyüzünde süzülen büyük bir zeplin ve yerde onu izleyen kalabalık" src="/assets/img/posts/medium-8904a035f9eb61.webp" /><figcaption>O balon bu balon değil</figcaption></figure>
 
 <p>Teknoloji tarihindeki balonlar, genellikle bir ürünün veya teknolojinin gerçek potansiyelinden çok daha büyük beklentilerle abartılması sonucu oluşan ve sonunda patlayan hype (heyecan) dönemleridir. Son yüzyılda pek çok örnek görülmüştür, hatta bir kısmına direk şahit de olduk.</p>
 
@@ -39,7 +39,7 @@ home_pick:
 
 <p>En büyüğünü ve benim de taaa çocukluktan takip ettiğim bu projeyi en başa koymak istedim, Google Glass ve vaadettiği giyilebilir teknoloji ekolü.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="578" alt="" src="/assets/img/posts/medium-ec2b93221c90de.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="578" alt="Google Glass akıllı gözlüğünü takan sakallı bir adamın yakın plan portresi" src="/assets/img/posts/medium-ec2b93221c90de.webp" /></figure>
 
 <p>Google Glass, Google’ın artırılmış gerçeklik özellikli akıllı gözlük projesi olarak ilk kez 2012’de duyuruldu, 2013’te ise sınırlı sayıda geliştirici ve meraklıya $1.500 fiyatla “Explorer Edition” sürümü dağıtıldı. Gözlük, temelde entegre bir ekran ve kamerayla gerçek zamanlı bilgi, bildirim ve medya içeriğini kullanıcının görüş alanına yansıtarak eller serbest bir şekilde akıllı telefonlardan alışık olduğumuz deneyim sunmayı hedefledi. Bu arada duyrulduğu dönem akıllı telefonların ilk altın çağlarıydı da.</p>
 
@@ -67,7 +67,7 @@ home_pick:
 
 <h3>Segway — Kişisel Taşıma Devrimi</h3>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="768" alt="" src="/assets/img/posts/medium-7148efa4d7b793.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="768" alt="Taş döşeli bir yolda tek sıra halinde ilerleyen Segway sürücüleri" src="/assets/img/posts/medium-7148efa4d7b793.webp" /></figure>
 
 <p>Segway, iki tekerlekli kişisel taşıma aracı “Segway PT” ilk kez Aralık 2001’de büyük bir merak kampanyası ardından kamuoyuna tanıtıldı. Mucidi Dean Kamen, bu kendinden dengeli elektrikli skutırı Good Morning America programında tüm dünyaya gösterdi. 2002’de yaklaşık 5.000 dolar fiyatla satışa çıkan Segway, 2000’ler boyunca sınırlı da olsa piyasada kalmayı başardı. Ancak beklenen devrim hiçbir zaman gerçekleşmedi ve Segway üretimi Temmuz 2020’de tamamen durduruldu.</p>
 
@@ -87,7 +87,7 @@ home_pick:
 
 <p>Bu acaip bir fiyasko geliyor bana. Yatırım yapılırken bazen güzel görünen fikirleri saplantı haline getirerek yapınca neler başınıza gelebileceğine dair güzel bir örnek çünkü elimizde ne var Juicero ile alakalı.</p>
 
-<figure><img loading="lazy" decoding="async" width="587" height="482" alt="" src="/assets/img/posts/medium-ffac2e16a4c988.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="587" height="482" alt="Kapağı açık kırmızı Juicero meyve sıkacağı ve Sweet Greens paketinden sıkılan yeşil meyve suyu" src="/assets/img/posts/medium-ffac2e16a4c988.webp" /></figure>
 
 <p>Kendisi, 2016 yılında pazara sunulan ve Silicon Valley tarihinin en sansasyonel mutfak aleti girişimlerinden biri olarak ün kazanan bir üründü. Doug Evans adlı girişimci tarafından kurulan şirket, internet bağlantılı ve tek tuşla soğuk sıkım meyve suyu üreten bir cihaz geliştirdi. Evet yanlış duymadınız soğuk sıkım meyve suyu cihazı…Yatırımcısı olduğumu düşünmeye çalışıyorum ama o role giremiyorum. Bence bu kadar saçma ve gereksiz olan bu icat bir de 2016’da $699 fiyatla satışa çıkmış, 2017 yılı başına kadar toplam $120 milyon gibi büyük bir yatırım almıştı. Ancak ömrü bir meyve sıkımlık kadar çok sürdü; şirket 2017 Eylül ayında, lansmandan sadece 16 ay sonra kepenk indirdi.</p>
 
@@ -97,7 +97,7 @@ home_pick:
 
 <p>Ancak bu balonu Bloomberg News patlattı. Bloomberg tarafından yapılan bir deneyde gazeteciler, Juicero paketlerini cihaza koymadan elle sıkarak neredeyse aynı hız ve miktarda meyve suyu elde etmeyi başardılar. Bu haber ve yayınlanan videolar internet üzerinde viral oldu. Medyada Juicero alay konusu haline geldi, kullanıcılar “$400 değerindeki bu makine aslında iki elinizden daha güçsüz” diyerek şirketle dalga geçti. Yatırımcılar şok geçirirken, Juicero’nun kurucusu Doug Evans’ın kendini Steve Jobs ile kıyaslaması ve cihazın 4 tonluk baskı gücüne sahip olduğunu övmesi de eleştiri oklarını artırdı.</p>
 
-<figure><img loading="lazy" decoding="async" width="933" height="1400" alt="" src="/assets/img/posts/medium-70a6fcbb0239bc.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="933" height="1400" alt="Elinde bir bardak yeşil meyve suyu tutan, ahşap duvar önünde gülümseyen kıvırcık saçlı adam" src="/assets/img/posts/medium-70a6fcbb0239bc.webp" /></figure>
 
 <p>Juicero , ürünün vaadinin anlamsız derecede abartılı çıkması yüzünden patladı. Ortada aslında ciddi bir teknoloji vardı (cihaz gerçekten birim hacimine oranla güçlü bir pres mekanizmasına sahipti), ancak çözdüğü problem yok denecek kadar küçüktü — zira aynı meyve suyu, paketi elle sıkınca da elde edilebiliyordu. $699 fiyat etiketine rağmen cihaz, kullanıcıya elle yapabileceğinden fazlasını sunmuyordu. Bloomberg’in ifşa videosundan sonra şirketin imajı düzelmeyecek biçimde zedelendi. Juicero önce cihazın fiyatını $400’a indirmeye çalıştı, ardından Ağustos 2017’de üretimi durdurdu ve Eylül 2017’de tamamen faaliyetlerini sonlandırdığını açıkladı. Bu süreçte binlerce müşterisine parasını iade etmeye çalıştı ancak itibar çoktan yerle bir olmuştu. Sonuç olarak Juicero, Silikon Vadisi’nin en çok alay edilen başarısızlıklarından biri olarak tarihe geçti.</p>
 
@@ -111,7 +111,7 @@ home_pick:
 
 <p>En büyük bilimsel teknoloji dolandırıcılıklarından bir tanesi olan Theranos, 2003 yılında 19 yaşındaki Stanford terk öğrenci Elizabeth Holmes tarafından kurulan bir sağlık teknolojisi girişimidir. Özellikle 2013–2014 yıllarında, Silikon Vadisi’nde en parlak startup’lardan biri haline gelerek yaklaşık 9 milyar dolar piyasa değerine ulaştı.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="836" alt="" src="/assets/img/posts/medium-c3b3ee0f6888dd.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="836" alt="Siyah balıkçı yaka giymiş kadın, parmaklarının arasında küçük bir kan testi kartuşu tutuyor" src="/assets/img/posts/medium-c3b3ee0f6888dd.webp" /></figure>
 
 <p>Şirket, sadece parmak ucundan alınacak bir damla kanla yüzlerce kan testini hızlı ve ucuz şekilde yapabilecek kompakt bir cihaz geliştirdiğini iddia ediyordu. Bu teknoloji gerçek olsaydı, kan testlerinde devrim yaparak sağlık sektöründe büyük kolaylık sağlayacaktı. Düşününsenize, işe girişte tam detaylı kan testi verdiğinizde bazen 4 bazen 6 tüp kan veriyorsunuz, o bile sadece mühim testleri yapmak için kullanılıyor. Tam kan taraması ise en son geçen ay yaptırdığımdan hatırladığım 10 tüp kan gerektiriyor.</p>
 
@@ -135,7 +135,7 @@ home_pick:
 
 <p>Uçan araba fikri neredeyse modern otomobilin icadı kadar eskidir. 20. yüzyılın başlarından beri mucitler karayolu ile havayolunu birleştirecek araçlar tasarladılar.</p>
 
-<figure><img loading="lazy" decoding="async" width="295" height="171" alt="" src="/assets/img/posts/medium-11ce863463d9af.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="295" height="171" alt="Siyah beyaz fotoğrafta havada süzülen, kanatlı ve kuyruklu uçan araba prototipi" src="/assets/img/posts/medium-11ce863463d9af.webp" /></figure>
 
 <p>Özellikle 1950’lerde ilk prototipler ve konseptler çok konuşuldu. İlginçtir bugün bile uçan arabalar görmezken taaa 1949’da Molt Taylor’ın Aerocar’ı ABD’de resmi onay bile aldı ve dergiler “2000 yılına gelindiğinde herkes garajından uçarak çıkacak” diye yazdı. 1960’lar, 70’ler boyunca da periyodik olarak uçan araba girişimleri gündeme geldi. Ancak günümüze dek) bu fikir tam anlamıyla gerçekleşmiş değil; sadece küçük ölçekli prototipler, kaba kanatlı tasarımlar, drone benzeri şeyler yapıldı ve bu konu üzerine ancak çok sınırlı sayıda testler yapılabildi.</p>
 
@@ -147,7 +147,7 @@ home_pick:
 
 <p>Uçan araba aslında teknik, düzenleyici ve pratik engeller nedeniyle hiçbir zaman tam anlamıyla gerçekleşemeden batmış çok akıllıca bir fikir denebilir. Ancak bir aracın hem kara hem hava taşıtı olması birçok zorluğu beraberinde getireceği aşikar. Ekstra parçalar (kanat, pervane vs.) aracı ağırlaştırıp karmaşık hale getirmesi; sıradan sürücülerin pilotaj becerisi olmaması, havada güvenlik riski yükseltmesi; hava trafiğinin düzenlenmesi gerektirmesi gibi pek çok konu var uçan arabaların bugünlerde hala geliştirememesine neden olan. Örneğin ilk nesil uçan araba girişimleri kalkış/iniş için pist gerektiriyordu, ki bu da “garajdan havalanma” hayalini anlamsız kıldı. E zaten bu zaten uçak. Helikopter gibi dikey kalkış yapabilen modeller ise çok gürültülü, yakıt tüketimi yüksek ve pahalıydı. E zaten bu da helikopter. Kısacası bu teknoloji ek bir şey elde etmemizi sağlamayacak ki. Günümüzde drone teknolojisi, yapay zekâlı uçuş sistemleri gibi gelişmelerle yeniden bir umut belirdi (Airbus’ın Vahana projesi, Volocopter gibi 18 pervaneli hava taksileri test ediliyor. Türkiye’de ise Baykar’ın Cezeri uçan arabası hala geliştirme ve test aşamasında.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="573" alt="" src="/assets/img/posts/medium-4d0d2d6ea51636.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="573" alt="Gökyüzünde uçan, çok pervaneli elektrikli dikey kalkış hava taksisi" src="/assets/img/posts/medium-4d0d2d6ea51636.webp" /></figure>
 
 <p>Ancak halen her eve bir uçan araba ütopyası gerçekleşmekten uzak. Bu teknoloji yıllardır bir şişirilip duruyor, fakat henüz bu konudan dolayı batan bir şirket olmasa da ufukta hep belirsiz bir vaad olarak kalıyor.</p>
 
@@ -157,7 +157,7 @@ home_pick:
 
 <p>Sırt roketi veya jetpack fikri özellikle 1950’lerin sonu ve 1960’larda büyük popülerlik kazananan esasında çok hoş da duran bir fikir.</p>
 
-<figure><img loading="lazy" decoding="async" width="796" height="670" alt="" src="/assets/img/posts/medium-ded6467d764471.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="796" height="670" alt="Takım elbiseli bir adam sırtındaki roket kemeriyle bir binanın çatısında duruyor" src="/assets/img/posts/medium-ded6467d764471.webp" /></figure>
 
 <p>Jetpack’ler, sırta takılan roketler ile insana kuş misali özgürce uçma imkânı verecekti. Hayali kurulan senaryoda, bir kişi sırtına takacağı küçük bir roket motoruyla dikey olarak havalanıp kısa mesafelerde uçarak gidebilirdi. Bu sayede askeri birlikler arazide engelleri aşacak, itfaiyeciler yüksek binaların tepesine roketle ulaşacak, şehir içi ulaşım sıkışıklığı yaşayan bir iş insanı çatısından havalanıp ofisine konabilecekti. Kısacası, Jetgiller ve bilim-kurgu filmlerinde gördüğümüz bireysel uçuş özgürlüğü gerçek olacaktı. 1960’larda Popular Mechanics dergisi, jetpack’in “geleceğin kişisel ulaşım aracı” olduğunu yazıyordu. Zaten bu dergiler de neyi böyle geleceğin geleceğin diye kabartsa bir boku çıkıyor. İlkokulda teknoloji tasarım hocamız bile çocukken büyüdüklerinde jetpack ile okula gideceklerini hayal ettiğini ancak Renault clio ile yollarda harcandığını da sıkça anlatmıştır.</p>
 
@@ -169,7 +169,7 @@ home_pick:
 
 <p>Peki neden yok veya neden olmasın? Teknik gerçeklerin hayallerin gerisinde kalmasının tipik bir örneğidir Jetpack çünkü ana sorunumuz, fizik…</p>
 
-<figure><img loading="lazy" decoding="async" width="735" height="520" alt="" src="/assets/img/posts/medium-b13f56287fe1d2.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="735" height="520" alt="Hughes Aircraft Company'nin roket sırt çantası tasarımını gösteren mavi teknik çizim" src="/assets/img/posts/medium-b13f56287fe1d2.webp" /></figure>
 
 <p>Jetpack ile insan vücudunu roketle uçurmak muazzam miktarda enerji gerektiriyor, bu da ya çok ağır yakıt taşımayı ya da ancak birkaç onlarca saniye uçabilmeyi beraberinde getiriyordu. Nitekim. dediğim gibi 1960’lardaki Bell Rocket Belt sadece yaklaşık 20 saniye havada kalabiliyordu. Bu, pratik hiçbir kullanım için yeterli değildi. Ayrıca kontrolü zor ve düşmesi öldürücü olabilecek bir cihazı herkesin kullanması gerçekçi değildi. Zamanla küçük jet türbinli modeller geliştirilse de bunlar da inanılmaz gürültülü ve pahalı kaldı. Örneğin bugün mevcut en gelişmiş jetpack’lerden biri olan Gravity Industries’in cihazı, 5 mini jet motoruyla birkaç dakika uçabiliyor ama yakıtı bir o kadar hızlı tüketiyor ve pilot eğitimini gerektiriyor. Dolayısıyla jetpack konsepti pahalı bir gösteri atraksiyonu olmaktan öteye geçemedi. 1960’lardaki askeri ilgi de sonuç vermedi; ordu projeyi “çok verimsiz ve riskli” bularak rafa. Sonuç olarak jetpack, teknoloji tarihinde gerçekleştirilmesi çok zor bir hayal olarak kaldı.</p>
 
@@ -177,11 +177,11 @@ home_pick:
 
 <p>GORA’dan aklımızda kalan o meşhur sahnelerden birisi de hologram sahnesi olsa gerek</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="524" alt="" src="/assets/img/posts/medium-ce1a896111fa8c.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="524" alt="GORA filminden bir sahne: uzay gemisinde siyah kıyafetli karakterler ve masada küçük bir figür" src="/assets/img/posts/medium-ce1a896111fa8c.webp" /></figure>
 
 <p>Hiç 3 boyutlu sinemaya gittiniz mi, hatırlıyorum da, ilk avatar olması lazım 3D sinemada yayınlanmıştı. İşte bu filme katılıp ulan bundan bir de evimizde olsa diyen birisinin ortaya atılması ile “holografik ev sineması” kavramı hayatımıza girdi. Düşünün salonumuzda Star Wars’taki gibi üç boyutlu görüntülerin serbestçe belirdiği sistemler olacaktı, ki bu gibi şeyler uzun yıllardır bilimkurgu filmlerinde gösterildi. Ancak somut olarak 3D görüntü teknolojileri evlere 2010’ların başında girdi. 2010 yılında neredeyse tüm büyük TV üreticileri 3D özellikli televizyonlarını piyasaya sürdü. 2010’daki CES fuarında 3D TV’ler en heyecan verici yenilik olarak sunuldu. 3D TV furyasında vaat, sinema salonlarındaki 3 boyutlu deneyimi evde yaşamaktı. Özel gözlüklerle izlenebilen 3D ekranlar, filmlerin ve spor müsabakalarının daha derinlikli ve gerçekçi görülmesini sağlayacaktı. Bir adım ötesinde, gelecekte gözlüksüz 3D (holografik ekran) teknolojilerinin de geleceği söyleniyordu. Bu da “odanın ortasında beliren” canlı projeksiyon hayaline kapı aralıyordu. Basın bültenlerinde “evinizde hologram konser keyfi” gibi iddialı ifadeler kullanıldı. Kısacası geleneksel düz ekranın yerini alacak devrimsel bir ev eğlence sistemi beklentisi yaratıldı. TV üreticileri bu teknolojiyi üst segment ürünlerin standart özelliği haline getirip milyonlarca tüketiciye satabileceklerine inandılar.</p>
 
-<figure><img loading="lazy" decoding="async" width="500" height="311" alt="" src="/assets/img/posts/medium-86ba57fef069c2.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="500" height="311" alt="3D gözlüklü bir kadın, su altı sahnesi gösteren büyük bir Samsung 3D televizyonu işaret ediyor" src="/assets/img/posts/medium-86ba57fef069c2.webp" /></figure>
 
 <p>Herkes evde 3 boyutlu film izleyeceğimiz bir çağa girdiğimizi sanmış olabilir. Ancak iki temel problemle yüzleşildi. Ergonomi ve içerik. İnsanlar evde TV izlerken sürekli özel gözlük takmaktan hoşlanmadı, bazıları da 3D görüntü izlerken baş ağrısı ve göz yorgunluğu yaşadı. Sadece bunlar da değil teoride ilginç gelse de pratikte çoğu kişi TV seyrederken rahatına düşkündür ve ekstra gözlükle uğraşmak istemez. Ayrıca evde TV genellikle ailece veya arkadaşlarla yapılan bir etkinliktir; 3D gözlük sayısı kadar kişi izleyebiliyordu ve bu lojistik bile zahmetti. Teknik olarak da ilk jenerasyon 3D TV’ler dar izleme açısı, düşük parlaklık gibi dezavantajlara sahipti.</p>
 
@@ -199,17 +199,17 @@ home_pick:
 
 <p>Bu spekülasyonu daha doğrusu çılgınlık dönemini diğerlerinden ayrı tutmamda yarar var, esasında uzun vadede regülasyonlara etkisi ve start-up ekonomisi üzerinde çok fazla olumlu yanını da gördüğümüz bir spekülasyon olan Dot-Com, Y kuşağının inovatifleri arasında yaşanan bir spekülasyondur. Kabaca 1995–2000 yılları arasında ABD merkezli olarak yaşanan, internet şirketlerine yönelik aşırı spekülatif yatırım dönemidir.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="506" alt="" src="/assets/img/posts/medium-7f949191827528.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="506" alt="Koyu arka planda, yüzeyinde ABD bayrağı yansıyan parlak bir sabun köpüğü" src="/assets/img/posts/medium-7f949191827528.webp" /></figure>
 
 <p>1990’ların ortasında Web tarayıcılarının yaygınlaşmasıyla internet, iş dünyasında devrimsel bir yenilik olarak görülmeye başlandı. Ve 2020’de yaşadığımız NVIDIA hisselerinin uçması gibi 1995’ten 2000 Mart ayına kadar teknoloji hisseleri (özellikle internet odaklı “Dot-Com” şirketleri) astronomik değer artışları yaşadı. NASDAQ borsası bu dönemde, sabun köpüğü büyümesi olarak adlandırabileceğimiz, %800’e varan artış göstererek 10 Mart 2000’de zirveye ulaştı. Ancak sabun köpüğü patladı, Mart 2000’den sonra çark tersine döndü ve 2002 sonuna dek NASDAQ endeksi tepe noktasından %78 düşerek tüm kazanımlarını geri verdi. Küresel resesyona bağlı faiz kararlarının da etkisiyle NASDAQ tarihine geçen en büyük çılgınlık facia ile sonuçlandı diyebilirim.</p>
 
 <p>Dot-Com patlamasının temelinde “Yeni Ekonomi” denilen bir konsept yatıyordu. İnternet sayesinde eski iş yapış biçimlerinin değişeceği, çevrimiçi şirketlerin geleneksel şirketlerden çok daha hızlı büyüyüp kâr edeceği düşünülüyordu. “Dijital çağ” ile birlikte her alanda (perakendeden medyaya, bankacılığa kadar) internete erken adapte olan firmaların piyasayı ele geçireceği öngörüldü. Bu nedenle, bir şirketin isminde “.com” olması veya sadece bir web sitesi kurması bile yatırımcıları heyecanlandırmaya yetiyordu. Vaat, internetin sınırsız bir ekonomik büyüme alanı olduğuydu. Eski kurallar geçersiz olacak, kullanıcı tabanını büyüten her startup ileride para basacaktı. Çok sayıda girişim, henüz ortada sürdürülebilir bir iş modeli veya geliri yokken, sadece web trafiği ve “potansiyel” üzerinden değerlendi. Yatırımcılar “kaçırma korkusuyla” her dot-com siteye sahip olan startup’a para yağdırdı. Böylece bir anda yüzlerce internet girişimi ( Pets.co, Webvan, Etoys vs.) halka açılıp milyonlar topladı.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="" src="/assets/img/posts/medium-0f816bd9e24e45.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="Elinde Windows XP kutusu tutan Bill Gates, arkasında Windows reklam panolarıyla Times Square" src="/assets/img/posts/medium-0f816bd9e24e45.webp" /></figure>
 
 <p>Medya da 1990’ların sonunda internet girişimlerini yere göğe sığdıramıyordu. Ana akım dergiler yeni genç milyonerlerin profilini çıkartıyor, televizyonlar “.com zenginleri” haberleri yapıyordu. Yatırımcılar için de tam bir çılgınlık hakimdi.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="653" alt="" src="/assets/img/posts/medium-b1e6c5dae2d765.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="653" alt="PayPal logosu görünen tüplü monitörün arkasında poz veren iki genç adam" src="/assets/img/posts/medium-b1e6c5dae2d765.webp" /></figure>
 
 <p>Herkes teknoloji hisselerine hücum etti, borsa adeta bir kumarhane haline geldi. “Geleneksel” ölçütlerle değerlendirme yapanlar bile dışlanıyordu; o dönemde “kâr etmesine gerek yok, önemli olan pazar payı” gibi söylemler popülerdi. Örneğin, 1999’da halka açılan şirketler çoğunlukla daha hiç kâr açıklamamış olmasına rağmen hisseleri ilk günden katlanıyordu. Venture Capital (risk sermayesi) şirketleri, “yeni Amazon’u, yeni eBay’i kaçırmayalım” telaşıyla her internet fikrine milyon dolarlar akıtıyordu. Bu dönemde borsaya atılan bireysel yatırımcıların sayısı da patladı; 7’den 70’e herkes kolay yoldan zengin olma hayaliyle dot-com hissesi alıyordu. Özetle, irrasyonel bir coşku hakimdi. Bana nedense bir şeyleri hatırlatıyor da… NEYSE…</p>
 
@@ -225,7 +225,7 @@ home_pick:
 
 <p>ICO (Initial Coin Offering — İlk Coin Arzı) furyası özellikle 2017 yılında zirve yaptı. ICO, blokzincir projelerinin kendi kripto paralarını/jetonlarını ön satışla halka arz ederek fon topladığı bir yöntemdi. Bitcoin ve Ethereum gibi kripto paraların popülerleşmesini takiben, 2017 başından itibaren yüzlerce proje ICO yoluyla para toplamaya başladı.</p>
 
-<figure><img loading="lazy" decoding="async" width="730" height="360" alt="" src="/assets/img/posts/medium-f41380fb7cce51.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="730" height="360" alt="Büyüteç altında Initial Coin Offering whitepaper belgesi ve arkada bitcoin madeni paraları" src="/assets/img/posts/medium-f41380fb7cce51.webp" /></figure>
 
 <p>ICO’ların arkasındaki vaat, “herkes için yeni nesil girişim sermayesi” idi. Yani herhangi bir kişinin, geleceğin Google’ı veya Facebook’u olabilecek bir blokzincir projesine daha fikir aşamasındayken birkaç tıkla yatırım yapabilmesiydi. Proje sahipleri ise, kendi kripto token’larını satarak geleneksel risk sermayesine ihtiyaç duymadan devasa fonlar elde edebiliyordu. Birçok ICO, teknik bir “whitepaper” yayımlayıp parlak bir vizyon çiziyor, örneğin “decentralized Uber” (merkeziyetsiz Uber) ya da “Blockchain üzerinde yeni internet” gibi iddialar ortaya atıyordu. Yatırımcılara bu token’ların proje başarılı olunca katbekat değerleneceği anlatılıyordu.</p>
 
@@ -247,7 +247,7 @@ home_pick:
 
 <p>NFT (Non-Fungible Token) çılgınlığı da ICO çılgınlığından hemen sonra ancak en belirgin olarak 2021 yılında, pandeminin bitimine doğru yaşanan NFT çılgınlığı, metaverse çılgınlığı ile beraber yükselen projelerden bir tanesi.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="" src="/assets/img/posts/medium-12f95072225dd5.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="Zeytin yeşili arka planda, örgü bere ve küpe takan çizgi film maymunu NFT avatarı" src="/assets/img/posts/medium-12f95072225dd5.webp" /></figure>
 
 <p>NFT’ler, blokzincir üzerinde benzersiz dijital varlıkları temsil eden tokenlar olarak, dijital sanat eserlerinden oyun içi öğelere kadar çeşitli alanlarda kullanılıyordu. Her ne kadar NFT kavramı 2017’de Cryptopunks ve CryptoKitties ile gündeme gelmiş olsa da, asıl patlama 2021’in ilk aylarında gerçekleşti. Mart 2021’de dijital sanatçı Beeple’ın bir NFT eseri Christie’s müzayedesinde 69 milyon dolara satılınca tüm dünyada manşet oldu. Bunu izleyen aylarda NFT pazarlarında hacim patlaması yaşandı. OpenSea gibi platformlarda aylık işlem hacmi milyar dolar seviyelerine ulaştı.</p>
 

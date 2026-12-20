@@ -10,7 +10,7 @@ description: "Google’ın Agent Development Kit’ini duyurmasıyla birlikte, y
 cover_image: "/assets/img/posts/medium-26b74a71dbcc69.webp"
 medium_url: "https://medium.com/@zaryob/yapay-zekada-%C3%BC%C3%A7%C3%BCnc%C3%BC-dalga-yapay-zeka-ajanlar%C4%B1-0c47544c314e"
 ---
-<figure><img loading="lazy" decoding="async" width="1024" height="676" alt="" src="/assets/img/posts/medium-26b74a71dbcc69.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="676" alt="Birbirine uzanan robot eli ve insan eli, turkuaz arka planda neon pembe ve yeşil tonlarla" src="/assets/img/posts/medium-26b74a71dbcc69.webp" /></figure>
 
 <p>Google’ın Agent Development Kit’ini duyurmasıyla birlikte, yapay zekada “ajanlar” kavramı yeniden ön plana çıktı. Araştırmacıların ilk günlerden beri hayalini kurduğu, algılayan, düşünen ve harekete geçen yazılım ve donanım sistemleri — yeni bir çağın eşiğinde. Bu yazıda, birinci ve ikinci dalgayı kısaca gözden geçirip, üçüncü dalganın neyi farklı kıldığını, uygulama örneklerini ve geleceğe dair temel bakış açılarını ele alacağız.</p>
 
@@ -18,7 +18,7 @@ medium_url: "https://medium.com/@zaryob/yapay-zekada-%C3%BC%C3%A7%C3%BCnc%C3%BC-
 
 <p><strong>Monolitlerden Mikro Topluluklara</strong><br>1980’lerde ve ’90’larda Marvin Minsky ve Rodney Brooks gibi öncüler, “büyük beyin” yapay zekaya meydan okudu. Minsky ve Brooks’un yapay zeka ajanlarının tasarımlarına dair iki yaklaşım, yapay zekânın “nasıl düşünürüz?” sorusuna çok farklı yanıtlar sunmaktadır. Minsky’nin <em>Zihnin Topluluğu</em> (<em>Society of Mind</em>), zekayı birçok basit, birbiriyle etkileşen alt ajanın ortak çalışması olarak tanımlarken, Brooks ise gerçek dünya etkileşimleriyle öğrenen bedenlenmiş ajanları savundu.</p>
 
-<figure><img loading="lazy" decoding="async" width="311" height="162" alt="" src="/assets/img/posts/medium-80f1ea4850cfcc.webp" /><figcaption>Marvin Minsky</figcaption></figure>
+<figure><img loading="lazy" decoding="async" width="311" height="162" alt="Marvin Minsky, robotik düzenekler ve üst üste dizilmiş ahşap blokların arasında laboratuvarda" src="/assets/img/posts/medium-80f1ea4850cfcc.webp" /><figcaption>Marvin Minsky</figcaption></figure>
 
 <p>Minsky’e göre zihin, tek bir büyük “görünen zekâ”dan ziyade; her biri basit bir işi ya da kuralı gerçekleştiren <strong>çok sayıda küçük düşünenle </strong>(subagent) birlikte çalışmasından oluşan bir topluluktur. Bu alt düşünenler, doğrudan algılama, sınıflandırma, hafıza erişimi, planlama gibi işlevler için özelleşmiş modüllerdir. Zekâ, bu modüllerin etkileşim ağından doğar.</p>
 
@@ -30,7 +30,7 @@ medium_url: "https://medium.com/@zaryob/yapay-zekada-%C3%BC%C3%A7%C3%BCnc%C3%BC-
 
 <p>Yapay zekâ, yıllar içinde iniş çıkışlar yaşadı, temel teorisi 1970&#39;lerde atılan pek çok yapay zeka yöntemi, methodoloji vardı, çoğu hayata geçmek için yüksek kaynaklara ihtiyaç duyan bu projeler uzun süre matematiksel olarak veya ufak demolar olarak karşımıza çıktı; ama son on yıldaki hesaplama gücü, veri bolluğu, derin öğrenmedeki atılımlar ve pazarın ilgisi bir araya gelince, bir anda devasa bir patlama (AI Hype) meydana geldi. Yani çalışmalar son 5 yılda gelmedi ve hatta 50 senedir nerdeyse hiç durmadı; sadece bugünkü başarılar, hem teknolojik hem de ekonomik koşulların olgunlaşması sayesinde milletçe görece “uyku”dan uyanır gibi gerçekleşti. Ve tam da ikinci dalga bu noktada başladı.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="" src="/assets/img/posts/medium-2c37fed069ac16.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="Beyaz fon önünde dövüş pozisyonunda çömelmiş ve ayakta duran iki Gundam model robot figürü" src="/assets/img/posts/medium-2c37fed069ac16.webp" /></figure>
 
 <p>2017’den itibaren Transformer tabanlı modellerin dil alanında uygulanması ile bugün yakinen bildiğimiz modeller (BERT, GPT gibi) doğal dil işleme alanında çığır açtı. Kendine dikkat (self-attention) mekanizması olarak adlandırılan mekanizma sayesinde <strong>transformerler</strong> tabanlı modeller uzun menzilli bağlantılar ile her kelime tüm cümleye “dikkat” ederek uzak ilişkileri doğrudan modelleyebilmesine imkan sağladı. Her kelimeye, bağlama göre farklı önem puanları atandığı için çok daha esnek ve bağlamsal temsiller ortaya çıktı ve GPT gibi modellerin temeli atılmış oldu.</p>
 
@@ -46,7 +46,7 @@ medium_url: "https://medium.com/@zaryob/yapay-zekada-%C3%BC%C3%A7%C3%BCnc%C3%BC-
 
 <p>Yapay zeka ajanı, çevresini algılayıp (sensör / girdi) bu algılamalara göre eylemde bulunan (aktüatör / çıktı) ve belirli bir hedefe ulaşmak üzere tasarlanmış yazılım veya donanım sistemidir.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="" src="/assets/img/posts/medium-aa1ecebbf02793.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="Açık kitap sayfasında duran, kırmızı karo sembollü üçlü iskambil kartı" src="/assets/img/posts/medium-aa1ecebbf02793.webp" /></figure>
 
 <p>Üçüncü dalga, “ajan” kavramının modern LLM’ler, mikroservis mimarileri ve bulut altyapılarıyla kesişmesiyle şekilleniyor. Bir “ajan”ın sahip olması gereken 4 temel özellik bulunmaktadır. Bunlar:</p>
 

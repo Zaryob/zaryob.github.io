@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Bilime meraklı kişilere açık kaynak araçları ve düşük maliyetli öğrenme yollarını öneriyor."
 title: "Bilim Meraklılarına, Açık Kaynak…."
 date: 2021-09-04 12:23:43 +0300
 categories: [genel]
@@ -50,7 +52,7 @@ Bu aşamada direk bilimsel yazılımları listelemek mantıksız geliyor. Kim ne
 
 Benim için hep ilklerin programıdır kendisi. Gökyüzü gözlemi için bundan daha iyisini bulamazsınız. Gökyüzündeki yıldızları gökadaları, bulunduğunuz konuma göre ve zamana göre görebilir, resmen bir dijital teleskop gibi kullanabilirsiniz. Dahası hem bilgisayar için hem mobil için dağıtılan bir yazılım. Ayrıca web sürümü de olmalı.
 
-![](/assets/img/posts/0*1wwlKmUX7mhBmfLE.jpg)
+![Stellarium ekran görüntüsünde Jüpiter ve Mars'ın yörünge izleriyle gece gökyüzü](/assets/img/posts/0*1wwlKmUX7mhBmfLE.jpg)
 
 [**Stellarium Astronomy Software** Stellarium is a free open source planetarium for your computer. It shows a realistic sky in 3D, just like what you see…_stellarium.org](https://stellarium.org/)
 

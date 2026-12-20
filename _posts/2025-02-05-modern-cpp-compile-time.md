@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Modern C++'ta std::optional, std::variant ve constexpr gibi derleme zamanı özelliklerini anlatıyor."
 title: "Modern C++'ta Derleme Zamanı Özellikleri"
 date: 2025-02-05 18:29:22 +0300
 categories: [programlama]

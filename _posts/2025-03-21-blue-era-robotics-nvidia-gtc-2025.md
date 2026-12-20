@@ -12,7 +12,7 @@ subtitle: "Keynotes from NVIDIA GTC 2025: Jensen Huang's presentation of the AI-
 cover_image: "/assets/img/posts/medium-f97cf193efa199.webp"
 medium_url: "https://medium.com/@zaryob/the-blue-era-of-robotics-my-nvidia-gtc-2025-notes-a59c80d4e84f"
 ---
-<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="" src="/assets/img/posts/medium-f97cf193efa199.webp" /><figcaption>I want to have one of these…</figcaption></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="NVIDIA's white and blue humanoid robot Blue standing on a dark stage" src="/assets/img/posts/medium-f97cf193efa199.webp" /><figcaption>I want to have one of these…</figcaption></figure>
 
 <p>I want to start by emphasizing this… At NVIDIA GTC 2025, NVIDIA CEO Jensen Huang’s keynote marked a significant milestone, indicating that we’ve entered the adolescence of robotics and artificial intelligence. They introduced an AI-powered research robot named “Blue,” inspired by Star Wars (though personally, it reminds me of WALL-E). This robot operates using “Newton,” a new physics engine collaboratively developed by NVIDIA, Google DeepMind, and Disney Research. But what do these developments truly signify?</p>
 
@@ -42,25 +42,25 @@ medium_url: "https://medium.com/@zaryob/the-blue-era-of-robotics-my-nvidia-gtc-2
 
 <p>Robotics has captivated humanity since the 18th century with automata — self-moving machines that were popular attractions in royal courts. One humorous yet insightful saying from this era was, “Inside every sufficiently intelligent robot is a dwarf,” hinting at the hidden human operators inside seemingly autonomous machines.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="502" alt="" src="/assets/img/posts/medium-52114babbb06a4.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="502" alt="The Mechanical Turk chess automaton in a modern reconstruction beside a historical engraving" src="/assets/img/posts/medium-52114babbb06a4.webp" /></figure>
 
 <p>This refers to the reality behind famous automatons like the historical automatic chess player, which concealed a chess-playing human operator. Claiming otherwise would suggest we had achieved the computational sophistication of DeepBlue in the 1700s, simply through gears and wheels.</p>
 
 <p>Until the 1900s, robots were purely imaginary creations depicted in cinema as tin boxes, or humanoid “tin men” as envisioned by Asimov. By the mid-20th century, robotics transformed into practical tools focused on automating repetitive and dangerous industrial tasks. The robotics revolution began in earnest with American inventor George Devol, who patented a programmable mechanical arm called Unimate in 1954. Installed at General Motors’ New Jersey factory in 1961, Unimate took over hazardous tasks such as handling hot metal castings.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="717" alt="" src="/assets/img/posts/medium-c91fb3076722a5.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="717" alt="Kawasaki Unimate industrial robotic arm on display at a trade fair" src="/assets/img/posts/medium-c91fb3076722a5.webp" /></figure>
 
 <p>This development mirrored Asimov’s ethical principles, prioritizing robotic usage in tasks dangerous to humans. Japan, recovering swiftly from nuclear devastation, turned to robotics in response to labor shortages. By the 1970s, Japan was producing humanoid robots, collaborating with American firms both as developers and users. Meanwhile, Europe advanced industrial robotics through companies like KUKA, known for their six-axis robotic arms showcased performing tasks from tennis to playing musical instruments with glass cups.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="575" alt="" src="/assets/img/posts/medium-a34a9ca5f095e6.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="575" alt="KUKA six-axis robotic arm captured in a multi-exposure sequence of positions" src="/assets/img/posts/medium-a34a9ca5f095e6.webp" /></figure>
 
 <p>Industrial robotics boomed in Japan during the 1980s, marking a period dubbed “Year One of Robotics,” driven by advancements such as Intel’s 8086 microprocessor. Enhanced sensor technology significantly increased robots’ precision and complexity in tasks such as welding, painting, and handling materials, significantly accelerating industrial production. Although robotic arms were initially planned for use in space station assembly in the 1990s, actual implementation occurred only in 2022, though by then, Mars had already seen its first robotic explorer, the Sojourner rover.</p>
 
-<figure><img loading="lazy" decoding="async" width="1000" height="654" alt="" src="/assets/img/posts/medium-a8a28f40a2484e.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1000" height="654" alt="Space station robotic arm extending over Earth during an orbital mission" src="/assets/img/posts/medium-a8a28f40a2484e.webp" /></figure>
 
 <p>Simultaneously, enthusiasts carrying Asimov’s legacy continued developing humanoid robots. Despite technical limitations in circuits, chips, and servos, prolonged research culminated in Honda’s groundbreaking ASIMO robot, introduced in 2000. Seen as a millennium milestone, ASIMO was among the first advanced humanoids capable of autonomous walking and stair-climbing.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="" src="/assets/img/posts/medium-94d9278de56f03.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="683" alt="Honda ASIMO humanoid robot climbing a staircase on stage" src="/assets/img/posts/medium-94d9278de56f03.webp" /></figure>
 
 <p>In just a few years following ASIMO, companies like Boston Dynamics began showcasing increasingly agile prototypes capable of walking, running, and navigating challenging terrains autonomously. Boston Dynamics’ Atlas, known for agile movements and object manipulation, and robotic animals like their famous robotic dog exemplify this progress. Humorously, one wonders if the robotic dog’s creators ever envisioned it adorned with an artistic silicon head, wandering as contemporary art.</p>
 
@@ -68,7 +68,7 @@ medium_url: "https://medium.com/@zaryob/the-blue-era-of-robotics-my-nvidia-gtc-2
 
 <p>AI-powered robots are also transforming industry, proving to be an ideal application domain for the once-celebrated concept of IoT, which some prematurely declared dead. Collaborative robots, or cobots, now replace traditional robots, working safely alongside humans thanks to their advanced sensory and AI-driven capabilities.</p>
 
-<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="" src="/assets/img/posts/medium-960bc23e85bfc0.webp" /></figure>
+<figure><img loading="lazy" decoding="async" width="1024" height="576" alt="Boston Dynamics Atlas humanoid robot crouching on a blue mat in a lab" src="/assets/img/posts/medium-960bc23e85bfc0.webp" /></figure>
 
 <p>While we’ve not entirely reached science-fiction standards, the journey over the past 60–70 years has been remarkable. Robots evolved from basic mechanical arms to sophisticated AI-integrated intelligent systems. NVIDIA’s Blue, the latest development following Devol’s Unimate, symbolizes this exciting transition into the AI era. Asimov may have been overly optimistic about reaching this point by 2014, but perhaps aiming for 2042 isn’t too ambitious. Why 42? Fans of “The Hitchhiker’s Guide” know the answer.</p>
 

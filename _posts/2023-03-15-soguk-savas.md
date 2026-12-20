@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "Sovyetler Birliği'nin bilgisayar teknolojisi tarihini ve Soğuk Savaş'ın bu alandaki etkisini anlatıyor."
 title: "Soğuk Savaşın Mirası: Sovyetler Birliği’nin Bilgisayar Teknolojisi"
 date: 2023-03-15 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2023-03-15-soguk-savas.webp"
 image_hash: "4a207a0c12003ac693cfa3edf9cb4ff8"
 home_pick:
@@ -35,11 +37,11 @@ Daha öncesinde söylemiştim analog bilgisayarlar spesifik amaçlarla yapılmak
 
 İşte bu dönemde Batı dijital bilgisayarların öneminin farkına vararak bilgisayar teknolojisine ağırlık verirken Sovyet Rusya’da bir başka durum vardı. Her despot yönetimde olduğu üzere şüpheler…
 
-![](/assets/img/posts/0*NSaFlRMgu90FphnN.webp)
+![Stalin'in oyuncu koltuğunda kulaklıkla bilgisayar başında oturduğu fotomontaj](/assets/img/posts/0*NSaFlRMgu90FphnN.webp)
 
 1950 yılında Sovyet Rusya’nın ilk dijital ve programlanabilir bilgisayarı olan MESM (Малая Электронно-Счетная Машина, Küçük Elektronik Hesaplama Makinesi), Sergey Lebedev öncülüğünde bir ekip tarafından üretildiğinde, Sovyet yetkililerinin bilgisayarlara karşı tutumu pek akılcı değildi. Josef Stalin bilgisayarı kapitalizmin şeytani bir ürünü olarak görüyordu, hükümet yetkililerinin pek çoğu ise sibernetikin, işçi haklarını daha da zayıflatmaya yönelik kapitalist bir girişim olarak tasvir ediyordu. Hatta bu propaganda o kadar ileri gitti ki bugn sibernetikin babası olarak bilinen **Norbert Wiener**’ın **“Cybernetics: Or Control and Communication in the Animal and the Machine**” isimli kitabı Literaturnaya Gazeta’da yerden yere vuruldu. Sibernetikin şeytani bir kapitalizm oyunu olduğu propagandası ile bu kitap Sovyet araştırma kütüphanelerinden toplatıldı.
 
-![](/assets/img/posts/0*PFmesMum6TELl8uu.webp)
+![Siyah beyaz fotoğrafta büyük bir erken dönem bilgisayarın önündeki operatörler](/assets/img/posts/0*PFmesMum6TELl8uu.webp)
 
 Ancak bütün bu tutumlara rağmen Soğuk Savaş’ta Sovyet biliminsanları bilgisayarın öneminin farkındaydı. Birileri gibi “efendim hükümet desteklemiyor vazgeçelim” demediler.
 
@@ -71,7 +73,7 @@ Batılı üreticilerle giderek daha büyük ithalat anlaşmaları imzalandı, an
 
 Ağustos 1990'da Helsinki üzerinden EUnet’e bağlanan ve Usenet’e erişim sağlayan RELCOM ağı kuruldu. Eylül 1990'da **.su** alan adı oluşturuldu. 1991'in sonunda yaklaşık 20.000 kullanıcısı vardı. Bu ağın kullanıcılarından olan Boris Yeltsin’i yine internetin gücü kurtardı diyebilirim. Kendisine yapılacak darbeyi e-posta üzerinden haber alarak olası bir darbe girişimini engelledi. Nitekim bu sayede tarihte ilk defa bir darbe internet sayesinde engellendi.
 
-![](/assets/img/posts/0*OvRx9q7QWG7MbF1n.webp)
+![Gece çekilmiş siyah beyaz fotoğrafta bina önünde tank ve kalabalık](/assets/img/posts/0*OvRx9q7QWG7MbF1n.webp)
 
 Ancak bu gelişmelere rağmen Sovyetler Birliği’nin çöküşüne giden yolda hiçbir gelişme yeterli ilerleme kat edemedi.
 
@@ -82,7 +84,7 @@ Sovyetler Birliği’nin çöküşüyle birlikte, birçok önde gelen Sovyet bil
 
 Sovyetler’in dağılması ile birlikte tüm gelişmeler Amerika bloğuna kaydı. Rusya’nın kapitalizme dönmesi ile AMD ve Intel gibi firmalar kalan Rus mühendislerle çalışabilmek için Moskova’ya araştırma merkezleri kurdu. Nitekim bahsetmiştim OpenCV bu merkezin bir ürünü olarak çıktı.
 
-![](/assets/img/posts/0*L6ja2J-xrUM_qPig.webp)
+![Intel logosu ve '2200 Mission College Blvd' yazılı giriş tabelası](/assets/img/posts/0*L6ja2J-xrUM_qPig.webp)
 
 Pek çoğunuz en azından 2000 öncesi doğanlar Pentium efsanesini bilir. Intel Pentium işlemciler, 1993 yılında piyasaya sürülen bir oyun değiştirici idi. Pentium işlemciler, Intel’in önceki işlemci ailelerine göre önemli bir gelişmeydi; daha yüksek saat hızları, daha iyi performans ve gelişmiş yetenekler sunuyordu. İşte bu işlemcilerde Rusya’nın Elbrus Projesinin lideri Vladimir Pentkovski’nin ve Elbrus’un etkisi olduğu iddia ediliyor. (Nitekim Pentium ismine Pentkovski’nin soyisminden esinlenildiği de bir başka iddia).
 

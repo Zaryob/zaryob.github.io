@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Boeing Starliner'ın 2024'teki mürettebatlı görevini ve yaşanan gecikmeleri kronolojik olarak anlatıyor."
 title: "Bir Uzay Görevi, Bir Tutsaklık Hikayesi: Starliner"
 date: 2025-03-16 10:27:28 +0300
 categories: [genel]
@@ -12,7 +14,7 @@ image_hash: "4dec3027097033084fe28d391f90a945"
 5 Haziran 2024 günü Boeing’de nefesler tutulmuştu. Çünkü Boeing tarihinin ilk uzay görevi ve Amerikan tarihinin ikinci ticari mürettabat taşımacılığı gerçekleştirilecekti. O uzay mekiğinin içindeki kimse fırlatmaya son 10 saniye kala bundan sonraki 9 aylarını Uluslararası Uzay İstasyonu’nda geçireceğini bilmiyordu. Ve 3, 2, 1…
 
 
-![](/assets/img/posts/0*lBaJhMmGTpwI2y5y.jpg)
+![Yörüngede kargo ambarı açık Endeavour uzay mekiği, arka planda Dünya](/assets/img/posts/0*lBaJhMmGTpwI2y5y.jpg)
 
 
 Tüm hikaye 2011 yılında başlıyor, Endeavour’un son kez uçtuğu ve yere konduğu güne. O güne kadar Amerika, Uluslararası Uzay İstasyonuna tedarik süreçlerini “öz kaynakları” ile yönetirken, Endeavour’un son uçuşu ile Rusya’nın Soyuz MS uzay aracı olmaksızın UUİ’ye personel götürmesi için daha uygun bir alternatifi olmayan günler başladı. NASA bu sırada iki şirketle ticari uzay taşımacılığı üzerine imzaya oturdu, **Commercial Crew Programı (CCP)** olarak adlandırılan bu program sayesinde NASA, özel şirketlerin mürettebatlı uzay araçları geliştirmesi için finansman desteği açtı. Bu şirketlerden birisi tabi ki Boeing, ancak diğer bir şirket var ki o günlerde adını nerdeyse hiç bilmesek bile bugün uzay diyince akla nedense bir o geliyor, SpaceX. Ve imzaların atılması ile yarış başladı.
@@ -20,7 +22,7 @@ Tüm hikaye 2011 yılında başlıyor, Endeavour’un son kez uçtuğu ve yere k
 SpaceX, Dragon ismini verdiği modülü ile çalışırken, Boeing adını lanetli bir şeymiş gibi duyduğumuz Starliner modülü ile çalışmalara başladı. 2015'de başlayan geliştirme süreci, her ikisi için de dönüm noktası olan 2019 yılında ilk test uçuşu ile devam etti. Dragon modülü Mart 2019'da ilk insansız uçuşunda (Demo-1) başarılı bir şekilde UUİ’ye ulaştı. Boeing’in Starliner modülü ise Aralık 2019'da ilk test uçuşu (OFT-1) ile başarılı bir şekilde UUİ’ye ulaştı demek isterdim ama işler hiç de öyle gitmedi. UUİ’ye kenetlenemeyen modül 3 günlük uzun uğraşların ardından yakıtının büyük kısmını bitirdiği için vazgeçerek dönmek zorunda kaldı ve en azından başarılı bir şekilde indi. İşte tam bu nokta bu iki modül için kırılma noktası oldu. Mayıs 2020'de ilk insanlı görevini ifa eden Dragon devam eden süreçte UUİ’ye düzenli uçuşlar düzenlemeye başlarken, 2024'deki görev ile Starliner’ın ilk insanlı görevini 4 senelik bir farkla yapmak üzere 5 Haziran’da Cape Canaveral Hava Üssünden Atlas Roketi ile fırlatıldı. Bir parantez açacağım, SpaceX’in Dragon Modülü direk Falcon-9 roketine bağlı olarak uzaya çıkıyor.
 
 
-![](/assets/img/posts/0*3GRfk91TtVfOZeVw.jpg)
+![Dünya yörüngesinde süzülen SpaceX Crew Dragon kapsülü](/assets/img/posts/0*3GRfk91TtVfOZeVw.jpg)
 
 
 Ancak fırlatmadan kısa bir süre sonra çoklu helyum sızıntıları ve reaksiyon kontrol sistemi iticilerinde arızalar meydana geldi​ ki bu sadece yaşanacak olayların işaret fişeğiydi desem yeridir. Sonrasında UUI’ye bağlanan kapsülün itki ve manevra sistemlerinde birden fazla noktada gaz kaçağı yaşandı ve bu sorunlar nedeniyle Starliner, UUI’den güvenli bir şekilde Dünya’ya dönebilecek durumda değildi​. NASA ve Boeing Mühendisleri ilk andan itibaren sorunları anlayabilmek için canla başla çalıştılar, bunlardan en önemlisi ki helyum kaçaklarını araştırmak için gerekli olduğu üzere Starliner’ın iticilerinden biri, gaz kaçağı durumunda yaşanacak potansiyel arızaların olası nedenlerini anlamak için Dünya’da ateşleme testine tabi tutuldu​. Bu sırada uzay aracındaki helyum sızıntıları da yavaş yavaş stabil hale gelmeye başladı, fakat tüm bu çabalara rağmen kesin bir çözüm bulunamadı; kapsülün hangi parçasının arızaya yol açtığı netleşmedi​. İşini şansa bırakmak istemeyen NASA çok zor bir karar vererek, Starliner kapsülünü mürettebatsız (boş) halde Dünya’ya geri indirdi ve astronotları bir süre daha UUI’de tutarak bir sonraki insanlı görevde ve hatta SpaceX’in modülü ile döndürdüme kararı verdi. Starliner kapsülü Kasım 2024’te insansız şekilde Dünya’ya döndürüldü ve astronotların dönüşü için 2025 Mart-Nisan döneminde fırlatılacak Crew-Dragon görevine kadar beklenmesine karar verildi​. Yani, yaklaşık 1 hafta sürmesi planlanan test uçuşu, astronotlar için neredeyse 10 aya uzayan bir göreve dönüştü​.
@@ -35,7 +37,7 @@ STARTLINER CFT Peçi
 Starliner’ın “Mürettebatlı Test Uçuşu (CFT)” adı verilen, UUI’ye yapacağı ilk insanlı görevi, başlangıçta sadece birkaç gün sürmesi planlanan bir **test** uçuşuydu​. Kısaca fırlatma, yörüngeye ulaşma, UUI’ye bağlanma, ardından mürettebatın yaklaşık 1 hafta boyunca UUI’de kalması ve araçtaki sistemlerin detaylı olarak test edilmesi öngörülüyordu. Bu testlerde Starliner’ın uzun süreli uzayda dayanıklılığını gözlemlemek, muhtemel hava sızıntısı, termal koruma, batarya performansı gibi faktörler analiz edilecekti. Ayrıca hayati öneme sahip olan yaşam destek sistemlerini ve mürettebat operasyonlarını değerlendirmek, acil durum prosedürleri ve manuel uçuş kontrollerini test etmek de yine bu uçuşun amaçları arasındaydı. Testlerin bitimine mukabil Starliner, parçalı atmosfere giriş koruması (heat shield) ve paraşüt sistemleri kullanılarak ABD’nin batısında, çöl alanlarında yumuşak bir iniş yapacaktı. Burada bir parantez açacağım SpaceX Dragon gibi okyanusa inmeyecekti.
 
 
-![](/assets/img/posts/0*NTyo5Y3uTxZfLRLO.jpg)
+![Çöle inmiş NASA logolu Starliner kapsülü ve çevresindeki kurtarma ekibi](/assets/img/posts/0*NTyo5Y3uTxZfLRLO.jpg)
 
 
 Ancak daha ilk andan itibaren yaşanan sorunlar, Boeing’in uzay misyonları konusundaki mühendislik süreçlerinin ve test mekanizmalarının eksikliklerini gözler önüne serdi.
@@ -59,7 +61,7 @@ Gerçekten de Starliner krizine giden süreçte Boeing yönetiminin aldığı ka
 Benzer şekilde, Starliner’ın 2021’deki fırlatma denemesinde ortaya çıkan yapışmış valf sorunu da projenin aceleye getirilmesinin bir sonucuydu; fırlatma rampasında oksitleyici yakıt valflerinin açılmaması yüzünden görev son anda iptal edilmiş ve araç aylardır hangarda onarım görmüştü. Bütün bu aksilikler, Boeing’in uzay aracını geliştirme sürecinde kalite kontrol ve testlerde aceleci veya eksik davranıldığı izlenimini uyandırdı.
 
 
-![](/assets/img/posts/0*dSRr2pMeM3ScdwdN.jpg)
+![Hangarda vinçle kaldırılan Boeing Starliner kapsülü](/assets/img/posts/0*dSRr2pMeM3ScdwdN.jpg)
 
 
 Hatta Starliner’ın valf tedarikçilerinden biri, fırlatma öncesi NASA’ya ender görülen bir uyarı yaparak “felaketle sonuçlanacak bir şey olmadan” güvenlik kontrollerinin iki katına çıkarılmasını istedi. Aynı zamanlarda, 2019'da ise Boeing’in 737 Max yolcu uçaklarındaki katastrofik hata ile Boeing manşetlere dev iki kaza ile geldi.
@@ -84,13 +86,13 @@ Teknik açıdan son teknoloji aviyonikler, yeni nesil uçuş görev yazılımlar
 Lion Air ve Ethiopian Airlines havayollarına ait iki 737 MAX uçağının 2 sene içinde düşmesi sonucunda toplam 346 kişi hayatını kaybetti​. Yapılan kapsamlı soruşturmalar, kazalara Boeing’in yeni geliştirdiği MCAS adlı yazılım sisteminin hatalı şekilde devreye girmesinin neden olduğunu ortaya koydu.
 
 
-![](/assets/img/posts/0*515iPPS50VH92zbf.png)
+![Uçakta yatay kuyruk ve burun aşağı hareketini gösteren diyagram](/assets/img/posts/0*515iPPS50VH92zbf.png)
 
 
 MCAS, uçağın hücum açısı (angle of attack) sensörlerinden birinden gelen yanlış veriyle tetiklenip uçağın burnunu otomatik olarak aşağı bastıran bir sistemdir. Basitçe pilotların kalkış iniş sırasında yüksek hücum açısı sebebiyle tutunma kaybına uğramamasını sağlıyordu. Tutunma kaybına neden olacak bu gibi durumlarda, pilotlar yeterli karşı hamleyi yapamazsa uçağı dalışa zorlayarak bir nevi uçağı ters bir durumdan korumak için irtifadan kaybederek uçağı kurtarıyordu. Kağıt üzerinde öyleydi en azından.
 
 
-![](/assets/img/posts/0*hikYkOuOmyzL7IYc.jpg)
+![Uçak burnundaki hücum açısı kanadını ve hava akışını gösteren diyagram](/assets/img/posts/0*hikYkOuOmyzL7IYc.jpg)
 
 
 Bu sistemin neden yanlış veriyle tetiklendi, ve neden pilotlar önlem alamadı diye araştırıldığında şaşırtıcı olan bazı şeylerle karşılaşıldı, böyle hayati bir sistem tek bir sensöre bağlı olarak çalışıyordu. Daha da kötüsü uçağa böyle bir sistem eklendiği hususunda pilotlara yeterince bilgi verilmemişti. En kötüsü ise bilgi verilse bile görünüşe göre pilotların bu durumda yapacak hiçbir şeyi yokmuş çünkü sistem herhangi bir şekilde dışarıdan girdi alamayacak şekilde konulmuş. Yani oldu da sistem devreye girdi, uçağı korumak için pilot girdilerini elimine ediyor ve bu sistem “uçağı korumak için” kapatılamıyordu. Belli ki mimari kararlar yanlış verilmiş, destek sistemleri ve yedek modüller gözardı edilmiş ve sistem bir an önce hazır hale getirilmişti.
@@ -100,7 +102,7 @@ Nitekim Boeing yönetiminin, uçağı rakip Airbus A320neo’ya hızlı bir ceva
 ​Soruşturma kapsamında eksik bilgi verdiği için dolandırıcılıkla suçlandıktan sonra Boeing’in, 2,5 milyar doların üzerinde ceza ve tazminat ödemesine karar verildi. FAA, zorunlu tasarım ve eğitim değişikliklerinin bir listesine tabi olarak, 18 Kasım 2020'de MAX’ın yeniden hizmete girmesine izin vermeden önce Boeing, teslimatı bekleyen 450'den fazla MAX uçağı üretmişti.
 
 
-![](/assets/img/posts/0*mT10vHP0LQeWOBvx.webp)
+![Boeing fabrikasında üretim hattında sıralanmış yeşil uçak gövdeleri](/assets/img/posts/0*mT10vHP0LQeWOBvx.webp)
 
 
 Peki bir şirket nasıl böyle büyük bir mühendislik kararını yönetimsel kararların gölgesinde bıraktı. İşte o noktada dikkat çekici bir rapor var, ibreler 1996'da gerçekleşen McDonnell-Douglas birleşmesine dönüyor.
@@ -109,7 +111,7 @@ Peki bir şirket nasıl böyle büyük bir mühendislik kararını yönetimsel k
 Boeing Amerika’nın en köklü havacılık şirketlerinden birisi. Bunda hiçbir beis yok. 1. Dünya Savaşı’nın sonlarına doğru 1917'de kurulan şirket, 2. Dünya Savaşında Amerika’nın kaderini belirleyecek **B-17 Flying Fortress** ve **B-50 Superfortress** projelerine imza attı. Boeing askeri ve sivil havacılık için pek çok başarılı projeye imza atmış bir şirket. Hala aktif görevde kullanılan **B-52 Stratofortress** ’lardan, heliçak veya uçkopter olarak adlandırabileceğimiz (tamamen dalga geçiyorum) **V-22 Osprey** ’lere; satış rekorları kıran **737** 'lerden, Atlantik Donanma Filolarını süsleyen **F18 Hornet** ve geliştirme paketi olan **F18E SuperHornet** uçaklarına; gıdığı ile meşhur savaş uçağı konsepti **X-32,** hatta ismini çok az duyduğunuz kuyruksuz delta kanatlı **X-36** savaş uçağı konsepti ve **X-45** insansız muharip hava aracı konseptlerine kadar pek çok başarılı projeye imza atmıştır Boeing. Hala onlarca ülkede hem askeri ve hem sivil otoritelere hizmet veren yüz yıllık bir şirket nasıl olur da yönetim sorunları ile anılır.
 
 
-![](/assets/img/posts/0*Zwc7FWHMOQTnhaKH.jpg)
+![757 ve MD-11 uçaklarıyla "Boeing Merger of Doom" başlıklı grafik](/assets/img/posts/0*Zwc7FWHMOQTnhaKH.jpg)
 
 
 Takvimler Aralık 1996'u gösterdiğinde Boeing, McDonnell Douglas ile birleşme niyetini açıkladı. Bu birleşme ile üç koşul koyan Avrupa Komisyonu’nun itirazları ile gerçekleşti. Şartlar arasında bu iki ABD havayolu şirketiyle yapılan münhasırlık anlaşmaları feshedilecek, McDonnell-Douglas sivil uçak işi için ayrı hesaplar tutulacak ve bazı savunma patentleri rakiplere sunulacaktı. 2001'e kadar McDonnell-Douglas fabrikaları parça parça ya boşaltıldı, ya da Boeing’e teslim edildi.
@@ -124,7 +126,7 @@ Boeing’in son yıllarda mühendislik odaklı kültüründen uzaklaşıp finans
 ## Güvenli Gelecek İçin Değişim Şart
 
 
-![](/assets/img/posts/0*xFDRzMYE3G4fFKfP.jpg)
+![Mavi cephe üzerindeki Boeing logosu ve yazısı](/assets/img/posts/0*xFDRzMYE3G4fFKfP.jpg)
 
 
 Yazımızın sonuna geldik, ve tüm oklar değişimin şart olduğunu gösteriyor. Boeing, bir asrı aşkın süredir havacılık ve uzay alanında elde ettiği ünü korumak ve yeniden güven kazanmak istiyorsa, bu yaşananlardan ciddi dersler çıkarmak zorunda. Şirketin yönetim katında köklü bir kültürel dönüşüm gerektiği açıkça görülüyor.

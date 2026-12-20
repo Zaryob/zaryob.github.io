@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: tr
+description: "Wi-Fi modülü bozulan Raspberry Pi Zero'ya USB üzerinden bağlantı kurma yöntemini anlatıyor."
 title: "Raspberry Pi Zero USB Üzerinden Bağlantı Sağlamak"
 date: 2021-02-08 09:08:18 +0300
 categories: [pi, elektronik]

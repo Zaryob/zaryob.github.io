@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "PyPy'nin JIT derleyicisiyle CPython'a göre nasıl hızlandığını ve hangi iş yüklerinde işe yaradığını anlatıyor."
 title: "PyPy: Python’un Kuyruğunu Yiyen Yılan"
 date: 2021-10-06 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-10-06-pypy-pythonun-kuyrugunu-yiyen-yilan.jpg"
 image_hash: "b758889f7897151cb174f6391a6bfe7b"
 ---
@@ -25,7 +27,7 @@ Python, bir programlama dilidir. Normalde C veya C++ gibi dillerin resmi spesifi
 CPython Nedir?
 ==============
 
-![](/assets/img/posts/0*DRK0fZ4oaBSKHeVB.png)
+![CPython logosu: Python yılanı büyük C harfinin içinde](/assets/img/posts/0*DRK0fZ4oaBSKHeVB.png)
 
 CPython, geleneksel Python yorumlayıcıdır. Python’da yazdığımız betikler başta bytecode’lara çevrilir ve kabuk ortamla etkileşim sağlayacak şekilde çalıştırılır. Bu olay daha öncesinde anlattığım JVM gibi bir durum değildir. CPython bytecode’yi adım adım yorumlar ve herhangi bir interrupt yiyene kadar (bytecode’de sona gelinmesi de interrupt olarak kabul edilir) kodları işletir.
 
@@ -45,7 +47,7 @@ Bir diğer hangikap ise Python’un üst düzey bir programlama dili oluşundan 
 PyPy
 ====
 
-![](/assets/img/posts/0*nwV1ynDPLFg_5WMv.jpg)
+![PyPy logosu: dairesel yılan motifi ve mavi pypy yazısı](/assets/img/posts/0*nwV1ynDPLFg_5WMv.jpg)
 
 Özellikle Python’un bellek tahsisi ve init sürelerini kısaltmak için 2007 yılında yapılan PyPy isminde bir proje var. Bu proje Python kodunu derleyerek derleme esnasında makine diline çevirmek suretiyle çalışır ki bu yönteme de çalışma zamanı (JIT) derleme yöntemi denilir. Yani PyPy’de bir nevi Python yorumlayıcısıdır. Ancak tamamen CPython alternatifi olarak göremeyiz. Yalnızca Python Dil Referansının ve CPython’un yeniden yorumlanmış bir halidir diyebiliriz.
 
@@ -60,7 +62,7 @@ Hız Karşılaştırması
 
 Şimdi üstteki kod ile 1000 tane sayının toplamını başta CPython ile hesaplayalım.
 
-![](/assets/img/posts/1*f6dDwhO9isDji6G_uxDAAw.png)Python3 çıktısı![](/assets/img/posts/1*48gjbZap23p28FLvxoZgZw.png)PyPy çıktısı
+![Terminalde python3 example.py çıktısı: 1.000 sayının toplamı ve geçen süre](/assets/img/posts/1*f6dDwhO9isDji6G_uxDAAw.png)Python3 çıktısı![Terminalde ./pypy3 example.py çıktısı: 1.000 sayının toplamı ve geçen süre](/assets/img/posts/1*48gjbZap23p28FLvxoZgZw.png)PyPy çıktısı
 
 Son Düşünceler
 ==============

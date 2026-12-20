@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "IP alt ağlarını, subnet maskelerini ve ağ yapılandırmasının iletişime etkisini anlatıyor."
 title: "Internet 101: Alt Ağlar Ip Subnetting"
 date: 2021-09-06 12:23:43 +0300
-categories: [genel, internet]
+categories: [internet]
 image: "/assets/img/pages/2021-09-06-internet-alt-aglar.jpg"
 image_hash: "a568a0feef4f7c4c6d73804a16a15e43"
 ---
@@ -94,7 +96,7 @@ Bu ağ maskesine ek olarak ağ bağlantı noktası ve ana bilgisayar bağlantı 
 
 Derleyip topladığımız zaman karşımıza şöyle bir tablo çıkmakta.
 
-![](/assets/img/posts/0*4gbmhIVjHQwE-GBj.png)
+![IP sınıfları ve alt ağ maskeleri tablosu](/assets/img/posts/0*4gbmhIVjHQwE-GBj.png)
 
 Alt ağ maskesi, alt ağın boyutunu ve kaç tane IP’ye sahip olacağını belirler. Alt ağ maskesi kullanıcı sayısına ve istenen IP sayısına göre seçilmelidir.
 

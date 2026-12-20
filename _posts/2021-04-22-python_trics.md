@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "Python'da işleri kolaylaştıran tek satırlık ifadeler ve az bilinen dil özelliklerinden örnekler veriyor."
 title: "Hileler 101: Python Kullanırken Ufkunuzu Açacak Bazı Püf Noktalar"
 date: 2021-04-22 12:23:43 +0300
-categories: [genel, linux, programlama]
+categories: [linux, programlama]
 image: "/assets/img/pages/2021-04-22-python_trics.jpg"
 image_hash: "1a99ed6255f6692947dfd4d295ff2833"
 ---

@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "CentOS'un yön değiştirmesinin ardından AlmaLinux'un doğuşunu ve CloudLinux'un ticari destek kararını anlatıyor."
 title: "CloudLinux şirketi AlmaLinux için ticari destek verecek"
 date: 2021-05-03 12:23:43 +0300
-categories: [genel, linux, programlama]
+categories: [linux, programlama]
 image: "/assets/img/pages/2021-05-03-almalinux.jpg"
 image_hash: "330649b2a058944e95e231d9fa888fdb"
 ---

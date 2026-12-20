@@ -1,8 +1,10 @@
 ---
 layout: post
+lang: tr
+description: "Yeni Linux kullanıcılarına yönelik kurulum, günlük kullanım ve sorun çözme önerileri sunuyor."
 title: "Hileler 101: Yeni Linux Kullanıcılarına Öneriler"
 date: 2021-05-03 12:23:43 +0300
-categories: [genel, linux, programlama]
+categories: [linux, programlama]
 image: "/assets/img/pages/2021-05-14-linux.jpg"
 image_hash: "e1581b0554fa4e93f7ca7532d59f9613"
 ---
@@ -69,6 +71,6 @@ Son olarak da biraz kaynak atayım size.
 
 * [**Kim Korkar LINUX'tan**_Niçin LINUX? LINUX'UN tarihçesi, ilk tanışma: KDE masaüstü yöneticisi, editörler; Kedit ve diğerleri, önemli LINUX…_www.getgnu.or](https://www.getgnu.org/belge/e-kitap/kim-korkar-linuxtan.html)
 
-* [**Linux Belgelendirme Çalışma Grubunun Sayfalarına Hoş Geldiniz** Linux Kitaplığı, gönüllüler tarafından oluşturulmakta ve düzenlenmektedir. NASIL belgelerinin dilimize çevrilmesi…_belgeler.org](http://belgeler.org)
+* [**Linux Belgelendirme Çalışma Grubunun Sayfalarına Hoş Geldiniz** Linux Kitaplığı, gönüllüler tarafından oluşturulmakta ve düzenlenmektedir. NASIL belgelerinin dilimize çevrilmesi…_belgeler.org](http://belgeler.org) (bağlantı artık çalışmıyor)
 
 * [**Belgelendirme** Bir işletim sisteminin önemli bir parçası, programların nasıl çalıştığını ve kullanıldığını açıklayan teknik…_www.debian.org](https://www.debian.org/doc/index.tr.html)
