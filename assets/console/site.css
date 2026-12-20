@@ -917,3 +917,16 @@
   text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--muted);
 }
 .console-home main :is(p, li, dd, td, blockquote, figcaption):not(nav *, .home-tools__list *, .home-apps__grid *) a:not([class]):hover { text-decoration-color: var(--ink); }
+
+/* The only colour on the home page: one square per suite site in the Tools list, in that site's own accent. */
+.console-home { --tool-kilavuzlar: #1a5fc8; --tool-syscall: #0f5c6b; --tool-pin-atlas: #4b3f8f; --tool-execmap: #a8322a; --tool-wire: #8f2f5f; }
+:root[data-theme="dark"] .console-home { --tool-kilavuzlar: #82b4ff; --tool-syscall: #7fd3d9; --tool-pin-atlas: #b3aaf0; --tool-execmap: #ff9d92; --tool-wire: #f08ab8; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .console-home { --tool-kilavuzlar: #82b4ff; --tool-syscall: #7fd3d9; --tool-pin-atlas: #b3aaf0; --tool-execmap: #ff9d92; --tool-wire: #f08ab8; }
+}
+.console-home .home-tools__swatch { flex: none; align-self: center; width: 10px; height: 10px; border-radius: 0; background: var(--swatch); }
+.console-home .home-tools__swatch--kilavuzlar { --swatch: var(--tool-kilavuzlar); }
+.console-home .home-tools__swatch--syscall { --swatch: var(--tool-syscall); }
+.console-home .home-tools__swatch--pin-atlas { --swatch: var(--tool-pin-atlas); }
+.console-home .home-tools__swatch--execmap { --swatch: var(--tool-execmap); }
+.console-home .home-tools__swatch--wire { --swatch: var(--tool-wire); }
