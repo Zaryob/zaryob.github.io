@@ -1,0 +1,8 @@
+# Up to four photos for the home page strip (shown only when _config.yml has home_photos: true).
+# The photos themselves live in the separate fotograf site (zaryob.github.io/fotograf/).
+# Each entry:
+#   - src: https://zaryob.github.io/fotograf/...   (image address)
+#     alt: Türkçe açıklama
+#     alt_en: English description
+# While this list is empty, the strip shows four empty frames.
+[]

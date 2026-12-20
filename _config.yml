@@ -8,6 +8,8 @@ description: >-
 url: https://zaryob.github.io
 baseurl: ""
 lang: tr
+# Home page photo strip (photos come from the separate fotograf site). false: the section is not built.
+home_photos: false
 home_pick_count: 3
 
 twitter:

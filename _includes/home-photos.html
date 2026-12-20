@@ -1,0 +1,19 @@
+{%- comment -%}Home page photo strip, Turkish or English (include.lang). Four 3:2 frames from _data/photos.yml; empty frames while it has no photos.{%- endcomment -%}
+{%- assign en = false -%}{%- if include.lang == 'en' -%}{%- assign en = true -%}{%- endif -%}
+{%- assign photos = site.data.photos | default: empty -%}
+<section class="content-section home-photos" aria-labelledby="photos-heading">
+  <div class="section-heading">
+    <h2 id="photos-heading">{% if en %}Photography{% else %}Fotoğraf{% endif %}</h2>
+    <a href="{% if en %}{{ '/fotograf/en/' | relative_url }}{% else %}{{ '/fotograf/' | relative_url }}{% endif %}">{% if en %}Gallery{% else %}Galeri{% endif %} <span aria-hidden="true">→</span></a>
+  </div>
+  <ul class="home-photos__strip">
+    {%- for i in (0..3) %}
+    {%- assign photo = photos[i] -%}
+    {%- assign number = i | plus: 1 | prepend: '0' -%}
+    <li class="home-photos__item">
+      <div class="home-photos__frame">{% if photo and photo.src %}<img src="{{ photo.src }}" alt="{% if en %}{{ photo.alt_en | default: photo.alt | escape }}{% else %}{{ photo.alt | escape }}{% endif %}" loading="lazy" decoding="async">{% endif %}</div>
+      <p class="home-photos__caption">{% if en %}frame{% else %}kare{% endif %} {{ number }}</p>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
