@@ -51,8 +51,9 @@ for site in [ROOT / '_site', ROOT.parent / 'kilavuzlar/_site', ROOT.parent / 'sy
             translated_pages += 1
             if set(parser.alternates) - {'x-default'} != {'tr', 'en'}:
                 errors.append(f'{path}: translation group needs one TR and one EN alternate')
+            site_prefix = {'kilavuzlar': '/kilavuzlar', 'syscall': '/syscall'}.get(site.parent.name, '')
             for address in parser.alternates.values():
-                relative = unquote(urlsplit(address).path).removeprefix('/kilavuzlar') if site.parent.name == 'kilavuzlar' else unquote(urlsplit(address).path)
+                relative = unquote(urlsplit(address).path).removeprefix(site_prefix)
                 target = site / relative.lstrip('/')
                 if not target.suffix:
                     target /= 'index.html'
