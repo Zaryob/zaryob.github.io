@@ -3,7 +3,7 @@ layout: post
 translation_key: technology-tulip-crazes
 title: "Teknolojik Lale Çılgınlıkları: Son Yüzyılın En Büyük Teknoloji Balonları"
 date: 2025-05-04 14:33:43 +0300
-categories: [genel]
+categories: [genel, internet]
 tags: []
 lang: tr
 description: '17\. Yüzyılda Hollanda’da gerçekleşen Lale Çılgınlığı’nı bilirsiniz. 20. Yüzyıl içinse bu çılgınlıklara benzer pek çok spekülatif çılgınlık yaşandı.'

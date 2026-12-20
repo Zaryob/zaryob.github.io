@@ -5,6 +5,7 @@ title: 'Kendi Yazdığımız Yazılımın Kiracısı Olmak: OccupySaaS ve Yapay 
 date: 2026-11-02 22:58:42 +0300
 categories:
 - genel
+- programlama
 tags:
 - occupysaas
 - yapay-zeka

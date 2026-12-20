@@ -6,6 +6,7 @@ title: 'Becoming Tenants of the Software We Wrote: OccupySaaS and Ownership in t
 date: 2026-11-02 23:05:00 +0300
 categories:
 - genel
+- programlama
 tags:
 - occupysaas
 - artificial-intelligence
