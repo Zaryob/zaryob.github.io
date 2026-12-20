@@ -79,7 +79,7 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
 .console-badge--warning { --badge-ink: var(--warning); --badge-surface: var(--warning-surface); }
 .console-badge--danger { --badge-ink: var(--danger); --badge-surface: var(--danger-surface); }
 .console-badge--info { --badge-ink: var(--info); --badge-surface: var(--info-surface); }
-.console-site a, .console-site a:visited { color: var(--link); text-underline-offset: .24em; }
+.console-site a { color: var(--link); text-underline-offset: .24em; }
 .console-site a:hover { color: var(--ink); }
 .console-site :is(button,input,select,textarea) { color: var(--ink); background: var(--paper); border: 1px solid var(--control-border); border-radius: 0; font-size: var(--text-base); line-height: 1.5; box-shadow: none; }
 .console-site :is(button,select) { cursor: pointer; }
