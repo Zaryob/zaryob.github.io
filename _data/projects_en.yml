@@ -1,3 +1,14 @@
+- name: MonocleLab
+  type: RAW photo editing · Qt / C++
+  summary: A cross-platform RAW photo editing application built with Qt/C++.
+  problem: A single desktop tool for editing and converting RAW photographs.
+  contribution: I develop the Qt/C++ application.
+  approach: A Qt interface over a C++ core, covering the RAW processing and editing flow.
+  result: Source code and build notes.
+  repo: "https://github.com/Zaryob/Monocle"
+  link_text: Source
+  group: tools
+  featured: false
 - name: Oku
   type: Turkish reading trainer · Flutter / Android
   summary: An offline 28-day Turkish reading trainer and attention games focused on reading fluency with comprehension.

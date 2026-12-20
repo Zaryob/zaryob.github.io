@@ -9,19 +9,32 @@ translation_key: page-projeler
 translation_of: /projeler/
 translated: '2026-11-03'
 ---
-
 <p class="page-intro">Current and historical work in package management, system software, network analysis and native applications.</p>
-
 <nav class="project-navigation" aria-label="Project categories"><ul>
+<li><a href="#one-cikan">Featured projects</a></li>
+<li><a href="#kucuk-katkilar">Smaller contributions</a></li>
 {% for group in site.data.project_groups_en %}<li><a href="#{{ group.id }}">{{ group.title }}</a></li>{% endfor %}
 <li><a href="#kaynak-arsivi">9base source archive</a></li></ul></nav>
-{% for group in site.data.project_groups_en %}
-<section class="project-group" id="{{ group.id }}" aria-labelledby="group-{{ group.id }}">
-<h2 id="group-{{ group.id }}">{{ group.title }}</h2><p>{{ group.intro }}</p>
-{% if group.id == 'history' %}<p>My main account, <a href="https://github.com/Zaryob">Zaryob</a>, and <a href="https://github.com/9base">9base</a>, where I collect past work and source archives, are two parts of this story. Moving a repository to 9base does not change its history or original authors. The historical projects below are presented in that context, rather than as products I currently maintain.</p>{% endif %}
-{% assign grouped_projects = site.data.projects_en | where: "group", group.id %}
-{% for project in grouped_projects %}{% include project-detail.html project=project %}{% endfor %}
-</section>{% endfor %}
+<section class="project-group" id="one-cikan" aria-labelledby="featured-heading">
+  <h2 id="featured-heading">Featured projects</h2>
+  {% assign featured_projects = site.data.projects_en | where: "featured", true %}
+  {% for project in featured_projects %}{% include project-detail.html project=project %}{% endfor %}
+</section>
+<section class="project-group" id="kucuk-katkilar" aria-labelledby="smaller-heading">
+  <h2 id="smaller-heading">Smaller contributions</h2>
+  {% assign smaller_projects = site.data.projects_en | where_exp: "project", "project.featured != true" %}
+  {% for group in site.data.project_groups_en %}
+    {% assign grouped_projects = smaller_projects | where: "group", group.id %}
+    {% if grouped_projects.size > 0 %}
+  <section class="project-group" id="{{ group.id }}" aria-labelledby="group-{{ group.id }}">
+    <h3 id="group-{{ group.id }}">{{ group.title }}</h3>
+    <p>{{ group.intro }}</p>
+    {% if group.id == 'history' %}<p>My main account, <a href="https://github.com/Zaryob">Zaryob</a>, and <a href="https://github.com/9base">9base</a>, where I collect past work and source archives, are two parts of this story. Moving a repository to 9base does not change its history or original authors. The historical projects below are presented in that context, rather than as products I currently maintain.</p>{% endif %}
+    {% for project in grouped_projects %}{% include project-detail.html project=project %}{% endfor %}
+  </section>
+    {% endif %}
+  {% endfor %}
+</section>
 <section class="project-group" id="kaynak-arsivi" aria-labelledby="archive-heading">
 <h2 id="archive-heading">9base source archive</h2>
 <p>Alongside my own development history, 9base contains upstream sources I have used or kept for study. These are not listed as projects entirely of my own authorship. The original teams’ work should be read together with each repository’s provenance notes and local changes.</p>
