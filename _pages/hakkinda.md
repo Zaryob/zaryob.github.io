@@ -49,6 +49,7 @@ description: "Süleyman Poyraz: ASELSAN'da yazılım mühendisi. Linux çekirde�
   <div class="cv-grid">
     <!-- Main Column: Experience, Education, Flagship Projects -->
     <div class="cv-main-col">
+      <p class="cv-intro">Gömülü sistemler, Linux ve sistem yazılımı üzerine çalışan bir yazılım mühendisiyim. Bu sitede yazılar, adım adım kılavuzlar ve başvuru araçları yayımlıyorum. Bana <a href="mailto:zaryob.dev@gmail.com">zaryob.dev@gmail.com</a> adresinden, <a href="https://github.com/Zaryob">GitHub</a> ya da <a href="https://www.linkedin.com/in/suleyman-poyraz/">LinkedIn</a> üzerinden ulaşabilirsin.</p>
       <!-- Section: İş Deneyimi -->
       <section class="cv-section" id="cv-experience" aria-labelledby="heading-experience">
         <div class="cv-section__header">

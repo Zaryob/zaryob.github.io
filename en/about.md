@@ -51,6 +51,7 @@ translated: '2026-11-19'
   <div class="cv-grid">
     <!-- Main Column: Experience, Education, Flagship Projects -->
     <div class="cv-main-col">
+      <p class="cv-intro">I am a software engineer working on embedded systems, Linux and system software. On this site I publish articles, step-by-step guides and reference tools. You can reach me at <a href="mailto:zaryob.dev@gmail.com">zaryob.dev@gmail.com</a>, on <a href="https://github.com/Zaryob">GitHub</a> or on <a href="https://www.linkedin.com/in/suleyman-poyraz/">LinkedIn</a>.</p>
       <!-- Section: Work Experience -->
       <section class="cv-section" id="cv-experience" aria-labelledby="heading-experience">
         <div class="cv-section__header">
