@@ -85,6 +85,8 @@
   "contact": "iletişim",
   "Back to top": "Başa dön",
   "Post navigation": "Yazı gezinmesi",
+  "← Previous post": "← Önceki yazı",
+  "Next post →": "Sonraki yazı →",
   "Original post on Medium": "Medium'daki özgün yazı",
   "← All posts": "← Tüm yazılar",
   "No posts in this category yet.": "Bu kategoride henüz yazı yok.",

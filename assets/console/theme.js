@@ -11,7 +11,9 @@
   if (!['system', 'light', 'dark'].includes(preference)) preference = 'system';
   const apply = () => {
     root.dataset.theme = preference === 'system' ? (system.matches ? 'dark' : 'light') : preference;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', root.dataset.theme === 'dark' ? '#0c0e10' : '#f6f7f8');
+    // Both media-specific metas follow the chosen theme, so an explicit choice wins over the system one.
+    const colour = root.dataset.theme === 'dark' ? '#0c0e10' : '#f6f7f8';
+    document.querySelectorAll('meta[name="theme-color"]').forEach(meta => meta.setAttribute('content', colour));
   };
   apply();
   system.addEventListener('change', apply);
