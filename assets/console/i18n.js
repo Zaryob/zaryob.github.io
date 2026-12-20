@@ -95,6 +95,8 @@
   "How is a program loaded into memory?": "Bir program belleğe nasıl yüklenir?",
   "Start here": "Buradan başla",
   "Learning route": "Öğrenme rotası",
+  "Looking for a system call's number, arguments or architectures? Type its name.": "Bir sistem çağrısının numarasını, argümanlarını ve hangi mimaride olduğunu arıyorsan adını yaz.",
+  "Examples:": "Örnekler:",
   "← Previous post": "← Önceki yazı",
   "Next post →": "Sonraki yazı →",
   "Original post on Medium": "Medium'daki özgün yazı",
