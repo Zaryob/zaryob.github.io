@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 PAPER = "#0c0e10"   # --paper of the dark console theme
-ACCENT = "#4fd389"  # --accent of the dark console theme
+ACCENT = "#9ecfae"  # --accent of the dark console theme
 # The "~" of the `zaryob:~ $` prompt, as two cubic curves on a 64 x 64 grid.
 CURVES = [((13, 36), (17, 22), (27, 22), (32, 32)), ((32, 32), (37, 42), (47, 42), (51, 28))]
 STROKE = 6
