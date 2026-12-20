@@ -13,10 +13,11 @@
   width: 180px;
   height: 136px;
   object-fit: cover;
-  border-radius: .65rem;
+  border-radius: 0;
   background: #e6e9e8;
 }
 .blog-post .details { min-width: 0; flex: 1; }
+.blog-post .details > p { max-width: 70ch; }
 .blog-post .meta {
   margin: 0 0 .3rem;
   color: #52606b;
@@ -25,7 +26,7 @@
 .blog-post h3 { margin: 0 0 .45rem; font-size: var(--text-h3); font-weight: 700; line-height: 1.35; }
 .blog-post h3 a { color: #18222b; text-decoration: none; }
 .blog-post h3 a:hover { color: #843a0e; text-decoration: underline; }
-.blog-post .details > p:last-child { margin: 0; color: #52606b; line-height: 1.55; }
+.blog-post .details > p:last-child { margin: 0; color: var(--muted); font-family: var(--font-prose); line-height: 1.55; }
 .post-pagination { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
 .post-pagination span { color: #52606b; font-size: var(--text-sm); }
 
