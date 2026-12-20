@@ -5,15 +5,16 @@
 .console-home .hero .hero__inner { align-items: center; text-align: center; }
 .console-home .hero .hero__lead { margin-inline: auto; }
 .console-home .hero .hero__actions { justify-content: center; }
-.console-home .hero.hero--photo { background: #0c0e10; color: #d9dee3; }
+/* Photo heroes sit on a dark photo in both themes, so they keep one dark palette, monochrome like the rest of the site. */
+.console-home .hero.hero--photo { --photo-paper: #0c0e10; --photo-surface: #15181b; --photo-text: #d9dee3; --photo-ink: #e4e7ea; background: var(--photo-paper); color: var(--photo-text); }
 .console-home .hero--photo .hero__inner { min-height: 330px; padding-block: 48px; }
 .console-home .hero--photo.hero--post .hero__inner { min-height: 400px; }
-.console-home .hero--photo :is(h1,.hero__lead) { color: #d9dee3; }
-.console-home .hero--photo .hero__eyebrow, .console-home .hero--photo .hero__eyebrow a { color: #9ecfae; }
-.console-home .hero--photo .hero__actions .site-button { color: #d9dee3; border-color: #9ecfae; background: transparent; }
-.console-home .hero--photo .hero__actions .site-button:hover { background: #15181b; border-color: #9ecfae; }
-.console-home .hero--photo .hero__actions .site-button--accent { background: transparent; color: #9ecfae; border-color: #9ecfae; }
-.console-home .hero--photo .hero__actions .site-button--accent:hover { background: rgba(158, 207, 174, .14); color: #cfe8d8; border-color: #cfe8d8; }
+.console-home .hero--photo :is(h1,.hero__lead) { color: var(--photo-text); }
+.console-home .hero--photo .hero__eyebrow, .console-home .hero--photo .hero__eyebrow a { color: var(--photo-ink); }
+.console-home .hero--photo .hero__actions .site-button { color: var(--photo-text); border-color: var(--photo-ink); background: transparent; }
+.console-home .hero--photo .hero__actions .site-button:hover { background: var(--photo-surface); border-color: var(--photo-ink); }
+.console-home .hero--photo .hero__actions .site-button--accent { background: transparent; color: var(--photo-ink); border-color: var(--photo-ink); }
+.console-home .hero--photo .hero__actions .site-button--accent:hover { background: var(--photo-surface); color: var(--photo-ink); border-color: var(--photo-ink); }
 .console-home .post-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 10px; color: var(--muted); font-size: var(--text-xs); line-height: 1.8; }
 .console-home .post-meta :is(time,.post-meta__duration,.post-meta__categories) { display: inline-flex; align-items: center; gap: 7px; }
 .console-home .post-meta__categories { flex-wrap: wrap; }
@@ -21,9 +22,9 @@
 .console-home .post-meta__categories a { color: var(--accent); }
 .console-home .post-meta__separator { color: var(--muted); }
 .console-home .hero .post-meta { justify-content: center; max-width: 90ch; margin: 24px auto 0; }
-.console-home .hero--photo .post-meta { color: #d9dee3; }
-.console-home .hero--photo .post-meta__categories a { color: #9ecfae; }
-.console-home .hero--photo .post-meta__separator { color: #d9dee3; }
+.console-home .hero--photo .post-meta { color: var(--photo-text); }
+.console-home .hero--photo .post-meta__categories a { color: var(--photo-ink); }
+.console-home .hero--photo .post-meta__separator { color: var(--photo-text); }
 .console-home .hero__caption { max-width: 70ch; margin: 14px auto 0; color: #d9dee3; font-size: var(--text-xs); line-height: 1.6; }
 .console-home .read-progress { position: fixed; z-index: 40; inset: 0 0 auto 0; height: 3px; background: var(--accent); transform: scaleX(var(--read, 0)); transform-origin: left center; pointer-events: none; }
 .console-home .post-content figure { margin: 28px 0; }
@@ -909,3 +910,10 @@
     min-height: 44px;
   }
 }
+
+/* Monochrome home site: text links are told apart by a constant underline instead of a colour.
+   The top bar, navigation lists, cards and buttons keep their own look. */
+.console-home main :is(p, li, dd, td, blockquote, figcaption):not(nav *, .home-tools__list *, .home-apps__grid *) a:not([class]) {
+  text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--muted);
+}
+.console-home main :is(p, li, dd, td, blockquote, figcaption):not(nav *, .home-tools__list *, .home-apps__grid *) a:not([class]):hover { text-decoration-color: var(--ink); }
