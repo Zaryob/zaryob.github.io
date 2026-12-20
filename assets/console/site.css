@@ -897,3 +897,15 @@
   .console-home .home-start__list { flex-direction: column; }
   .console-home .home-start__list a { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+@media (max-width: 640px) {
+  .console-home .cv-card__company a,
+  .console-home .cv-section__subtitle a,
+  .console-home .cv-project-card__head h4 a,
+  .console-home .cv-contact-val a,
+  .console-home .cv-sister-list > li > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
