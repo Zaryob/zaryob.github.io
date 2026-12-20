@@ -14,7 +14,7 @@
   summary: An offline 28-day Turkish reading trainer and attention games focused on reading fluency with comprehension.
   problem: Improve reading fluency through structured daily practice while measuring comprehension alongside speed.
   contribution: I built the Flutter application, Turkish phonotactic syllable and focal-point engine, 28-day training plan and attention games.
-  approach: Baseline and weekly assessments using E-WPM (Effective Words Per Minute), a CC0 Turkish reading library, page and RSVP reading engines, the Fener Hattı route game and an adaptive 8-exercise reading track in a fully offline architecture with no internet permission.
+  approach: Baseline and weekly assessments using E-WPM (Effective Words Per Minute), a CC0 Turkish reading library, page and RSVP (one word at a time in a fixed spot) reading engines, the Fener Hattı route game and an adaptive 8-exercise reading track in a fully offline architecture with no internet permission.
   result: Android release package (io.github.zaryob.oku), built-in Turkish reading library, personal text import and local JSON data export.
   docs: /en/projects/oku/
   link_text: App page
@@ -29,7 +29,7 @@
   summary: A packet analyzer for inspecting capture files and protocol fields with Dear ImGui.
   problem: Filter and analyse network traffic on the desktop and inspect its flows.
   contribution: I develop the application and protocol-parsing infrastructure.
-  approach: A C++20 core, capture corpus and sanitizer options; scope is documented in the support matrix.
+  approach: A C++20 core, capture corpus (test set of real captures) and sanitizer (runtime memory-error checks) options; scope is documented in the support matrix.
   result: Source code, supported-protocol matrix, sample captures and a source-build guide.
   repo: https://github.com/Zaryob/imshark
   link_text: Source and verification
@@ -45,7 +45,7 @@
   summary: A tool for storing process profiles in portable bundles and viewing them offline.
   problem: Investigate CPU use, waits and lock contention through comparable measurements.
   contribution: I work on the collector, measurement bundles and browser viewer.
-  approach: Linux eBPF probes and a local web viewer; the synthetic demo is presented separately from
+  approach: Linux eBPF probes (small measurement programs that run in the kernel) and a local web viewer; the synthetic demo is presented separately from
     real measurements.
   result: The repository provides source, demo-generation commands and measurement limitations.
   repo: https://github.com/Zaryob/Performer
@@ -63,7 +63,7 @@
   summary: An app combining RSS reading, local storage and optional on-device summaries.
   problem: Select and organise reading material from many subscriptions.
   contribution: I develop the SwiftUI application and feed-processing layers.
-  approach: SwiftData, RSS/Atom parsing and an extractive summarisation path when Apple Intelligence is
+  approach: SwiftData, RSS/Atom parsing and an extractive summarisation (summarising by picking sentences from the text) path when Apple Intelligence is
     unavailable.
   result: Application sources, interface screenshots and installation requirements.
   repo: https://github.com/Zaryob/Sift
@@ -81,7 +81,7 @@
   problem: Provide XML parsing and XMPP helpers through Rust APIs.
   contribution: I develop this Rust implementation; the original iksemel attribution is retained in the
     repository.
-  approach: SAX/DOM APIs, resource limits, local benchmarks and fuzzing tools.
+  approach: SAX/DOM APIs, resource limits, local benchmarks (performance measurements) and fuzzing (testing with random input) tools.
   result: Library APIs, usage examples and test/measurement records with their scope explained.
   repo: https://github.com/Zaryob/iksemel-rs
   link_text: Source and test evidence
@@ -147,10 +147,10 @@
 - name: CaffeVigil
   group: tools
   type: Desktop utility · Windows / C++
-  summary: A small tray application I developed to keep a computer awake for a selected period.
+  summary: A small tray (taskbar notification area) application I developed to keep a computer awake for a selected period.
   problem: Control system and display sleep during long-running work.
   contribution: I implemented duration selection, countdown and tray interactions.
-  approach: Windows execution-state APIs, a tray menu and timers.
+  approach: Windows execution-state APIs (the Windows calls that control sleep), a tray menu and timers.
   result: Windows application sources and build inputs; open timing-related work is described in the README.
   repo: https://github.com/Zaryob/CaffeVigil
   link_text: Source and project history
@@ -175,7 +175,7 @@
   problem: Collect the settings I use for shells, editors and development tools.
   contribution: I organised personal settings, helper commands and installation flows; upstream-file attribution
     is preserved.
-  approach: Installation from a local checkout that links selected components, offers a dry run first
+  approach: Installation from a local checkout that links selected components, offers a dry run (a preview that changes nothing) first
     and backs up conflicts.
   result: Inspectable configurations and isolated installation checks; not a general-purpose distribution.
   repo: https://github.com/Zaryob/dotfiles
@@ -199,7 +199,7 @@
 - name: ConVarT veri hazırlama araçları
   group: history
   type: Bioinformatics utilities · R
-  summary: R tools I wrote in 2022 to prepare FASTA metadata and generate SQL for the ConVarT context.
+  summary: R tools I wrote in 2022 to prepare FASTA metadata (information that describes the records) and generate SQL for the ConVarT context.
   problem: Standardise metadata from NCBI and Ensembl and prepare it for database ingestion.
   contribution: I prepared metadata-reading/standardisation, FASTA-generation and SQL-generation scripts.
   approach: R scripts, CSV intermediate outputs and a preserved R Markdown explanation.
@@ -216,11 +216,11 @@
 - name: ConVarT Web katkıları
   group: history
   type: Research-software contribution · PHP / SQL
-  summary: A downstream preserving my historical development contributions to Kaplan Lab’s ConVarT web
+  summary: A downstream (a copy of the original project carried on with local changes) preserving my historical development contributions to Kaplan Lab’s ConVarT web
     project.
   problem: Configuration, search and development flows for a research-data web application.
   contribution: I worked on configuration, search/schema, development-environment and interface changes.
-  approach: Upstream history is preserved, with local changes explained in separate provenance notes.
+  approach: Upstream (original project) history is preserved, with local changes explained in separate provenance (origin) notes.
   result: Local development history and patch notes; the scientific resource and analysis pipeline are
     Kaplan Lab’s work.
   repo: https://github.com/9base/ConVarT_Web
@@ -255,7 +255,7 @@
     and NVIDIA tools.
   problem: Record GPU-tool setup and startup options across different working environments.
   contribution: I collected launcher commands and local installation notes.
-  approach: Shell scripts, container-runtime options and environment-specific mount settings.
+  approach: Shell scripts, container-runtime (the program that runs containers) options and environment-specific mount (folder binding) settings.
   result: A command/note archive. NVIDIA and other vendors retain authorship of their images and frameworks.
   repo: https://github.com/9base/nvidia_stuff
   link_text: Source and project history
@@ -348,10 +348,10 @@
 - name: qFlipper uyumluluk katkısı
   group: downstream
   type: Device-tool contribution · C++ / Qt
-  summary: A downstream of Flipper Devices’ qFlipper application for device-information compatibility.
-  problem: Keep local device-information use compatible with the upstream application.
+  summary: A downstream (a copy of the original project carried on with local changes) of Flipper Devices’ qFlipper application for device-information compatibility.
+  problem: Keep local device-information use compatible with the upstream (original) application.
   contribution: I worked on a device-information compatibility patch and upstream synchronisation.
-  approach: A small local patch, preserved upstream history and contribution notes.
+  approach: A small local patch (small code change), preserved upstream history and contribution notes.
   result: Local change and synchronisation history; qFlipper’s original authorship belongs to Flipper
     Devices.
   repo: https://github.com/9base/qFlipper
@@ -368,7 +368,7 @@
   summary: My historical Python 3 adaptation of Massimo Sandal and Chris Karakas’s CHM-to-PDF converter.
   problem: Make older conversion code usable in a Python 3 environment.
   contribution: I made Python 3 compatibility changes in 2020.
-  approach: Upstream source, copyright and usage explanations are preserved; local changes are documented
+  approach: Upstream (original project) source, copyright and usage explanations are preserved; local changes are documented
     separately.
   result: Patch history and source; this downstream is now archived.
   repo: https://github.com/9base/chm2pdf
@@ -401,7 +401,7 @@
   summary: An archive of my 2021 adaptations for installing Veil Framework on Pardus.
   problem: Address installation-flow requirements on another Linux distribution.
   contribution: I developed Pardus installation-support changes on the pardus-patch branch.
-  approach: The upstream framework is preserved; my contribution is described as installation compatibility.
+  approach: The upstream (original project) framework is preserved; my contribution is described as installation compatibility.
   result: Historical patches and attribution notes; the framework is authored by upstream contributors.
   repo: https://github.com/9base/Veil
   link_text: Source and project history
@@ -414,7 +414,7 @@
 - name: Tor’s Hammer Python 3 uyarlaması
   group: downstream
   type: Historical tool adaptation · Python
-  summary: My 2021 Python 3 and connection-handling adaptations to Tor’s Hammer upstream sources.
+  summary: My 2021 Python 3 and connection-handling adaptations to Tor’s Hammer upstream (original project) sources.
   problem: Study an older Python application’s version and connection behaviour.
   contribution: I made Python 3, string/indentation and connection-handling changes.
   approach: Original SourceForge history and component copyright notices are preserved.
