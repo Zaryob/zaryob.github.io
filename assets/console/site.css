@@ -6,7 +6,7 @@
 .console-home .hero .hero__lead { margin-inline: auto; }
 .console-home .hero .hero__actions { justify-content: center; }
 /* Photo heroes sit on a dark photo in both themes, so they keep one dark palette, monochrome like the rest of the site. */
-.console-home .hero.hero--photo { --photo-paper: #0c0e10; --photo-surface: #15181b; --photo-text: #d9dee3; --photo-ink: #e4e7ea; background: var(--photo-paper); color: var(--photo-text); }
+.console-home .hero.hero--photo { --photo-paper: #0c0e10; --photo-surface: #15181b; --photo-text: #d9dee3; --photo-ink: #c5ccd3; background: var(--photo-paper); color: var(--photo-text); }
 .console-home .hero--photo .hero__inner { min-height: 330px; padding-block: 48px; }
 .console-home .hero--photo.hero--post .hero__inner { min-height: 400px; }
 .console-home .hero--photo :is(h1,.hero__lead) { color: var(--photo-text); }
@@ -959,4 +959,12 @@
 }
 @media (max-width: 640px) {
   .console-home :is(.apps-page .app-entry__links a, .home-apps__card h3 a, .projects-apps-note a) { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+/* Silver monochrome: graphite (light) and silver (dark) accents, cooler hairlines and surfaces.
+   Paper, ink and the five site squares stay as they are. */
+body.console-home { --site-light: #3a4047; --site-dark: #c5ccd3; --muted: #5c646e; --line: #d6dae0; --surface: #eef0f3; }
+:root[data-theme="dark"] body.console-home { --muted: #959ea8; --line: #30363d; --surface: #14171a; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) body.console-home { --muted: #959ea8; --line: #30363d; --surface: #14171a; }
 }
