@@ -10,7 +10,7 @@
   color-scheme: light;
   --paper: #f6f7f8; --surface: #eceef0; --wash: #e3e6e9;
   --ink: #111417; --muted: #5b636c; --line: #cfd4d9;
-  --accent: #2e5941; --accent-dark: #244836; --link: #2e5941;
+  --accent: #111417; --accent-dark: #111417; --link: #111417;
   --red: #c4271c; --dark: #eceef0; --success: #186d34;
   --warning: #785c00; --danger: #b3261e; --info: #1b5fb8; --selection: #d9dde1; --control-border: #7a828b;
   --success-surface: color-mix(in srgb, var(--success) 12%, var(--paper));
@@ -40,7 +40,7 @@
   color-scheme: dark;
   --paper: #0c0e10; --surface: #15181b; --wash: #1c2024;
   --ink: #d9dee3; --muted: #8f99a3; --line: #2a3036;
-  --accent: #9ecfae; --accent-dark: #9ecfae; --link: #9ecfae;
+  --accent: #e4e7ea; --accent-dark: #e4e7ea; --link: #e4e7ea;
   --red: #ff7a6b; --dark: #15181b; --success: #5ee08f;
   --warning: #e8c547; --danger: #ff8a80; --info: #6aa8ff; --selection: #2a3036; --control-border: #626b76;
 }
@@ -49,7 +49,7 @@
     color-scheme: dark;
     --paper: #0c0e10; --surface: #15181b; --wash: #1c2024;
     --ink: #d9dee3; --muted: #8f99a3; --line: #2a3036;
-    --accent: #9ecfae; --accent-dark: #9ecfae; --link: #9ecfae;
+    --accent: #e4e7ea; --accent-dark: #e4e7ea; --link: #e4e7ea;
     --red: #ff7a6b; --dark: #15181b; --success: #5ee08f;
     --warning: #e8c547; --danger: #ff8a80; --info: #6aa8ff; --selection: #2a3036; --control-border: #626b76;
   }
@@ -239,9 +239,9 @@ body.console-site, body.pin-atlas-site { margin: 0; background: var(--paper); co
 .console-site .skip-link { position: fixed; top: -100px; left: 16px; z-index: 50; background: var(--surface); color: var(--ink); padding: 8px 14px; transform: none; }
 .console-site .skip-link:focus { top: 10px; }
 /* Landing hero shared by the suite: prompt line, title and lead on the left, a small terminal panel on the right. */
-.console-hero { --hero-green: #2e5941; --hero-red: #c4271c; --hero-blue: #1b5fb8; border-bottom: 1px solid var(--line); }
-:root[data-theme="dark"] .console-hero { --hero-green: #9ecfae; --hero-red: #ff7a6b; --hero-blue: #6aa8ff; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme]) .console-hero { --hero-green: #9ecfae; --hero-red: #ff7a6b; --hero-blue: #6aa8ff; } }
+.console-hero { --hero-green: #111417; --hero-red: #c4271c; --hero-blue: #1b5fb8; border-bottom: 1px solid var(--line); }
+:root[data-theme="dark"] .console-hero { --hero-green: #e4e7ea; --hero-red: #ff7a6b; --hero-blue: #6aa8ff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .console-hero { --hero-green: #e4e7ea; --hero-red: #ff7a6b; --hero-blue: #6aa8ff; } }
 .console-hero { background: var(--paper); }
 .console-hero__inner { max-width: var(--shell-width); margin: 0 auto; padding: clamp(28px, 5vw, 64px) var(--gutter); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 31rem); gap: 28px 56px; align-items: center; }
 .console-hero__prompt { grid-column: 1 / -1; margin: 0; font: 500 var(--text-h4)/1.4 var(--font-mono); color: var(--ink); overflow-wrap: anywhere; }
@@ -553,8 +553,8 @@ html.console-scroll-locked .console-header { z-index: 45; }
 @media (min-width: 1181px) { .console-tools { min-width: 0; max-width: 100%; flex-wrap: wrap; } }
 
 /* One colour per site on the neutral shell: each site keeps the same terminal shape
-   and marks itself with a single accent, light and dark. */
-body.console-site { --site-light: #2e5941; --site-dark: #9ecfae; }
+   and marks itself with a single accent, light and dark. The home site is monochrome: its accent is the ink. */
+body.console-site { --site-light: #111417; --site-dark: #e4e7ea; }
 body.console-guides { --site-light: #1a5fc8; --site-dark: #82b4ff; }
 body.console-syscall { --site-light: #0f5c6b; --site-dark: #7fd3d9; }
 body.pin-atlas-site { --site-light: #4b3f8f; --site-dark: #b3aaf0; }

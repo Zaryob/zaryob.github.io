@@ -7,7 +7,7 @@
   {% if page.translation_key %}{% for translated in translation_candidates %}{% if translated.translation_key == page.translation_key and translated.url != page.url %}{% unless translated.url contains '/posts/page' %}
     {% assign translated_language = translated.lang | default: 'tr' | split: '-' | first %}
     {% if translated_language != content_language %}
-    <a href="{{ translated.url | relative_url }}?lang={{ translated_language }}" data-translation-lang="{{ translated_language }}" hreflang="{{ translated_language }}" lang="{{ translated_language }}">{% if translated_language == 'en' %}English{% else %}Türkçe{% endif %} →</a>
+    <a href="{{ translated.url | relative_url }}?lang={{ translated_language }}" data-translation-lang="{{ translated_language }}" hreflang="{{ translated_language }}" lang="{{ translated_language }}">{% if translated_language == 'en' %}This page in English →{% else %}Bu sayfanın Türkçesi →{% endif %}</a>
     {% endif %}
   {% endunless %}{% endif %}{% endfor %}{% endif %}
 </aside>
