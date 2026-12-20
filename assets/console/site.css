@@ -50,6 +50,9 @@
 .console-home :is(.hero__actions, .console-hero__actions) .site-button:hover { color: var(--ink); border-color: var(--accent); background: var(--surface); }
 .console-home :is(.hero__actions, .console-hero__actions) .site-button--accent { background: transparent; color: var(--accent); border-color: var(--accent); }
 .console-home :is(.hero__actions, .console-hero__actions) .site-button--accent:hover { background: var(--surface); color: var(--accent); }
+/* The home hero's first action (Projects) is the filled primary; the other two stay outlined. */
+.console-home .console-hero__actions .site-button--accent, .console-home .console-hero__actions .site-button--accent:hover { background: var(--accent); color: var(--paper); border-color: var(--accent); border-radius: 0; }
+.console-home .console-hero__actions .site-button--accent:hover { text-decoration: underline; text-underline-offset: 3px; }
 .console-home .home-picks__heading { margin: 0; color: var(--ink); font-size: var(--text-h4); font-weight: 600; }
 .console-home .home-picks__list { margin: 0; padding: 0; list-style: none; }
 .home-picks__list li + li { border-top: 1px solid var(--line); }
@@ -875,4 +878,22 @@
   .blog-post .details h3 > a,
   .section-heading > a { display: inline-flex; align-items: center; min-height: 44px; }
   .post-end-nav__links > a { display: flex; align-items: center; min-height: 44px; }
+}
+
+/* Home: one line per suite site (mono name, prose question) and the three "start here" links. */
+.console-home .home-tools__list, .console-home .home-start__list { margin: 0; padding: 0; list-style: none; }
+.console-home .home-tools__list li { border-bottom: 1px solid var(--line); }
+.console-home .home-tools__link { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding: 10px 0; color: var(--ink); text-decoration: none; }
+.console-home .home-tools__site { flex: 0 0 11ch; font-family: var(--font-mono); color: var(--accent); }
+.console-home .home-tools__question { flex: 1 1 30ch; max-width: 70ch; font-family: var(--font-prose); font-size: var(--text-base); line-height: var(--line-prose); }
+.console-home .home-tools__link:hover .home-tools__question, .console-home .home-tools__link:focus-visible .home-tools__question { text-decoration: underline; text-underline-offset: 3px; }
+.console-home .home-start__list { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.console-home .home-start__list li { display: flex; align-items: baseline; gap: 10px; }
+.console-home .home-start__kind { flex: none; white-space: nowrap; color: var(--muted); font-family: var(--font-mono); font-size: var(--text-sm); }
+.console-home .home-start__list a { font-family: var(--font-prose); }
+.console-home .cv-intro { max-width: 70ch; margin: 0 0 32px; font-family: var(--font-prose); font-size: var(--text-base); line-height: var(--line-prose); color: var(--ink); }
+@media (max-width: 640px) {
+  .console-home .home-tools__link { min-height: 44px; align-items: center; }
+  .console-home .home-start__list { flex-direction: column; }
+  .console-home .home-start__list a { display: inline-flex; align-items: center; min-height: 44px; }
 }

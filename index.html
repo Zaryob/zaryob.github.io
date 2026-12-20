@@ -6,6 +6,31 @@ image: "/assets/img/social/card-tr.png"
 description: "Süleyman Poyraz'ın açık kaynak projeleri ve Linux, sistem yazılımı, C++ üzerine Türkçe teknik yazıları."
 ---
 
+{% assign suite = site.suite_url | default: 'https://zaryob.github.io' %}
+<section class="content-section home-tools" aria-labelledby="tools-heading">
+  <div class="section-heading">
+    <h2 id="tools-heading"><span data-i18n="Tools">Araçlar</span></h2>
+    <a href="{{ '/ogrenme-rotalari/' | relative_url }}#sites"><span data-i18n="What each site covers">Hangi site hangi soruyu yanıtlar?</span> <span aria-hidden="true">→</span></a>
+  </div>
+  <ul class="home-tools__list">
+    <li><a class="home-tools__link" href="{{ suite }}/kilavuzlar/" hreflang="tr"><span class="home-tools__site" data-i18n="Guides">Kılavuzlar</span> <span class="home-tools__question" data-i18n="Why is my USB device missing in Docker?">Docker'da USB aygıtı neden görünmüyor?</span></a></li>
+    <li><a class="home-tools__link" href="{{ suite }}/syscall/tr/" hreflang="tr"><span class="home-tools__site">Syscall</span> <span class="home-tools__question" data-i18n="What is the number of openat on ARM64?">openat'in ARM64'teki numarası kaç?</span></a></li>
+    <li><a class="home-tools__link" href="{{ suite }}/pin-atlas/tr/" hreflang="tr"><span class="home-tools__site">Pin Atlas</span> <span class="home-tools__question" data-i18n="Which pins carry I2C on a Pi 4?">Pi 4'te I2C hangi pinde?</span></a></li>
+    <li><a class="home-tools__link" href="{{ suite }}/wire/tr/" hreflang="tr"><span class="home-tools__site">Wire</span> <span class="home-tools__question" data-i18n="Which byte of the IPv4 header holds the TTL?">IPv4 başlığında TTL kaçıncı baytta?</span></a></li>
+    <li><a class="home-tools__link" href="{{ suite }}/execmap/tr/" hreflang="tr"><span class="home-tools__site">Execmap</span> <span class="home-tools__question" data-i18n="How is a program loaded into memory?">Bir program belleğe nasıl yüklenir?</span></a></li>
+  </ul>
+</section>
+
+<section class="content-section home-start" aria-labelledby="start-heading">
+  <h2 id="start-heading"><span data-i18n="Start here">Buradan başla</span></h2>
+  {% assign start_post = site.posts | where: "translation_key", "why-is-c-still-not-dying" | where: "lang", "tr" | first %}
+  <ul class="home-start__list">
+    <li><span class="home-start__kind" data-i18n="Post">Yazı</span> <a href="{{ start_post.url | relative_url }}">{{ start_post.title }}</a></li>
+    <li><span class="home-start__kind" data-i18n="Guide">Kılavuz</span> <a href="{{ suite }}/kilavuzlar/linux/perf-ile-cpu-darbogazi/" hreflang="tr">perf ile CPU darboğazı bulmak</a></li>
+    <li><span class="home-start__kind" data-i18n="Learning route">Öğrenme rotası</span> <a href="{{ '/ogrenme-rotalari/' | relative_url }}#abi">C çağrısından Linux sistem çağrısına</a></li>
+  </ul>
+</section>
+
 <section class="content-section" aria-labelledby="projects-heading">
   <div class="section-heading">
     <h2 id="projects-heading"><span data-i18n="What I am working on">Üzerinde çalıştıklarım</span></h2>
@@ -13,7 +38,7 @@ description: "Süleyman Poyraz'ın açık kaynak projeleri ve Linux, sistem yaz�
   </div>
   <div class="project-grid">
     {% assign featured_projects = site.data.projects | where: "featured", true %}
-    {% for project in featured_projects limit: 4 %}
+    {% for project in featured_projects limit: 3 %}
     <article class="project-card">
       {% if project.shot %}
       <img class="project-card__media" src="{{ project.shot | relative_url }}" alt="{{ project.shot_alt | escape }}" width="{{ project.shot_width }}" height="{{ project.shot_height }}" loading="lazy" decoding="async">
@@ -42,7 +67,7 @@ description: "Süleyman Poyraz'ın açık kaynak projeleri ve Linux, sistem yaz�
       {% unless post.lang == 'en' %}
         {% include post-card.html post=post %}
         {% assign featured_count = featured_count | plus: 1 %}
-        {% if featured_count == 4 %}{% break %}{% endif %}
+        {% if featured_count == 3 %}{% break %}{% endif %}
       {% endunless %}
     {% endfor %}
   </div>

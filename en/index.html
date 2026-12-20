@@ -12,6 +12,31 @@ title: Süleyman Poyraz
 translated: '2026-11-03'
 ---
 
+{% assign suite = site.suite_url | default: 'https://zaryob.github.io' %}
+<section class="content-section home-tools" aria-labelledby="tools-heading">
+  <div class="section-heading">
+    <h2 id="tools-heading"><span data-i18n="Tools">Tools</span></h2>
+    <a href="{{ '/en/learning-routes/' | relative_url }}#sites"><span data-i18n="What each site covers">What each site covers</span> <span aria-hidden="true">→</span></a>
+  </div>
+  <ul class="home-tools__list">
+    <li><a class="home-tools__link" href="{{ suite }}/kilavuzlar/en/" hreflang="en"><span class="home-tools__site" data-i18n="Guides">Guides</span> <span class="home-tools__question" data-i18n="Why is my USB device missing in Docker?">Why is my USB device missing in Docker?</span></a></li>
+    <li><a class="home-tools__link" href="{{ suite }}/syscall/" hreflang="en"><span class="home-tools__site">Syscall</span> <span class="home-tools__question" data-i18n="What is the number of openat on ARM64?">What is the number of openat on ARM64?</span></a></li>
+    <li><a class="home-tools__link" href="{{ suite }}/pin-atlas/" hreflang="en"><span class="home-tools__site">Pin Atlas</span> <span class="home-tools__question" data-i18n="Which pins carry I2C on a Pi 4?">Which pins carry I2C on a Pi 4?</span></a></li>
+    <li><a class="home-tools__link" href="{{ suite }}/wire/" hreflang="en"><span class="home-tools__site">Wire</span> <span class="home-tools__question" data-i18n="Which byte of the IPv4 header holds the TTL?">Which byte of the IPv4 header holds the TTL?</span></a></li>
+    <li><a class="home-tools__link" href="{{ suite }}/execmap/" hreflang="en"><span class="home-tools__site">Execmap</span> <span class="home-tools__question" data-i18n="How is a program loaded into memory?">How is a program loaded into memory?</span></a></li>
+  </ul>
+</section>
+
+<section class="content-section home-start" aria-labelledby="start-heading">
+  <h2 id="start-heading"><span data-i18n="Start here">Start here</span></h2>
+  {% assign start_post = site.posts | where: "translation_key", "why-is-c-still-not-dying" | where: "lang", "en" | first %}
+  <ul class="home-start__list">
+    <li><span class="home-start__kind" data-i18n="Post">Post</span> <a href="{{ start_post.url | relative_url }}">{{ start_post.title }}</a></li>
+    <li><span class="home-start__kind" data-i18n="Guide">Guide</span> <a href="{{ suite }}/kilavuzlar/en/linux/perf-ile-cpu-darbogazi/" hreflang="en">Find a CPU bottleneck with perf</a></li>
+    <li><span class="home-start__kind" data-i18n="Learning route">Learning route</span> <a href="{{ '/en/learning-routes/' | relative_url }}#abi">From a C call to a Linux system call</a></li>
+  </ul>
+</section>
+
 <section class="content-section" aria-labelledby="projects-heading">
   <div class="section-heading">
     <h2 id="projects-heading"><span data-i18n="What I am working on">What I am working on</span></h2>
@@ -19,7 +44,7 @@ translated: '2026-11-03'
   </div>
   <div class="project-grid">
     {% assign featured_projects = site.data.projects_en | where: "featured", true %}
-    {% for project in featured_projects limit: 4 %}
+    {% for project in featured_projects limit: 3 %}
     <article class="project-card">
       {% if project.shot %}
       <img class="project-card__media" src="{{ project.shot | relative_url }}" alt="{{ project.shot_alt | escape }}" width="{{ project.shot_width }}" height="{{ project.shot_height }}" loading="lazy" decoding="async">
@@ -48,7 +73,7 @@ translated: '2026-11-03'
       {% if post.lang == 'en' %}
         {% include post-card.html post=post %}
         {% assign featured_count = featured_count | plus: 1 %}
-        {% if featured_count == 4 %}{% break %}{% endif %}
+        {% if featured_count == 3 %}{% break %}{% endif %}
       {% endif %}
     {% endfor %}
   </div>
