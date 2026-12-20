@@ -1,0 +1,20 @@
+{%- comment -%}Home page Apps section, Turkish or English (include.lang): live apps in a grid, coming-soon names below.{%- endcomment -%}
+{%- assign en = false -%}{%- if include.lang == 'en' -%}{%- assign en = true -%}{%- endif -%}
+{%- assign live_apps = site.data.apps | where: "status", "live" -%}
+{%- assign soon_apps = site.data.apps | where: "status", "soon" -%}
+<section class="content-section home-apps" aria-labelledby="apps-heading">
+  <div class="section-heading">
+    <h2 id="apps-heading">{% if en %}Apps{% else %}Uygulamalar{% endif %}</h2>
+    <a href="{% if en %}{{ '/en/apps/' | relative_url }}{% else %}{{ '/uygulamalar/' | relative_url }}{% endif %}">{% if en %}All{% else %}Tümü{% endif %} <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="home-apps__grid">
+    {%- for app in live_apps %}
+    <article class="home-apps__card">
+      <h3>{% if app.page and app.page != 'TODO' %}<a href="{% capture p %}{% include localized-path.html path=app.page lang=include.lang %}{% endcapture %}{{ p | relative_url }}">{{ app.name }}</a>{% else %}{{ app.name }}{% endif %}</h3>
+      <p class="home-apps__platform">{% if en %}{{ app.platform_en | default: app.platform }}{% else %}{{ app.platform }}{% endif %}</p>
+      <p class="home-apps__summary">{% if en %}{{ app.summary_en }}{% else %}{{ app.summary }}{% endif %}</p>
+    </article>
+    {%- endfor %}
+  </div>
+  <p class="home-apps__soon">{% if en %}Coming soon{% else %}Yakında{% endif %}: {% for app in soon_apps %}{% if en %}{{ app.name_en | default: app.name }}{% else %}{{ app.name }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+</section>

@@ -24,6 +24,7 @@
   link_text: "Uygulama sayfası"
   group: "mobile"
   featured: false
+  app: true
   links:
     - label: "Gizlilik ve içerik politikaları"
       url: "/projeler/oku/gizlilik/"
@@ -81,6 +82,7 @@
   link_text: "Kaynak ve gereksinimler"
   group: "tools"
   featured: true
+  app: true
   shot: "/assets/img/projects/sift.webp"
   shot_width: 1120
   shot_height: 836

@@ -21,6 +21,8 @@ description: "Süleyman Poyraz'ın açık kaynak projeleri ve Linux, sistem yaz�
   </ul>
 </section>
 
+{% include home-apps.html lang="tr" %}
+
 <section class="content-section home-start" aria-labelledby="start-heading">
   <div class="section-heading">
     <h2 id="start-heading"><span data-i18n="Start here">Buradan başla</span></h2>
@@ -39,7 +41,7 @@ description: "Süleyman Poyraz'ın açık kaynak projeleri ve Linux, sistem yaz�
     <a href="{{ '/projeler/' | relative_url }}"><span data-i18n="Projects">Projeler</span> <span aria-hidden="true">→</span></a>
   </div>
   <div class="project-grid">
-    {% assign featured_projects = site.data.projects | where: "featured", true %}
+    {% assign featured_projects = site.data.projects | where: "featured", true | where_exp: "project", "project.app != true" %}
     {% for project in featured_projects limit: 3 %}
     <article class="project-card">
       {% if project.shot %}

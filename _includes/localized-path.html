@@ -1,0 +1,5 @@
+{%- comment -%}Prints the include.lang version of a site path (same translation_key), or the path itself.{%- endcomment -%}
+{%- assign lp_source = site.pages | where: "url", include.path | first -%}
+{%- assign lp_target = nil -%}
+{%- if lp_source and lp_source.translation_key -%}{%- assign lp_target = site.pages | where: "translation_key", lp_source.translation_key | where: "lang", include.lang | first -%}{%- endif -%}
+{%- if lp_target -%}{{ lp_target.url }}{%- else -%}{{ include.path }}{%- endif -%}

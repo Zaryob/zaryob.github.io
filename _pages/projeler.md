@@ -7,6 +7,7 @@ title_i18n: Projects
 permalink: /projeler/
 description: "Süleyman Poyraz'ın uygulamaları, sistem yazılımı, teknik belgeleri ve 9base'de korunan tarihsel açık kaynak çalışmaları."
 ---
+<p class="projects-apps-note">Telefon ve tablet uygulamaları için: <a href="{{ '/uygulamalar/' | relative_url }}">Uygulamalar <span aria-hidden="true">→</span></a></p>
 <p class="page-intro">Paket yönetimi, sistem yazılımı, ağ analizi ve yerel uygulamalar üzerine güncel ve tarihsel çalışmalarım.</p>
 <nav class="project-navigation" aria-label="Proje kategorileri">
   <ul>

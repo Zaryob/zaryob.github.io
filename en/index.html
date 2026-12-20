@@ -27,6 +27,8 @@ translated: '2026-11-03'
   </ul>
 </section>
 
+{% include home-apps.html lang="en" %}
+
 <section class="content-section home-start" aria-labelledby="start-heading">
   <div class="section-heading">
     <h2 id="start-heading"><span data-i18n="Start here">Start here</span></h2>
@@ -45,7 +47,7 @@ translated: '2026-11-03'
     <a href="{{ '/en/projects/' | relative_url }}"><span data-i18n="Projects">Projects</span> <span aria-hidden="true">→</span></a>
   </div>
   <div class="project-grid">
-    {% assign featured_projects = site.data.projects_en | where: "featured", true %}
+    {% assign featured_projects = site.data.projects_en | where: "featured", true | where_exp: "project", "project.app != true" %}
     {% for project in featured_projects limit: 3 %}
     <article class="project-card">
       {% if project.shot %}

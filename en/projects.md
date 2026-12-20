@@ -9,6 +9,7 @@ translation_key: page-projeler
 translation_of: /projeler/
 translated: '2026-11-03'
 ---
+<p class="projects-apps-note">For phone and tablet apps: <a href="{{ '/en/apps/' | relative_url }}">Apps <span aria-hidden="true">→</span></a></p>
 <p class="page-intro">Current and historical work in package management, system software, network analysis and native applications.</p>
 <nav class="project-navigation" aria-label="Project categories"><ul>
 <li><a href="#one-cikan">Featured projects</a></li>

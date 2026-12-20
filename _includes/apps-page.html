@@ -1,0 +1,27 @@
+{%- comment -%}The apps page body, Turkish or English (include.lang). Data: _data/apps.yml; TODO links are not shown.{%- endcomment -%}
+{%- assign en = false -%}{%- if include.lang == 'en' -%}{%- assign en = true -%}{%- endif -%}
+{%- assign live_apps = site.data.apps | where: "status", "live" -%}
+{%- assign soon_apps = site.data.apps | where: "status", "soon" -%}
+<div class="apps-page">
+  <p class="page-intro">{% if en %}Apps I make for phone, tablet and desktop.{% else %}Telefon, tablet ve masaüstü için yaptığım uygulamalar.{% endif %}</p>
+  {% for app in live_apps %}
+  {%- assign app_id = app.name | slugify -%}
+  <section class="app-entry" id="{{ app_id }}" aria-labelledby="app-{{ app_id }}">
+    <h2 id="app-{{ app_id }}">{{ app.name }}</h2>
+    <p class="app-entry__platform">{% if en %}{{ app.platform_en | default: app.platform }}{% else %}{{ app.platform }}{% endif %}</p>
+    <p class="app-entry__summary">{% if en %}{{ app.summary_en }}{% else %}{{ app.summary }}{% endif %}</p>
+    {%- capture app_links -%}
+      {%- if app.page and app.page != 'TODO' -%}<a href="{% capture p %}{% include localized-path.html path=app.page lang=include.lang %}{% endcapture %}{{ p | relative_url }}">{% if en %}App page{% else %}Uygulama sayfası{% endif %}</a>{%- endif -%}
+      {%- if app.privacy and app.privacy != 'TODO' -%}<a href="{% capture p %}{% include localized-path.html path=app.privacy lang=include.lang %}{% endcapture %}{{ p | relative_url }}">{% if en %}Privacy{% else %}Gizlilik{% endif %}</a>{%- endif -%}
+      {%- if app.store and app.store != 'TODO' -%}<a href="{{ app.store }}">{% if en %}Store{% else %}Mağaza{% endif %} <span aria-hidden="true">↗</span></a>{%- endif -%}
+    {%- endcapture -%}
+    {%- if app_links != '' %}
+    <p class="app-entry__links">{{ app_links }}</p>
+    {%- endif %}
+  </section>
+  {% endfor %}
+  <section class="app-entry app-entry--soon" aria-labelledby="apps-soon">
+    <h2 id="apps-soon">{% if en %}Coming soon{% else %}Yakında{% endif %}</h2>
+    <p class="apps-soon">{% for app in soon_apps %}{% if en %}{{ app.name_en | default: app.name }}{% else %}{{ app.name }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+  </section>
+</div>

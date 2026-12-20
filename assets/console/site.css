@@ -930,3 +930,27 @@
 .console-home .home-tools__swatch--pin-atlas { --swatch: var(--tool-pin-atlas); }
 .console-home .home-tools__swatch--execmap { --swatch: var(--tool-execmap); }
 .console-home .home-tools__swatch--wire { --swatch: var(--tool-wire); }
+
+/* Apps: home grid, the apps page and the projects-page pointer. Line-only cards, no fill. */
+.console-home .home-apps__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.console-home .home-apps__card { padding: 16px 18px; border: 1px solid var(--line); border-radius: 0; background: none; }
+.console-home .home-apps__card h3 { margin: 0 0 4px; font-size: var(--text-h4); }
+.console-home .home-apps__card h3 a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--muted); }
+.console-home .home-apps__card h3 a:hover { text-decoration-color: var(--ink); }
+.console-home .home-apps__platform, .console-home .app-entry__platform { margin: 0 0 10px; color: var(--muted); font-family: var(--font-mono); font-size: var(--text-sm); }
+.console-home .home-apps__summary { margin: 0; font-family: var(--font-prose); font-size: var(--text-base); line-height: var(--line-prose); }
+.console-home .home-apps__soon { margin: 14px 0 0; color: var(--muted); font-size: var(--text-sm); }
+.console-home .apps-page .app-entry { max-width: 70ch; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.console-home .apps-page .app-entry h2 { margin: 0 0 4px; }
+.console-home .apps-page :is(.page-intro, .app-entry__summary) { font-family: var(--font-prose); font-size: var(--text-base); line-height: var(--line-prose); }
+.console-home .apps-page .app-entry__summary { margin: 0; }
+.console-home .apps-page .app-entry__links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 12px 0 0; }
+.console-home .apps-page .apps-soon { margin: 0; color: var(--muted); }
+.console-home .projects-apps-note { margin: 0 0 12px; color: var(--muted); font-size: var(--text-sm); }
+@media (max-width: 760px) {
+  .console-home .home-apps__grid { grid-template-columns: 1fr; }
+  .console-home .home-photos__strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .console-home :is(.apps-page .app-entry__links a, .home-apps__card h3 a, .projects-apps-note a) { display: inline-flex; align-items: center; min-height: 44px; }
+}

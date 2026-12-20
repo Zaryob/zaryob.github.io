@@ -1,0 +1,45 @@
+# Apps shown on /uygulamalar/, /en/apps/ and the home page.
+# status: live (listed with details) or soon (name only).
+# page, privacy, store: a site path or URL; TODO means not ready yet, and the link is not shown.
+- name: Oku
+  platform: Flutter · Android
+  platform_en: Flutter · Android
+  summary: "Anlamadan ödün vermeden akıcı okuma alışkanlığı kazandıran 28 günlük çevrimdışı Türkçe okuma antrenmanı ve dikkat oyunları."
+  summary_en: "An offline 28-day Turkish reading trainer and attention games focused on reading fluency with comprehension."
+  status: live
+  page: /projeler/oku/
+  privacy: /projeler/oku/gizlilik/
+  store: TODO
+
+- name: Sift
+  platform: SwiftUI · macOS / iOS
+  platform_en: SwiftUI · macOS / iOS
+  summary: "RSS okumayı, yerel veri saklamayı ve isteğe bağlı cihaz üzerinde özetlemeyi birleştiren uygulama."
+  summary_en: "An app combining RSS reading, local storage and optional on-device summaries."
+  status: live
+  page: TODO
+  privacy: TODO
+  store: TODO
+
+- name: Fumiha
+  platform: E-ink tablet · iPhone · iPad
+  platform_en: E-ink tablet · iPhone · iPad
+  summary: "E-ink tablette, iPhone'da ve iPad'de oku, elle yaz, not tut. Sakin, çevrimdışı bir kitaplık, okuyucu ve defter."
+  summary_en: "Read, write by hand and keep notes on your e-ink tablet, iPhone and iPad. A calm, offline library, reader and notebook."
+  status: live
+  page: TODO
+  privacy: TODO
+  store: TODO
+
+- name: Kerteriz
+  status: soon
+
+- name: ice bucket
+  status: soon
+
+- name: Konsolos
+  status: soon
+
+- name: Not uygulaması
+  name_en: Notes app
+  status: soon

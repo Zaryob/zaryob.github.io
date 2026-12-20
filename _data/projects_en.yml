@@ -20,6 +20,7 @@
   link_text: App page
   group: mobile
   featured: false
+  app: true
   links:
     - label: Privacy and content policies
       url: /en/projects/oku/privacy/
@@ -70,6 +71,7 @@
   link_text: Source and requirements
   group: tools
   featured: true
+  app: true
   shot: "/assets/img/projects/sift.webp"
   shot_width: 1120
   shot_height: 836
